@@ -32,7 +32,7 @@ export function FloatingContact(){
    if(nav&&button){
     const style=getComputedStyle(nav),size=parseFloat(getComputedStyle(button).width);
     const left=innerWidth-parseFloat(style.right)-size,bottom=innerHeight-parseFloat(style.bottom),top=bottom-size*2-parseFloat(style.gap);
-    coversContent=[...document.querySelectorAll('form,section[aria-busy],main article,main p,main h1,main h2,main h3,main h4,main a[href],main button,main summary,main input,main select,main textarea')].some(element=>{const r=element.getBoundingClientRect();return r.width>0&&r.height>0&&r.left<left+size&&r.right>left&&r.top<bottom&&r.bottom>top;});
+    coversContent=[...document.querySelectorAll('form,section[aria-busy],main article,main p,main h1,main h2,main h3,main h4,main a[href],main button,main summary,main input,main select,main textarea,footer a[href],footer p,footer h2,footer address')].some(element=>{const r=element.getBoundingClientRect();return r.width>0&&r.height>0&&r.left<left+size&&r.right>left&&r.top<bottom&&r.bottom>top;});
    }
    setHidden(!!dialog||coversContent||(mobile.matches&&(editing||keyboard||!!menu)));
   };

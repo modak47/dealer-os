@@ -65,7 +65,7 @@ Local unit/integration checks: `npm test`, 82 passed. Focused final content test
 source verification checked 331 entries, 617 routes and 15 explicit exceptions.
 The final `npm run build` passed, including production TypeScript compilation.
 
-Final browser coverage: 72 distinct checks passed and one inventory case was
+Final browser coverage: 76 distinct checks passed and one inventory case was
 deliberately skipped because the full-site crawl covers that inventory. The
 73-case run had 71 passes and one test-fixture failure: the locator excluded a
 deliberately hidden contact rail while inspecting its positioning attribute.
@@ -74,6 +74,12 @@ passed on its focused rerun. A prior click-coordinate fixture also required
 instant scrolling before hit-testing; no product change was needed for that.
 The final source/DOM states and every distinct browser case therefore have a
 passing result; the unsuccessful intermediate runs are retained as evidence.
+After a published mobile screenshot exposed a footer navigation overlap during
+intermediate scrolling, the rail guard was extended to footer links and copy.
+All 17 final contact/legal/clearance checks passed, including four new cases
+that actually click the footer company link at the formerly obstructed position.
+The final correction passed typecheck, lint and production build again. No URL,
+article text, server endpoint or storage behaviour changed in this last fix.
 Tests
 exercise validation, dependent makes/models, Royal Alloy/Royal Enfield isolation,
 photo validation/retry, saved drafts, unknown receipts and immutable retry,

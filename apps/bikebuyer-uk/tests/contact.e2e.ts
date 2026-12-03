@@ -27,10 +27,10 @@ for(const viewport of viewports)test(`floating contacts across page types at ${v
   if(await contact.isVisible()){
    const boxes=await contact.getByRole('link').evaluateAll(links=>links.map(link=>{const r=link.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,right:r.right,bottom:r.bottom};}));
    expect(boxes.every(b=>b.width>=44&&b.height>=44&&b.x>=0&&b.y>=0&&b.right<=viewport.width&&b.bottom<=viewport.height)).toBe(true);
-   expect(await contact.evaluate(nav=>{const a=nav.getBoundingClientRect();return [...document.querySelectorAll('form,section[aria-busy],main article,main p,main h1,main h2,main h3,main h4,main a[href],main button,main summary,main input,main select,main textarea')].every(element=>{const b=element.getBoundingClientRect();return !(a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top);});})).toBe(true);
+   expect(await contact.evaluate(nav=>{const a=nav.getBoundingClientRect();return [...document.querySelectorAll('form,section[aria-busy],main article,main p,main h1,main h2,main h3,main h4,main a[href],main button,main summary,main input,main select,main textarea,footer a[href],footer p,footer h2,footer address')].every(element=>{const b=element.getBoundingClientRect();return !(a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top);});})).toBe(true);
    await phone.focus();await expect(phone).toBeFocused();await expect(phone.locator('span')).toBeVisible();await page.locator('h1').click();
   }else{
-   expect(await contact.evaluate(nav=>{const button=nav.querySelector('a')!,style=getComputedStyle(nav),size=parseFloat(getComputedStyle(button).width),left=innerWidth-parseFloat(style.right)-size,bottom=innerHeight-parseFloat(style.bottom),top=bottom-size*2-parseFloat(style.gap);return [...document.querySelectorAll('form,section[aria-busy],main article,main p,main h1,main h2,main h3,main h4,main a[href],main button,main summary,main input,main select,main textarea')].some(element=>{const r=element.getBoundingClientRect();return r.width>0&&r.height>0&&r.left<left+size&&r.right>left&&r.top<bottom&&r.bottom>top;});})).toBe(true);
+   expect(await contact.evaluate(nav=>{const button=nav.querySelector('a')!,style=getComputedStyle(nav),size=parseFloat(getComputedStyle(button).width),left=innerWidth-parseFloat(style.right)-size,bottom=innerHeight-parseFloat(style.bottom),top=bottom-size*2-parseFloat(style.gap);return [...document.querySelectorAll('form,section[aria-busy],main article,main p,main h1,main h2,main h3,main h4,main a[href],main button,main summary,main input,main select,main textarea,footer a[href],footer p,footer h2,footer address')].some(element=>{const r=element.getBoundingClientRect();return r.width>0&&r.height>0&&r.left<left+size&&r.right>left&&r.top<bottom&&r.bottom>top;});})).toBe(true);
   }
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.screenshot({path:testInfo.outputPath(`contact-${index}-${viewport.width}.png`),animations:'disabled',style:'nextjs-portal{display:none!important}'});
@@ -69,6 +69,18 @@ for(const viewport of viewports)test(`floating contacts clear purchase article l
  const hit=await link.evaluate(element=>{const r=element.getClientRects()[0];return element.contains(document.elementFromPoint(Math.min(r.right-2,innerWidth-28),r.top+Math.min(r.height/2,12)));});expect(hit).toBe(true);
  await page.screenshot({path:testInfo.outputPath(`purchase-link-clearance-${viewport.width}.png`),animations:'disabled',style:'nextjs-portal{display:none!important}'});
  await page.evaluate(()=>scrollTo(0,document.documentElement.scrollHeight));await expect(contact).toBeVisible();
+});
+
+for(const viewport of viewports)test(`floating contacts clear footer navigation throughout scrolling at ${viewport.width}x${viewport.height}`,async({page},testInfo)=>{
+ await page.setViewportSize(viewport);await page.goto('/');await page.evaluate(()=>document.fonts.ready);
+ const link=page.locator('footer').getByRole('link',{name:'Company information',exact:true});
+ await link.evaluate(element=>scrollBy({top:element.getBoundingClientRect().top-(innerHeight-125),behavior:'instant'}));
+ const rail=page.getByRole('navigation',{name:'Quick contact',includeHidden:true});
+ if(viewport.width<=768)await expect(rail).toBeHidden();else await expect(rail).toBeVisible();
+ expect(await link.evaluate(element=>{const r=element.getClientRects()[0];return element.contains(document.elementFromPoint(r.right-2,r.top+r.height/2));})).toBe(true);
+ await page.screenshot({path:testInfo.outputPath(`footer-navigation-clearance-${viewport.width}.png`),animations:'disabled',style:'nextjs-portal{display:none!important}'});
+ await link.click();await expect(page).toHaveURL(/\/about-us\/company-information\/$/);await expect(page.locator('h1')).toHaveText('Company Information');
+ await page.evaluate(()=>scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));await expect(rail).toBeVisible();
 });
 
 for(const viewport of viewports)test(`current company and privacy information at ${viewport.width}x${viewport.height}`,async({page},testInfo)=>{
