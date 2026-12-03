@@ -1,0 +1,16 @@
+# DealerOS root deployments must not package the independently deployed site.
+apps/bikebuyer-uk/**
+
+# Keep local/generated files and private configuration out of root uploads.
+.git
+.next
+node_modules
+.vercel
+.env*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+design-references/current
+design-references/failures
+design-references/report
+design-references/tmp

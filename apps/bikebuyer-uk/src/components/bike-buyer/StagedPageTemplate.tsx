@@ -1,0 +1,69 @@
+import {ContactDetails} from './ContactDetails';
+import {preservedArticleBlocks} from '@/content/bike-buyer-preservation';
+import {helpTopics,variedPurchases} from '@/content/bike-buyer-help';
+import {manufacturers} from '@/content/bike-buyer-home';
+import media from '../../../data/bike-buyer/media-provenance.json';
+import {bikeBuyerBreadcrumbs} from '@/content/bike-buyer-breadcrumbs';
+import {bikeBuyerSourceRedirect} from '@/content/bike-buyer-redirects';
+import {notFound} from 'next/navigation';
+import Image from 'next/image';
+import {createElement,type ReactNode} from 'react';
+import type {PreviewSnapshot} from '@/content/cms-page-renderer';
+import {resolveBrandLink} from '@/content/brand-links';
+import {stagedPages,relatedPurchases,explicitRelations} from '@/content/bike-buyer-staging';
+import type {HomepageContext} from './HomepageTemplate';
+import {PreviewHeader,PreviewFooter} from './BrandFrame';
+import {PreviewSeo} from './PreviewSeo';
+import {ValuationJourney} from '../valuation/ValuationJourney';
+import s from './homepage-template.module.css';
+import d from './staged-page.module.css';
+type Block={tag:string;text:string;links:{href:string;text:string}[]};
+type Picture={src:string;width:number;height:number;alt:string;title?:string;caption?:string};
+function target(path:string,c:HomepageContext){const canonical=c.brandId==='bike-buyer-uk'?bikeBuyerSourceRedirect(path):null;return resolveBrandLink(c.pages,c.brandId,canonical??path,c.previewBase!==undefined?{basePath:c.previewBase||'/',availablePaths:c.availablePaths,allowNoindexPaths:c.allowNoindexPaths}:undefined);}
+function linkedText(block:Block,c:HomepageContext){
+ const result:ReactNode[]=[];let cursor=0;
+ for(const link of block.links??[]){const label=link.text.trim(),at=block.text.indexOf(label,cursor);if(!label||at<0)continue;result.push(block.text.slice(cursor,at));let href:string|null=null;
+  try{const u=new URL(link.href,'https://www.bikebuyeruk.co.uk');if(['www.bikebuyeruk.co.uk','bikebuyeruk.co.uk'].includes(u.hostname))href=target(u.pathname,c);else if(['https:','mailto:','tel:'].includes(u.protocol))href=u.href;}catch{/* Keep unresolved source labels readable. */}
+  result.push(href?<a key={`${at}-${result.length}`} href={href}>{label}</a>:label);cursor=at+label.length;
+ }
+ result.push(block.text.slice(cursor));return result;
+}
+function Picture({image,priority=false}:{image:Picture;priority?:boolean}){return <Image src={image.src} alt={image.alt} title={image.title} width={image.width} height={image.height} sizes="(max-width: 700px) 100vw, 760px" style={{maxWidth:image.width,marginInline:'auto'}} priority={priority}/>;}
+export function StagedPageTemplate({page,context:c,pageNumber=1}:{page:PreviewSnapshot;context:HomepageContext;pageNumber?:number}){
+ const article=page.modules.find(m=>m.type==='bb-article'),fields=article?.fields??{},image=fields.image as Picture|undefined;
+ const catalog=c.contentPages??stagedPages;
+ const isArchive=page.type==='archive'||page.sourceArchive===true;
+ const crumbs=bikeBuyerBreadcrumbs(page,catalog,path=>!!target(path,c));
+ const base=c.previewBase??'',valuation=target('/get-a-valuation/',c),privacy=target('/privacy-policy/',c),terms=target('/terms-and-conditions/',c);
+ let listings:PreviewSnapshot[]=[];
+ if(page.sourceArchive){const paths=explicitRelations(page).filter(l=>l.relationship==='source-archive-purchase').map(l=>l.pageId);listings=catalog.filter(p=>paths.includes(p.path));}
+ else if(isArchive){
+  listings=catalog.filter(p=>page.path==='/bike/'||page.path==='/explore-bikes/'?p.type==='purchase':page.path==='/blog/'?p.type==='guide':page.path==='/about-us/areas-we-serve/'?p.type==='location':p.type==='manufacturer'&&(page.path!=='/sell-your-scooter/'||p.path.includes('scooter')));
+ }else listings=c.contentPages?catalog.filter(p=>p.type==='purchase'&&p.path!==page.path&&explicitRelations(p).some(l=>l.pageId===page.path)):relatedPurchases(page);
+ // Staged source pages are not a license to leak other tenants' catalogue records.
+ if(!isArchive&&['faq','guide','company'].includes(page.type)&&!listings.length)listings=variedPurchases(catalog,page.path);
+ listings=listings.filter(p=>!!target(p.path,c));
+ const pages=Math.max(1,Math.ceil(listings.length/12)),current=Math.max(1,Math.min(pageNumber,pages));
+ if(!Number.isInteger(pageNumber)||pageNumber<1||pageNumber>pages||!isArchive&&pageNumber>1)notFound();
+ const selected=isArchive?listings.slice((current-1)*12,current*12):listings.slice(0,6);
+ const related=page.type==='archive'?[]:explicitRelations(page).filter(l=>!l.pageId.startsWith('/bike/')&&target(l.pageId,c)).sort((a,b)=>{const rank=(r:typeof a)=>r.relationship==='geography-parent'?-2:r.relationship==='relevant-faq'?4:r.relationship==='nearby-location'?3:r.pageId.startsWith('/sell-your-')?0:r.pageId.startsWith('/bike-model/')?1:r.pageId.startsWith('/bike-place/')||r.pageId.startsWith('/sell-my-bike-in-')?2:5;return rank(a)-rank(b);});
+ const visibleBlocks=preservedArticleBlocks(page);
+ return <div className={s.site} data-brand="bike-buyer-uk"><PreviewHeader base={base} context={c}/><main id="bike-main"><PreviewSeo path={page.path} title={page.title} page={page} breadcrumbs={crumbs}/>
+ {page.type==='valuation'?<ValuationJourney heading={page.h1} intro={typeof fields.intro==='string'?fields.intro:undefined} privacyUrl={privacy} termsUrl={terms} contactUrl={target('/about-us/contact-us/',c)} faqUrl={target('/faqs/',c)}/>:<>
+ <header className={d.intro}><div className={d.container}><nav aria-label="Breadcrumb">{crumbs.map((crumb,i)=><span key={crumb.path}>{i>0&&<span aria-hidden="true"> / </span>}{i<crumbs.length-1&&target(crumb.path,c)?<a href={target(crumb.path,c)!}>{crumb.label}</a>:<span aria-current="page">{crumb.label}</span>}</span>)}</nav><h1>{page.h1}</h1>{page.type==='purchase'?<p>From our motorcycle purchase archive.</p>:page.type!=='legal'&&<p>Personal offers. Free mainland collection. Payment before loading.</p>}{valuation&&page.type!=='legal'&&<a href={valuation} className={`${s.button} bbuk-primary`}>Request a personal valuation →</a>}</div></header>
+ {page.path==='/about-us/contact-us/'&&<section className={`${d.container} ${d.contactActions}`} aria-label="Contact Bike Buyer UK"><ContactDetails/></section>}
+ {page.path==='/faqs/'&&<section className={`${d.container} ${d.helpTopics}`} aria-label="FAQ topics"><h2>Find answers about selling your motorcycle</h2><div>{helpTopics.filter(t=>target(t.path,c)).map(t=><a key={t.path} href={target(t.path,c)!}>{t.label} →</a>)}</div></section>}
+ {(visibleBlocks.length>0||image||related.length>0)&&<div className={`${d.container} ${d.content}`}>
+ <article aria-label="Motorcycle buying information">{page.type==='purchase'&&<dl className={d.purchaseFacts}><div><dt>Motorcycle</dt><dd>{page.h1}</dd></div>{related.filter(l=>/^\/sell-your-|^\/bike-model\/|^\/sell-my-bike-in-/.test(l.pageId)).slice(0,4).map(l=><div key={l.pageId}><dt>{l.pageId.startsWith('/sell-your-')?'Manufacturer':l.pageId.startsWith('/bike-model/')?'Model archive':'Collection area'}</dt><dd><a href={target(l.pageId,c)!}>{l.label}</a></dd></div>)}</dl>}{image&&<figure className={d.primaryImage}><Picture image={image} priority/>{image.caption&&<figcaption>{image.caption}</figcaption>}</figure>}
+ {visibleBlocks.map((b,i)=>{const tag=['p','h2','h3','h4','li'].includes(b.tag)?b.tag:'p';return createElement(tag==='li'?'ul':tag,{key:i},tag==='li'?<li>{linkedText(b,c)}</li>:linkedText(b,c));})}
+ </article>
+ {related.length>0&&<aside className={d.related}><h2>Useful next steps</h2><ul>{related.slice(0,12).map(l=><li key={l.pageId}><a href={target(l.pageId,c)!}>{l.label} →</a></li>)}</ul></aside>}
+ </div>}
+ {['manufacturer','model','location'].includes(page.type)&&related.some(l=>l.relationship==='relevant-faq')&&<section className={`${d.container} ${d.contextFaq}`}><h2>Valuation, collection and payment questions</h2><p>Find out how a personal offer works and what to prepare before selling your motorcycle.</p><ul>{related.filter(l=>l.relationship==='relevant-faq').map(l=><li key={l.pageId}><a href={target(l.pageId,c)!}>{l.label} →</a></li>)}</ul></section>}
+ {selected.length>0&&<section className={`${d.container} ${d.listing}`}><h2>{isArchive?page.sourceArchive?'Browse the original purchase archive':page.path==='/bike/'||page.path==='/explore-bikes/'?'Browse the purchase archive':page.path==='/blog/'?'Selling guides':page.path==='/about-us/areas-we-serve/'?'Collection areas':'Find your motorcycle brand':['faq','guide','company'].includes(page.type)?'Motorcycles & scooters we’ve bought':'Related motorcycle purchases'}</h2><div className={d.grid}>{selected.map(p=>{const brand=manufacturers.find(m=>m.id===p.path||p.path.startsWith(m.id.replace(/-(?:motorcycle|scooter)\/$/,'-'))),logo=brand?media.find(m=>m.id===brand.image):null;const image=p.type==='manufacturer'?(logo?{src:logo.path,width:logo.width,height:logo.height,alt:brand!.name}:undefined):p.modules.find(m=>m.type==='bb-article')?.fields.image as Picture|undefined;const relations=p.type==='manufacturer'?[]:explicitRelations(p).filter(l=>l.pageId!==p.path&&(/sell-your-.*(?:motorcycle|scooter)/.test(l.pageId)||l.pageId.startsWith('/sell-my-bike-in-'))&&target(l.pageId,c));return <article key={p.path} className={p.type==='manufacturer'?d.brandCard:undefined}>{image&&<a href={target(p.path,c)!} tabIndex={-1} aria-hidden="true"><Picture image={image}/></a>}<div><h3><a href={target(p.path,c)!}>{p.h1}</a></h3><a href={target(p.path,c)!}>{p.type==='purchase'?'View purchased motorcycle':p.type==='manufacturer'?p.h1:'Read more'} →</a>{relations.length>0&&<ul>{relations.slice(0,2).map(l=><li key={l.pageId}><a href={target(l.pageId,c)!}>{l.label} →</a></li>)}</ul>}</div></article>;})}</div>
+ {isArchive&&pages>1&&<nav aria-label="Pagination" className={d.pagination}>{current>1&&<a rel="prev" href={`${target(page.path,c)}?page=${current-1}`}>← Previous</a>}<span>Page {current} of {pages}</span>{current<pages&&<a rel="next" href={`${target(page.path,c)}?page=${current+1}`}>Next →</a>}</nav>}
+ </section>}
+ {valuation&&page.type!=='legal'&&<section className={d.cta}><div className={d.container}><h2>Sell your motorbike to Bike Buyer UK</h2><p>Tell us about your motorcycle or scooter for a personal offer.</p><a href={valuation} className={`${s.button} bbuk-primary`}>Enter your make &amp; model →</a></div></section>}
+ </>}
+ </main><PreviewFooter base={base} context={c}/></div>;
+}

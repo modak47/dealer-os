@@ -48,3 +48,11 @@ next-env.d.ts
 # python
 __pycache__/
 *.py[cod]
+
+# Standalone Bike Buyer app generated files (its source stays tracked).
+/apps/bikebuyer-uk/node_modules/
+/apps/bikebuyer-uk/.next/
+/apps/bikebuyer-uk/.vercel/
+/apps/bikebuyer-uk/out/
+/apps/bikebuyer-uk/build/
+/supabase/.temp/

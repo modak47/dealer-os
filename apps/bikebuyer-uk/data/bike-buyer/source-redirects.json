@@ -1,0 +1,147 @@
+[
+  {
+    "from": "/our-unique-approach/",
+    "to": "/about-us/our-unique-approach/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/contact-us/",
+    "to": "/about-us/contact-us/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/payment-and-collection/",
+    "to": "/faqs/payment-and-collection/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/",
+    "to": "/bike/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/aprilia-sr-50-scooter-purchased-in-croydon-london/",
+    "to": "/bike/aprilia-sr-50-scooter-purchased-in-croydon-london/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+    "to": "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/",
+    "to": "/bike/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+    "to": "/bike/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/honda-cb125f-motorcycle-purchased-in-totton-hampshire/",
+    "to": "/bike/honda-cb125f-motorcycle-purchased-in-totton-hampshire/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+    "to": "/bike/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/",
+    "to": "/bike/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/honda-cbr600rr-motorcycle-purchased-in-southall-london/",
+    "to": "/bike/honda-cbr600rr-motorcycle-purchased-in-southall-london/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+    "to": "/bike/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/",
+    "to": "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/honda-pcx-125-scooter-purchased-in-snodland-kent/",
+    "to": "/bike/honda-pcx-125-scooter-purchased-in-snodland-kent/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+    "to": "/bike/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/",
+    "to": "/bike/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+    "to": "/bike/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/peugeot-django-125-scooter-purchased-in-hove-sussex/",
+    "to": "/bike/peugeot-django-125-scooter-purchased-in-hove-sussex/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/",
+    "to": "/bike/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/",
+    "to": "/bike/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/",
+    "to": "/bike/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/",
+    "to": "/bike/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+    "to": "/bike/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/",
+    "to": "/bike/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/",
+    "to": "/bike/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/",
+    "to": "/bike/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/",
+    "to": "/bike/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/",
+    "sourceStatus": 301
+  },
+  {
+    "from": "/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+    "to": "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+    "sourceStatus": 301
+  }
+]

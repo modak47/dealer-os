@@ -1,0 +1,19 @@
+.details {
+  display: grid;
+  gap: 4px;
+  margin-top: 16px;
+  font-style: normal;
+}
+
+.details a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  width: fit-content;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.details p {
+  margin-top: 8px;
+}

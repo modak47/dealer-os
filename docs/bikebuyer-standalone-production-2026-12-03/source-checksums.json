@@ -1,0 +1,2344 @@
+{
+  "source_repository": "https://github.com/modak47/motorcycle-cms",
+  "source_commit": "701d1b43a29303c0daec253ad902275f858be91e",
+  "backup": {
+    "file": "sean-bikebuyer-original-701d1b4.zip",
+    "sha256": "15e9bb6eadb2b92ea481b36f334027f07b9d0e58afc11d69df93f32d7e89b220",
+    "kind": "Git archive of one exact commit; not a full-history backup",
+    "tracked_files": 1448
+  },
+  "copy_repository": "https://github.com/modak47/dealer-os",
+  "copy_base_commit": "782c5545f973bdf2bcdf19c2f102707d9ba667b4",
+  "copy_branch": "codex/bikebuyer-standalone-production-20261203",
+  "copy_directory": "apps/bikebuyer-uk",
+  "original_tracked_content_comparison": {
+    "text_line_endings_normalized": true,
+    "differences": []
+  },
+  "ui_scope": [
+    "src/components/bike-buyer/**",
+    "src/content/**",
+    "data/bike-buyer/**",
+    "public/bike-buyer/**",
+    "src/app/globals.css",
+    "src/app/bike-buyer.css"
+  ],
+  "ui_file_counts": {
+    "identical": 281,
+    "line-endings-only": 44,
+    "modified": 2,
+    "added-adapter": 3
+  },
+  "ui_files": [
+    {
+      "path": "data/bike-buyer/asset-url-aliases.json",
+      "status": "line-endings-only",
+      "bytes": 41255,
+      "source_sha256": "df706d3570937d957387d0d36cafc6cb63274c2151c561c20b561e9a998486d5",
+      "copy_sha256": "bb8ab6c5a87e6ee6cdbada4ba0b3ac1f63e0450908a3f55aa62889c7f67f88b1"
+    },
+    {
+      "path": "data/bike-buyer/design-source-pages.json",
+      "status": "line-endings-only",
+      "bytes": 369768,
+      "source_sha256": "aad035f21678b0ab8b18a6c2f71b12b29a2acd841edfc2bdb9ffcd18c9cfe342",
+      "copy_sha256": "40350290e05d4e2c6b937dd7e43e5ba895cb72e611176fb82d7af4072394700f"
+    },
+    {
+      "path": "data/bike-buyer/editorial-redirects.json",
+      "status": "line-endings-only",
+      "bytes": 196,
+      "source_sha256": "c2ba9ccf3e9a192ec3a2565fdedd150fde3f844b4e674c8e2b59a083adb21329",
+      "copy_sha256": "9a4d9f88374fe6ef24664e848c16dc5b7ad58c46fb3e6ed20a9faef21f934eca"
+    },
+    {
+      "path": "data/bike-buyer/frontend-source-integrity.json",
+      "status": "added-adapter",
+      "bytes": 78377,
+      "source_sha256": null,
+      "copy_sha256": "09a3fb301b64ad0e2dee4d84db011b489b2c2b49a411813de22653728f7e59ff"
+    },
+    {
+      "path": "data/bike-buyer/homepage-draft.json",
+      "status": "line-endings-only",
+      "bytes": 36739,
+      "source_sha256": "9e0cd8ce20a3908bc0003c4aac25a1aebe75bc84f83c789ece5fb8b6bbcf8e24",
+      "copy_sha256": "9030c0b7332193bf25d49166aa77b05a16dde66512e763971144b1b98d14885a"
+    },
+    {
+      "path": "data/bike-buyer/legacy-media-routes.json",
+      "status": "line-endings-only",
+      "bytes": 90368,
+      "source_sha256": "834077b13cbd5886a103fc1862d18e1a4e01b49e95d6ff1438fba25c66561057",
+      "copy_sha256": "f6973e8c525a63b832537a4ab4bf04949874707c2db63aba65d20c1796857b7b"
+    },
+    {
+      "path": "data/bike-buyer/media-provenance.json",
+      "status": "line-endings-only",
+      "bytes": 14216,
+      "source_sha256": "a1f7237fd29d1218977ed8a4c60d9e3db640b43a60e849d47efd159da2955886",
+      "copy_sha256": "f30dc5d01383f08c1728c19a7537d54b787d5bbaa8a201af7f0861eddd287e15"
+    },
+    {
+      "path": "data/bike-buyer/preview-source-copy.json",
+      "status": "line-endings-only",
+      "bytes": 28503,
+      "source_sha256": "1a87c2ba0be7f18a2765788c5419e2106aced74673f38362e053a1de66ecc087",
+      "copy_sha256": "4785f0fe79f8334bf4686a0c4ceeb25e64115c55ed728562b0903a3684ab48f2"
+    },
+    {
+      "path": "data/bike-buyer/review-provenance.json",
+      "status": "line-endings-only",
+      "bytes": 20888,
+      "source_sha256": "6b8ac7071390203aba0100b410c2b96c8fb0998ada5542c888d420fcfbb899a7",
+      "copy_sha256": "5584adae52a949ef2a0a1d27e083f742d6bef5ef28de3b4f23a74204b065e0c7"
+    },
+    {
+      "path": "data/bike-buyer/site-page-registry.json",
+      "status": "line-endings-only",
+      "bytes": 137697,
+      "source_sha256": "de1d535a3f4750d971c71d6c2216a517224090d3bc18f6aa24fc74dc960189ec",
+      "copy_sha256": "26bfd4fef208be21833a2afe2db3bc31abd6bb88778cee9a11046d48cc9f0242"
+    },
+    {
+      "path": "data/bike-buyer/source-redirects.json",
+      "status": "line-endings-only",
+      "bytes": 5011,
+      "source_sha256": "7b163b1f3efebcc53da65bd9803873f8687549d0f83cfe4b33d2448f17ff3822",
+      "copy_sha256": "20cb874fa885efe79a7a82d7a466f24db4f42c7f080cb3059092a1cfc52f0cbd"
+    },
+    {
+      "path": "data/bike-buyer/staged-pages.json",
+      "status": "line-endings-only",
+      "bytes": 6087663,
+      "source_sha256": "b8b4af31e0cefbdb050387873f99aa9622c43bb71b24982f18e0946c2dfb1f90",
+      "copy_sha256": "3b16070aaed2ebc0be4476fd70a97d504821c5c9a152d0fde3c8a75c2d1fc1f3"
+    },
+    {
+      "path": "public/bike-buyer/bmw-bike-0ad52e07d3.webp",
+      "status": "identical",
+      "bytes": 1162466,
+      "source_sha256": "0ad52e07d37de53a49460fb6e7f53f0b7dfc101597de678ae4dc763471a89f78",
+      "copy_sha256": "0ad52e07d37de53a49460fb6e7f53f0b7dfc101597de678ae4dc763471a89f78"
+    },
+    {
+      "path": "public/bike-buyer/bmw.webp",
+      "status": "identical",
+      "bytes": 13026,
+      "source_sha256": "6a57ad0335de6b114d290863c9e2c7e624b73979d1b8641e18fd0a5fed852183",
+      "copy_sha256": "6a57ad0335de6b114d290863c9e2c7e624b73979d1b8641e18fd0a5fed852183"
+    },
+    {
+      "path": "public/bike-buyer/ducati-cutout.png",
+      "status": "identical",
+      "bytes": 2267862,
+      "source_sha256": "791d17990312bd1a6f2ea1e4ffd326550bdd9445a262c012733ecdd5a35e6c18",
+      "copy_sha256": "791d17990312bd1a6f2ea1e4ffd326550bdd9445a262c012733ecdd5a35e6c18"
+    },
+    {
+      "path": "public/bike-buyer/ducati.webp",
+      "status": "identical",
+      "bytes": 6842,
+      "source_sha256": "1b2a6a63927fdba19c1c659f3b2b3ddfe39dd9969e6902431ca307f6ddc39957",
+      "copy_sha256": "1b2a6a63927fdba19c1c659f3b2b3ddfe39dd9969e6902431ca307f6ddc39957"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-collection.webp",
+      "status": "identical",
+      "bytes": 271984,
+      "source_sha256": "103fabd7298464d59ed15df9640aa5e2f1a91f5fa63bb3aab6b77cdab6b0cec7",
+      "copy_sha256": "103fabd7298464d59ed15df9640aa5e2f1a91f5fa63bb3aab6b77cdab6b0cec7"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-details.webp",
+      "status": "identical",
+      "bytes": 229328,
+      "source_sha256": "a9dd9247aaa2ec38b1dd34382eb3d962686120b0b2950fb30d481c55aed7fe32",
+      "copy_sha256": "a9dd9247aaa2ec38b1dd34382eb3d962686120b0b2950fb30d481c55aed7fe32"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-hero-adventure-wide.webp",
+      "status": "identical",
+      "bytes": 230376,
+      "source_sha256": "3e5f53125b3e86baacb16b5a01c06301f7694513e3d64af62ef004de3f7787bc",
+      "copy_sha256": "3e5f53125b3e86baacb16b5a01c06301f7694513e3d64af62ef004de3f7787bc"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-hero-classic.webp",
+      "status": "identical",
+      "bytes": 304608,
+      "source_sha256": "be7bac1e1f0aa6c38786dd594ebb8189d8692c20c0935a074bc16667b6c34d9d",
+      "copy_sha256": "be7bac1e1f0aa6c38786dd594ebb8189d8692c20c0935a074bc16667b6c34d9d"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-hero-integrated.webp",
+      "status": "identical",
+      "bytes": 227452,
+      "source_sha256": "d72b739eeeba64ec5219c160200b6beee2c399f936c15dd881017137b5f1d195",
+      "copy_sha256": "d72b739eeeba64ec5219c160200b6beee2c399f936c15dd881017137b5f1d195"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-hero-reference.webp",
+      "status": "identical",
+      "bytes": 288150,
+      "source_sha256": "15e15d7b4499460c6ea548f8197481c17e9b02b05d7c87ba2e238984429160ca",
+      "copy_sha256": "15e15d7b4499460c6ea548f8197481c17e9b02b05d7c87ba2e238984429160ca"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-hero-refined.webp",
+      "status": "identical",
+      "bytes": 465520,
+      "source_sha256": "585c2494f5f94b81bedaed488df2f2ac85c7aa14b92becb603df68b56a702596",
+      "copy_sha256": "585c2494f5f94b81bedaed488df2f2ac85c7aa14b92becb603df68b56a702596"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-hero-wide.webp",
+      "status": "identical",
+      "bytes": 414116,
+      "source_sha256": "e8ee5b6bb26320a1e1787a3015f24022cd637973ced8f7a3b594e03caafbb438",
+      "copy_sha256": "e8ee5b6bb26320a1e1787a3015f24022cd637973ced8f7a3b594e03caafbb438"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-hero.webp",
+      "status": "identical",
+      "bytes": 337914,
+      "source_sha256": "08dacd665b6f484fec8f1cedadc9f6f305293330a21bf4fb16151095bbb64e16",
+      "copy_sha256": "08dacd665b6f484fec8f1cedadc9f6f305293330a21bf4fb16151095bbb64e16"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-offer.webp",
+      "status": "identical",
+      "bytes": 354562,
+      "source_sha256": "a70108ce647ec7240f1037f836ad74129841bfb60c10868bfd69bacfd09f0b3f",
+      "copy_sha256": "a70108ce647ec7240f1037f836ad74129841bfb60c10868bfd69bacfd09f0b3f"
+    },
+    {
+      "path": "public/bike-buyer/editorial/editorial-workshop.webp",
+      "status": "identical",
+      "bytes": 351574,
+      "source_sha256": "3f3a9f54c4d76a785c3cc30fc7470fab10cfe5e0842fcb106204a70af278c5e5",
+      "copy_sha256": "3f3a9f54c4d76a785c3cc30fc7470fab10cfe5e0842fcb106204a70af278c5e5"
+    },
+    {
+      "path": "public/bike-buyer/harley.webp",
+      "status": "identical",
+      "bytes": 13210,
+      "source_sha256": "13f53982b468bffda9ae70c8c225db273c459246630bb40cee23d57195c5a873",
+      "copy_sha256": "13f53982b468bffda9ae70c8c225db273c459246630bb40cee23d57195c5a873"
+    },
+    {
+      "path": "public/bike-buyer/hero-5f0648d363.webp",
+      "status": "identical",
+      "bytes": 1157438,
+      "source_sha256": "5f0648d36375e0f723c4409b66fb6b14a3addc84ce692cf5d65262da565700b9",
+      "copy_sha256": "5f0648d36375e0f723c4409b66fb6b14a3addc84ce692cf5d65262da565700b9"
+    },
+    {
+      "path": "public/bike-buyer/honda-bike-1307b5158c.webp",
+      "status": "identical",
+      "bytes": 1115908,
+      "source_sha256": "1307b5158c9e23d6e7b35d3b3bc60b2e00dce5cdee4c74d2da124c83e63358a3",
+      "copy_sha256": "1307b5158c9e23d6e7b35d3b3bc60b2e00dce5cdee4c74d2da124c83e63358a3"
+    },
+    {
+      "path": "public/bike-buyer/honda.webp",
+      "status": "identical",
+      "bytes": 13216,
+      "source_sha256": "4fed404c65dbd9a85124fcf2e62b98790a04f2d874b57bd208e35ca43de5a0c5",
+      "copy_sha256": "4fed404c65dbd9a85124fcf2e62b98790a04f2d874b57bd208e35ca43de5a0c5"
+    },
+    {
+      "path": "public/bike-buyer/imported/AJS-Cadwell-125-motorcycle-purchased-in-Pagham-Hampshire-Bike-Buyer-UK-60321796298b.webp",
+      "status": "identical",
+      "bytes": 412322,
+      "source_sha256": "bb1a51ee75e9c3c3cfcd93ae28b33f246862c8f33f32ddaef31b2ae0dcf45ee5",
+      "copy_sha256": "bb1a51ee75e9c3c3cfcd93ae28b33f246862c8f33f32ddaef31b2ae0dcf45ee5"
+    },
+    {
+      "path": "public/bike-buyer/imported/Aprilia-SR-125-GT-scooter-purchased-in-Barnet-London-Bike-Buyer-UK-0ae060e02ffb.webp",
+      "status": "identical",
+      "bytes": 335470,
+      "source_sha256": "2c1f52668b1949d2d8f2fc530d3c620fe19ed455e71ba899ea46520627d139bf",
+      "copy_sha256": "2c1f52668b1949d2d8f2fc530d3c620fe19ed455e71ba899ea46520627d139bf"
+    },
+    {
+      "path": "public/bike-buyer/imported/Aprilia-SR-50-motorcycle-purchased-in-Croydon-London-Bike-Buyer-UK-6a1ecf491a87.webp",
+      "status": "identical",
+      "bytes": 161572,
+      "source_sha256": "0d52d712539b82365227be558105ad1c75020367a47f29ce6105b563d34f8635",
+      "copy_sha256": "0d52d712539b82365227be558105ad1c75020367a47f29ce6105b563d34f8635"
+    },
+    {
+      "path": "public/bike-buyer/imported/aprilia-sx-125-motorcycle-purchased-in-Folkestone-Kent-Bike-Buyer-UK-c8f1a96f5fce.webp",
+      "status": "identical",
+      "bytes": 457348,
+      "source_sha256": "73e402b9b6e88712b92ed71b53461e208c5ff0037f3c9c0c3fa63c7cc119d4a1",
+      "copy_sha256": "73e402b9b6e88712b92ed71b53461e208c5ff0037f3c9c0c3fa63c7cc119d4a1"
+    },
+    {
+      "path": "public/bike-buyer/imported/aprilia-sx-125-motorcycle-purchased-in-Richmond-London-Bike-Buyer-UK-Instant-Motorcycle-Buyers-a15c502f498a.webp",
+      "status": "identical",
+      "bytes": 467016,
+      "source_sha256": "823a58a0745feeb4b69b9293a1360abee4ac96b586d32c9939914ce1d3b879bc",
+      "copy_sha256": "823a58a0745feeb4b69b9293a1360abee4ac96b586d32c9939914ce1d3b879bc"
+    },
+    {
+      "path": "public/bike-buyer/imported/benelli-bn125-motorcycle-purchased-in-Herne-Bay-Kent-Bike-Buyer-UK-c2b0224d2a43.webp",
+      "status": "identical",
+      "bytes": 161796,
+      "source_sha256": "c207fb6e8456737946dcfbe7ad853140c5fdcb09da6eee8153ce4319cbd19af8",
+      "copy_sha256": "c207fb6e8456737946dcfbe7ad853140c5fdcb09da6eee8153ce4319cbd19af8"
+    },
+    {
+      "path": "public/bike-buyer/imported/bmw-c400-gt-scooter-purchased-in-Worthing-Sussex-Bike-Buyer-UK-72d96ee1c59d.webp",
+      "status": "identical",
+      "bytes": 333190,
+      "source_sha256": "04086ff730490d2b74969ebadbb0882edec3f394bf7116aeee9db5ce9a2763a2",
+      "copy_sha256": "04086ff730490d2b74969ebadbb0882edec3f394bf7116aeee9db5ce9a2763a2"
+    },
+    {
+      "path": "public/bike-buyer/imported/bmw-c400gt-motorcycle-purchased-in-Farnham-Surrey-Bike-Buyer-UK-de4fad5cf3b9.webp",
+      "status": "identical",
+      "bytes": 503208,
+      "source_sha256": "6e0bc838fc1123ad48d778ab6d06bdeb281ebbc29f6ee291f439bdb93d84c44e",
+      "copy_sha256": "6e0bc838fc1123ad48d778ab6d06bdeb281ebbc29f6ee291f439bdb93d84c44e"
+    },
+    {
+      "path": "public/bike-buyer/imported/bmw-g310r-motorcycle-purchased-in-Sittingbourne-Kent-Bike-Buyer-UK-7e10e288e3d6.webp",
+      "status": "identical",
+      "bytes": 169036,
+      "source_sha256": "c170a653659b1e0c7b6e2a3c8b25eb6bc04617ede304aa02ec4d5a9f6f6ec6a5",
+      "copy_sha256": "c170a653659b1e0c7b6e2a3c8b25eb6bc04617ede304aa02ec4d5a9f6f6ec6a5"
+    },
+    {
+      "path": "public/bike-buyer/imported/BMW-R1200GS-motorcycle-purchased-in-Brighton-Sussex-We-Buy-Any-Bike-Bike-Buyer-UK-8996ab5feeb5.webp",
+      "status": "identical",
+      "bytes": 308138,
+      "source_sha256": "4d0f2b14c9e87ced362f68b72ba2586a2dea2039f1bd4a3e909f6d4d0415e36d",
+      "copy_sha256": "4d0f2b14c9e87ced362f68b72ba2586a2dea2039f1bd4a3e909f6d4d0415e36d"
+    },
+    {
+      "path": "public/bike-buyer/imported/bmw-r1200rt-motorcycle-purchased-in-Dartford-Kent-Bike-Buyer-UK-decc7a05026a.webp",
+      "status": "identical",
+      "bytes": 443462,
+      "source_sha256": "4664575287d903b37556e59993a6c31a404aede1421aec360006277a173a641f",
+      "copy_sha256": "4664575287d903b37556e59993a6c31a404aede1421aec360006277a173a641f"
+    },
+    {
+      "path": "public/bike-buyer/imported/bmw-r1200rt-motorcycle-purchased-in-Horley-Surrey-Bike-Buyer-UK-8645d3626661.webp",
+      "status": "identical",
+      "bytes": 324848,
+      "source_sha256": "721eb72c7f8e3b515ae31035c77d393ee8ff8010f48da04267b71e6326de90bf",
+      "copy_sha256": "721eb72c7f8e3b515ae31035c77d393ee8ff8010f48da04267b71e6326de90bf"
+    },
+    {
+      "path": "public/bike-buyer/imported/bmw-r1200rt-motorcycle-purchased-in-Petersfield-Hampshire-Bike-Buyer-UK-754f58b0735f.webp",
+      "status": "identical",
+      "bytes": 165450,
+      "source_sha256": "5a1bc69459c5b0ecbe1dd0f39d44cfaee061596e41e11472745e753c65f89884",
+      "copy_sha256": "5a1bc69459c5b0ecbe1dd0f39d44cfaee061596e41e11472745e753c65f89884"
+    },
+    {
+      "path": "public/bike-buyer/imported/bmw-s1000r-motorcycle-purchased-in-Virginia-Water-Surrey-Bike-Buyer-UK-308492553d07.webp",
+      "status": "identical",
+      "bytes": 487256,
+      "source_sha256": "88d4ded58ab549ef9ebe1f008d55dd6aa3539871c232238dca1d0c850ca70ec6",
+      "copy_sha256": "88d4ded58ab549ef9ebe1f008d55dd6aa3539871c232238dca1d0c850ca70ec6"
+    },
+    {
+      "path": "public/bike-buyer/imported/bsa-goldstar-650-motorcycle-purchased-in-Tonbridge-Kent-Bike-Buyer-UK-bb6085d5bc38.webp",
+      "status": "identical",
+      "bytes": 482076,
+      "source_sha256": "d41195a2f383a83cc2b2c891978195fba85c2620f89b83e8fa0d13ef05a7d08e",
+      "copy_sha256": "d41195a2f383a83cc2b2c891978195fba85c2620f89b83e8fa0d13ef05a7d08e"
+    },
+    {
+      "path": "public/bike-buyer/imported/ccm-r30-motorcycle-purchased-in-Camden-London-Bike-Buyer-UK-a5bd2725288a.webp",
+      "status": "identical",
+      "bytes": 426144,
+      "source_sha256": "40f3d47cbd3163b3430b7d705e269d5cadd01ad6f38bb63d27fdec055e87eaa3",
+      "copy_sha256": "40f3d47cbd3163b3430b7d705e269d5cadd01ad6f38bb63d27fdec055e87eaa3"
+    },
+    {
+      "path": "public/bike-buyer/imported/Ducati-Monster-S2R-1000-motorcycle-purchased-in-Brighton-Sussex-Bike-Buyer-UK-5477ba92b1c4.webp",
+      "status": "identical",
+      "bytes": 396784,
+      "source_sha256": "fc4da1adfc8bf07e229d290c712d52c7a6c6b6a0b94bdd11d1b9bb6b551f8370",
+      "copy_sha256": "fc4da1adfc8bf07e229d290c712d52c7a6c6b6a0b94bdd11d1b9bb6b551f8370"
+    },
+    {
+      "path": "public/bike-buyer/imported/ducati-scrambler-800-icon-motorcycle-purchased-in-Waterlooville-Hampshire-Bike-Buyer-UK-9847ce429c05.webp",
+      "status": "identical",
+      "bytes": 492738,
+      "source_sha256": "d91d2e75718ac49a1c9c438400a5fb2f4b7a1847e9df8775f0cebbbea86046f7",
+      "copy_sha256": "d91d2e75718ac49a1c9c438400a5fb2f4b7a1847e9df8775f0cebbbea86046f7"
+    },
+    {
+      "path": "public/bike-buyer/imported/ducati-scrambler-800-motorcycle-purchased-in-Whiteley-Hampshire-Bike-Buyer-UK-Instant-Motorcycle-Buyers-9883ed1867b1.webp",
+      "status": "identical",
+      "bytes": 354782,
+      "source_sha256": "aeb70ab6bad330b4cdb8b563460f916216054d375bf918d39a3db3de70ebb575",
+      "copy_sha256": "aeb70ab6bad330b4cdb8b563460f916216054d375bf918d39a3db3de70ebb575"
+    },
+    {
+      "path": "public/bike-buyer/imported/Ducati-Supersport-950-motorcycle-purchased-in-Hastings-Sussex-Bike-Buyer-UK-6c456c3e51cd.webp",
+      "status": "identical",
+      "bytes": 367726,
+      "source_sha256": "f7a337ceb7f2fe44f7494dd79165ccc16dd3c22d68344c07190c6932531f342e",
+      "copy_sha256": "f7a337ceb7f2fe44f7494dd79165ccc16dd3c22d68344c07190c6932531f342e"
+    },
+    {
+      "path": "public/bike-buyer/imported/Fantic-Caballero-Scrambler-125-motorcycle-purchased-in-Maidstone-Kent-Bike-Buyer-UK-8b90800e7a30.webp",
+      "status": "identical",
+      "bytes": 336098,
+      "source_sha256": "e749c8bba3d0f19fc415c0d031f50968b981067c8809c5744f6246ba1081c7af",
+      "copy_sha256": "e749c8bba3d0f19fc415c0d031f50968b981067c8809c5744f6246ba1081c7af"
+    },
+    {
+      "path": "public/bike-buyer/imported/Harley-Davidson-883-sportster-iron-motorcycle-purchased-in-Harrow-London-Bike-Buyer-UK-b8b36c74ce06.webp",
+      "status": "identical",
+      "bytes": 531400,
+      "source_sha256": "3473c7142b02ea665cce6ac2e60f1cfd80dcd201c1f02b68fd8b4ac32a22b569",
+      "copy_sha256": "3473c7142b02ea665cce6ac2e60f1cfd80dcd201c1f02b68fd8b4ac32a22b569"
+    },
+    {
+      "path": "public/bike-buyer/imported/Harley-Davidson-dyna-fat-bob-motorcycle-purchased-in-Gosport-Hampshire-Bike-Buyer-UK-e9b0d9029982.webp",
+      "status": "identical",
+      "bytes": 254718,
+      "source_sha256": "d5598beb4e7e717bf463496378504d1b7ec69d15795b26548edd54526ad33221",
+      "copy_sha256": "d5598beb4e7e717bf463496378504d1b7ec69d15795b26548edd54526ad33221"
+    },
+    {
+      "path": "public/bike-buyer/imported/Harley-Davidson-Street-750-motorcycle-purchased-in-Crawley-Sussex-Bike-Buyer-UK-9b21febc3cc7.webp",
+      "status": "identical",
+      "bytes": 247674,
+      "source_sha256": "f569eabc1243a53a8b758575acdfadadda54549602ad38fc056e690d25558374",
+      "copy_sha256": "f569eabc1243a53a8b758575acdfadadda54549602ad38fc056e690d25558374"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-adv-350-scooter-purchased-in-Fleet-Hampshire-Bike-Buyer-UK-f573169c2fbd.webp",
+      "status": "identical",
+      "bytes": 400984,
+      "source_sha256": "b92ca5090aeb4b56fcd0cd1303db4cb92e444b1b080f18009e464f303fbf372e",
+      "copy_sha256": "b92ca5090aeb4b56fcd0cd1303db4cb92e444b1b080f18009e464f303fbf372e"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-CB1000R-motorcycle-purchased-in-Guildford-Surrey-Bike-Buyer-UK-89a0873c6508.webp",
+      "status": "identical",
+      "bytes": 304374,
+      "source_sha256": "eed8464a94789ae3079c81e3f9f807c7af8a7ae8e7ab38b8bc722ea42aede4d4",
+      "copy_sha256": "eed8464a94789ae3079c81e3f9f807c7af8a7ae8e7ab38b8bc722ea42aede4d4"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb125f-motorcycle-purchased-in-Egham-Surrey-Bike-Buyer-UK-Fast-Bike-Valuation-b01cd15de359.webp",
+      "status": "identical",
+      "bytes": 131320,
+      "source_sha256": "3966232bc5421079deb92099eab4d13929eadcb67bbb50f92cf3a19024771488",
+      "copy_sha256": "3966232bc5421079deb92099eab4d13929eadcb67bbb50f92cf3a19024771488"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb125f-motorcycle-purchased-in-Romford-London-Bike-Buyer-UK-b8dc975a5e41.webp",
+      "status": "identical",
+      "bytes": 528506,
+      "source_sha256": "8ac09bf18ffed9e7fc4d32cb073ba5fedd1b8dad01a6ad43e17826cf1c729b40",
+      "copy_sha256": "8ac09bf18ffed9e7fc4d32cb073ba5fedd1b8dad01a6ad43e17826cf1c729b40"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb125f-motorcycle-purchased-in-Totton-Hampshire-Bike-Buyer-UK-13151b888956.webp",
+      "status": "identical",
+      "bytes": 441346,
+      "source_sha256": "cfb6ec689a627ca3b6bdc28eec39b9c6cecaed8f3866e59a163c96c828b11841",
+      "copy_sha256": "cfb6ec689a627ca3b6bdc28eec39b9c6cecaed8f3866e59a163c96c828b11841"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb125f-motorcycle-purchased-in-Walthamstow-London-Bike-Buyer-UK-f5258a67f609.webp",
+      "status": "identical",
+      "bytes": 139310,
+      "source_sha256": "b5448d99fcfffed81c516aaa50a7716d683004f35dc1d76cd0ba09c09a76540a",
+      "copy_sha256": "b5448d99fcfffed81c516aaa50a7716d683004f35dc1d76cd0ba09c09a76540a"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb125r-motorcycle-purchased-in-Feltham-London-Bike-Buyer-UK-Instant-Motorcycle-Buyers-bb62fe78f9c6.webp",
+      "status": "identical",
+      "bytes": 138298,
+      "source_sha256": "c9a1b2ef26d939559d2327c81057eafd6eb14777eceb681696b9f376f882b2d1",
+      "copy_sha256": "c9a1b2ef26d939559d2327c81057eafd6eb14777eceb681696b9f376f882b2d1"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb125r-motorcycle-purchased-in-Havant-Hampshire-Bike-Buyer-UK-5d97a85a71cf.webp",
+      "status": "identical",
+      "bytes": 158008,
+      "source_sha256": "fea09c5d9ef9e39594afe244dd4e88350c91d01cb90868811cb10757b7722ba9",
+      "copy_sha256": "fea09c5d9ef9e39594afe244dd4e88350c91d01cb90868811cb10757b7722ba9"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb125r-motorcycle-purchased-in-Lee-on-the-Solent-Hampshire-Bike-Buyer-UK-db63fb13b2e2.webp",
+      "status": "identical",
+      "bytes": 136246,
+      "source_sha256": "c82aa1c292e62524a6cd8ac968671ed5cb2d6459fe027d2e2e0e729567ba9de0",
+      "copy_sha256": "c82aa1c292e62524a6cd8ac968671ed5cb2d6459fe027d2e2e0e729567ba9de0"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb125r-motorcycle-purchased-in-Woking-Surrey-Bike-Buyer-UK-501b84aec42c.webp",
+      "status": "identical",
+      "bytes": 170056,
+      "source_sha256": "b6687f6949ecc354ccc86a86c075ef1fa904d9f6df8586630b684cfbacee1b75",
+      "copy_sha256": "b6687f6949ecc354ccc86a86c075ef1fa904d9f6df8586630b684cfbacee1b75"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb500f-motorcycle-purchased-in-Andover-Hampshire-Bike-Buyer-UK-We-Buy-Any-Bike-00ef005b93e0.webp",
+      "status": "identical",
+      "bytes": 173516,
+      "source_sha256": "08069136f4351b09534a0cd638d8e85e4753b1630c3a276a8b282c48bbe83912",
+      "copy_sha256": "08069136f4351b09534a0cd638d8e85e4753b1630c3a276a8b282c48bbe83912"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb500f-motorcycle-purchased-in-Cobham-Surrey-Bike-Buyer-UK-2fdcdf17c15e.webp",
+      "status": "identical",
+      "bytes": 146348,
+      "source_sha256": "05e9b3d148c68d858cc31e8e2c4d7cde3964a9a7e4dd57a082613d0b109cf776",
+      "copy_sha256": "05e9b3d148c68d858cc31e8e2c4d7cde3964a9a7e4dd57a082613d0b109cf776"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb500f-motorcycle-purchased-in-Rustington-Sussex-Bike-Buyer-UK-4525d908fb02.webp",
+      "status": "identical",
+      "bytes": 444500,
+      "source_sha256": "1aa1a4c961f2ad4b74a0ce4ddfb5ba0cc6199297a347d29c3dc50106cb0a98c9",
+      "copy_sha256": "1aa1a4c961f2ad4b74a0ce4ddfb5ba0cc6199297a347d29c3dc50106cb0a98c9"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-CB500X-motorcycle-purchased-in-Ealing-London-We-Buy-Any-Bike-Bike-Buyer-UK-ee24b4a9c05e.webp",
+      "status": "identical",
+      "bytes": 301498,
+      "source_sha256": "7f83f7a853f272c98eca547a36a3791bcc3406482aec153d3d984b4f73c16a71",
+      "copy_sha256": "7f83f7a853f272c98eca547a36a3791bcc3406482aec153d3d984b4f73c16a71"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb500x-motorcycle-purchased-in-Eastleigh-Hampshire-Bike-Buyer-UK-dc304ad3ebb2.webp",
+      "status": "identical",
+      "bytes": 185014,
+      "source_sha256": "956c3a247e698fa232ff03b36e7ef374861d1c60c36a34b6bbcc2fdc810d3b56",
+      "copy_sha256": "956c3a247e698fa232ff03b36e7ef374861d1c60c36a34b6bbcc2fdc810d3b56"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb500x-motorcycle-purchased-in-Folkestone-Kent-Bike-Buyer-UK-59137bb0d058.webp",
+      "status": "identical",
+      "bytes": 315358,
+      "source_sha256": "6028d3e8891075cfe3eb6742adf6a28bb8f2c349200c7100e38ff35df4286794",
+      "copy_sha256": "6028d3e8891075cfe3eb6742adf6a28bb8f2c349200c7100e38ff35df4286794"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb500x-motorcycle-purchased-in-Harrow-London-Bike-Buyer-UK-59354a14a287.webp",
+      "status": "identical",
+      "bytes": 427852,
+      "source_sha256": "a1f911575bc8202e95b408b2b40f89cc5c1c2de4601f959076dc140bbce06b1c",
+      "copy_sha256": "a1f911575bc8202e95b408b2b40f89cc5c1c2de4601f959076dc140bbce06b1c"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-CB500X-motorcycle-purchased-in-Herne-Bay-Kent-Bike-Buyer-UK-5067bde3185a.webp",
+      "status": "identical",
+      "bytes": 156050,
+      "source_sha256": "7560d88e4e6e0b782f76f88a010ce2d83c4fb4c3497eec8b4ffaeb21eb716a74",
+      "copy_sha256": "7560d88e4e6e0b782f76f88a010ce2d83c4fb4c3497eec8b4ffaeb21eb716a74"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-CB500X-motorcycle-purchased-in-Uckfield-Sussex-Bike-Buyer-UK-54c290087c36.webp",
+      "status": "identical",
+      "bytes": 309900,
+      "source_sha256": "2a360c1df239a22bda9bb07e4d955359d15946ad364b6a2db504ff8c51a920e0",
+      "copy_sha256": "2a360c1df239a22bda9bb07e4d955359d15946ad364b6a2db504ff8c51a920e0"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb600-motorcycle-purchased-in-Reigate-Surrey-Bike-Buyer-UK-788254362200.webp",
+      "status": "identical",
+      "bytes": 190624,
+      "source_sha256": "c840a5d425b0f3708e0974d1a590ebd4eb83141ac877a002f5f108182db3dd67",
+      "copy_sha256": "c840a5d425b0f3708e0974d1a590ebd4eb83141ac877a002f5f108182db3dd67"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb650r-motorcycle-purchased-in-Bognor-Regis-Sussex-Bike-Buyer-UK-819b490dd244.webp",
+      "status": "identical",
+      "bytes": 127084,
+      "source_sha256": "014472851ad210ff78d3848f5d58935b1f22e571d91ef57595333d1f298d5480",
+      "copy_sha256": "014472851ad210ff78d3848f5d58935b1f22e571d91ef57595333d1f298d5480"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cb750-hornet-motorcycle-purchased-in-Lymington-Hampshire-Bike-Buyer-UK-5afd89ab13b4.webp",
+      "status": "identical",
+      "bytes": 435040,
+      "source_sha256": "490bdfb74567372c71b94ef4a7cf36aa14fea4c1f05eb0579a3a7a0ed97dafad",
+      "copy_sha256": "490bdfb74567372c71b94ef4a7cf36aa14fea4c1f05eb0579a3a7a0ed97dafad"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbf-125-motorcycle-purchased-in-Canterbury-Kent-Bike-Buyer-UK-7a19552cf733.webp",
+      "status": "identical",
+      "bytes": 462088,
+      "source_sha256": "08a56111d9fab79a7eb9f7d3f944b306187a5cf993269d1583079612b9054a64",
+      "copy_sha256": "08a56111d9fab79a7eb9f7d3f944b306187a5cf993269d1583079612b9054a64"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbf-125-motorcycle-purchased-in-Woking-Surrey-Bike-Buyer-UK-a34c37f6b49a.webp",
+      "status": "identical",
+      "bytes": 326246,
+      "source_sha256": "e07eccca25844ae8ae144b4dadae351d812786489de1b4f3e489255466ec9cb6",
+      "copy_sha256": "e07eccca25844ae8ae144b4dadae351d812786489de1b4f3e489255466ec9cb6"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbf125-motorcycle-purchased-in-Bognor-Regis-Sussex-Bike-Buyer-UK-497e198c1adc.webp",
+      "status": "identical",
+      "bytes": 412044,
+      "source_sha256": "8f76c353be2c72e13adefab56f84e4dd3f72cff6ba14e065308e8ddea991af00",
+      "copy_sha256": "8f76c353be2c72e13adefab56f84e4dd3f72cff6ba14e065308e8ddea991af00"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbr-125-motorcycle-purchased-in-Ringwood-Hampshire-Bike-Buyer-UK-5fb1463b369b.webp",
+      "status": "identical",
+      "bytes": 109610,
+      "source_sha256": "6cb00d8f103b30b4c3df1b05df5f2113847bafb9477487e31a6cab069bb8f662",
+      "copy_sha256": "6cb00d8f103b30b4c3df1b05df5f2113847bafb9477487e31a6cab069bb8f662"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbr-125-motorcycle-purchased-in-Southampton-Hampshire-Bike-Buyer-UK-0861290da9db.webp",
+      "status": "identical",
+      "bytes": 162612,
+      "source_sha256": "fc4ec4054e43303d76b7e162f19839a1a3397273c2e5529783a9f5b365931bda",
+      "copy_sha256": "fc4ec4054e43303d76b7e162f19839a1a3397273c2e5529783a9f5b365931bda"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbr1000rr-motorcycle-purchased-in-Folkestone-Kent-Bike-Buyer-UK-99d82a6afb84.webp",
+      "status": "identical",
+      "bytes": 163764,
+      "source_sha256": "6ac9c23586371cdc2fbbbbf7fdcefbf0128ae4c89294ceee1d09346c7fdf1c45",
+      "copy_sha256": "6ac9c23586371cdc2fbbbbf7fdcefbf0128ae4c89294ceee1d09346c7fdf1c45"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbr1000rr-motorcycle-purchased-in-Ilford-London-Bike-Buyer-UK-3df22f20141a.webp",
+      "status": "identical",
+      "bytes": 137568,
+      "source_sha256": "7ff799257705d365791a4be8f71e846bb893187fb72ca863c7064e2a2e022849",
+      "copy_sha256": "7ff799257705d365791a4be8f71e846bb893187fb72ca863c7064e2a2e022849"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-CBR1100-Blackbird-motorcycle-purchased-in-Eastbourne-Sussex-Bike-Buyer-UK-6a10eddc22e8.webp",
+      "status": "identical",
+      "bytes": 288522,
+      "source_sha256": "37e87113ec89cbbe611cf80f8428e418bd93c766a5ae9c337af360fe166cced2",
+      "copy_sha256": "37e87113ec89cbbe611cf80f8428e418bd93c766a5ae9c337af360fe166cced2"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbr600rr-motorcycle-purchased-in-Havant-Hampshire-Bike-Buyer-UK-Fast-Bike-Valuation-240801e7c348.webp",
+      "status": "identical",
+      "bytes": 315966,
+      "source_sha256": "9a47979070dc40d5f45960a10e12dff336cf1194f33f9f77a87c07de85f188e5",
+      "copy_sha256": "9a47979070dc40d5f45960a10e12dff336cf1194f33f9f77a87c07de85f188e5"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbr600rr-motorcycle-purchased-in-Islington-London-Bike-Buyer-UK-74f6196a478e.webp",
+      "status": "identical",
+      "bytes": 195138,
+      "source_sha256": "c607d16b0785287821615b2dd50c65eda9eaac25b83c413d2fbe98fe00444753",
+      "copy_sha256": "c607d16b0785287821615b2dd50c65eda9eaac25b83c413d2fbe98fe00444753"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-cbr600rr-motorcycle-purchased-in-Southall-London-Bike-Buyer-UK-f419bad88642.webp",
+      "status": "identical",
+      "bytes": 435288,
+      "source_sha256": "7ff8de13add9adcfbeefd665b6f6feea94823330cc5aca06215efcee6afccca8",
+      "copy_sha256": "7ff8de13add9adcfbeefd665b6f6feea94823330cc5aca06215efcee6afccca8"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-CMX-500-Rebel-motorcycle-purchased-in-Dartford-Kent-Bike-Buyer-UK-19f00a2cdf78.webp",
+      "status": "identical",
+      "bytes": 311644,
+      "source_sha256": "d67ebaaf4d78c4dad48c037e260f39e3904afb93a2360bd61598a2375696f511",
+      "copy_sha256": "d67ebaaf4d78c4dad48c037e260f39e3904afb93a2360bd61598a2375696f511"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-CMX-500-Rebel-motorcycle-purchased-in-Haslemere-Surrey-Bike-Buyer-UK-f43705815b81.webp",
+      "status": "identical",
+      "bytes": 152346,
+      "source_sha256": "0f09088737082ff328a0e4c4d926b6d53aaf22deab2cb072e0ec7c943c63e6e4",
+      "copy_sha256": "0f09088737082ff328a0e4c4d926b6d53aaf22deab2cb072e0ec7c943c63e6e4"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-crf-300l-motorcycle-purchased-in-Waterlooville-Hampshire-Bike-Buyer-UK-4d4053491ffd.webp",
+      "status": "identical",
+      "bytes": 431768,
+      "source_sha256": "7a92870ae01dede5da4d9ab74049c2f4d6a3f5f5322b550d64ce6b71a40b4832",
+      "copy_sha256": "7a92870ae01dede5da4d9ab74049c2f4d6a3f5f5322b550d64ce6b71a40b4832"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-crf1000-africa-twin-motorcycle-purchased-in-Littlehampton-Sussex-Bike-Buyer-UK-9659f76b6597.webp",
+      "status": "identical",
+      "bytes": 163426,
+      "source_sha256": "b08155eecb3cd0df9475a0f8584cf88e1d465352d2ed379251e98581f630ca5d",
+      "copy_sha256": "b08155eecb3cd0df9475a0f8584cf88e1d465352d2ed379251e98581f630ca5d"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-crf1100-africa-twin-motorcycle-purchased-in-Lancing-Sussex-Bike-Buyer-UK-47279cc61d71.webp",
+      "status": "identical",
+      "bytes": 139318,
+      "source_sha256": "2d3f88cf1128ec28eb110a52d14d87fe101895e6d79976be211532d9ebb03a88",
+      "copy_sha256": "2d3f88cf1128ec28eb110a52d14d87fe101895e6d79976be211532d9ebb03a88"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-forza-750-scooter-purchased-in-Croydon-London-Bike-Buyer-UK-b2aef9ed3be6.webp",
+      "status": "identical",
+      "bytes": 179128,
+      "source_sha256": "d91aeea05f74d285fc8a20b6084286fc5e99b5470bfc47c5b7a4a48154f99757",
+      "copy_sha256": "d91aeea05f74d285fc8a20b6084286fc5e99b5470bfc47c5b7a4a48154f99757"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-gl1800-goldwing-motorcycle-purchased-in-Alton-Hampshire-Bike-Buyer-UK-79176fde81c2.webp",
+      "status": "identical",
+      "bytes": 140802,
+      "source_sha256": "534a8d3e2dace301cc48c1cc888519109b553828318f8ef09a63dd53c45990f3",
+      "copy_sha256": "534a8d3e2dace301cc48c1cc888519109b553828318f8ef09a63dd53c45990f3"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-glr-125-motorcycle-purchased-in-Aylesford-Kent-Bike-Buyer-UK-2c2e9241e93c.webp",
+      "status": "identical",
+      "bytes": 449870,
+      "source_sha256": "6566a1fa250e11746f3c1a5bba239c03bfba06ff1bb3edb95f40516d3b30a812",
+      "copy_sha256": "6566a1fa250e11746f3c1a5bba239c03bfba06ff1bb3edb95f40516d3b30a812"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-glr-125-motorcycle-purchased-in-Tonbridge-Kent-Bike-Buyer-UK-Sell-My-Bike-Fast-565cb21f62e4.webp",
+      "status": "identical",
+      "bytes": 420500,
+      "source_sha256": "4c8fbe4cb9f71da21fcb89220648d41972aba2309ed64a7e4731067ca104bc5b",
+      "copy_sha256": "4c8fbe4cb9f71da21fcb89220648d41972aba2309ed64a7e4731067ca104bc5b"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-msx-125-grom-motorcycle-purchased-in-Romford-London-Bike-Buyer-UK-95e93824283b.webp",
+      "status": "identical",
+      "bytes": 103918,
+      "source_sha256": "8da4a62d4e96455c6701b174ce04e965b4f9ed4f2465f60a437b6386dee507d4",
+      "copy_sha256": "8da4a62d4e96455c6701b174ce04e965b4f9ed4f2465f60a437b6386dee507d4"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-msx-125-motorcycle-purchased-in-Cobham-Surrey-Bike-Buyer-UK-Fast-Bike-Valuation-2168d14206ff.webp",
+      "status": "identical",
+      "bytes": 158828,
+      "source_sha256": "858f6548d7ad309029bf49733f1c1305f3dcb7e0aedab9c566cefe36185cfc1a",
+      "copy_sha256": "858f6548d7ad309029bf49733f1c1305f3dcb7e0aedab9c566cefe36185cfc1a"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-msx-125-motorcycle-purchased-in-Hythe-Hampshire-Hampshire-Bike-Buyer-UK-cbbfed77da3d.webp",
+      "status": "identical",
+      "bytes": 393872,
+      "source_sha256": "ca32094ff0828caa3022622f9be70acae4c89926e58b0c1489f657fb7bec2339",
+      "copy_sha256": "ca32094ff0828caa3022622f9be70acae4c89926e58b0c1489f657fb7bec2339"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-NC750S-motorcycle-purchased-in-Horsham-Sussex-Bike-Buyer-UK-09af49861e20.webp",
+      "status": "identical",
+      "bytes": 302062,
+      "source_sha256": "5e77be89129a48c2099117914ad6e9110c0289d42fec72d0d6f466cd28e58cc8",
+      "copy_sha256": "5e77be89129a48c2099117914ad6e9110c0289d42fec72d0d6f466cd28e58cc8"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-nc750x-dct-motorcycle-purchased-in-Sunbury-on-Thames-Surrey-Bike-Buyer-UK-022c659df2bf.webp",
+      "status": "identical",
+      "bytes": 442752,
+      "source_sha256": "549c2cfdaf81ad925e7b4c8aaa221f1584b5e6cb7ae67e8b07b67e15c851777a",
+      "copy_sha256": "549c2cfdaf81ad925e7b4c8aaa221f1584b5e6cb7ae67e8b07b67e15c851777a"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-NC750X-DCT-motorcycle-purchased-in-Worthing-Sussex-We-Buy-Any-Bike-Bike-Buyer-UK-6c2f7be9942b.webp",
+      "status": "identical",
+      "bytes": 312098,
+      "source_sha256": "646212ab410930ffa51669412fc1cd4e2ed0499284680fcb8538aabc2e36b400",
+      "copy_sha256": "646212ab410930ffa51669412fc1cd4e2ed0499284680fcb8538aabc2e36b400"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-nc750x-motorcycle-purchased-in-Dover-Kent-Bike-Buyer-UK-1d975949efe7.webp",
+      "status": "identical",
+      "bytes": 452162,
+      "source_sha256": "4d80877daa113a8098577429b7d42deb9e3fb47760867291e973a3ccd2c1a1a9",
+      "copy_sha256": "4d80877daa113a8098577429b7d42deb9e3fb47760867291e973a3ccd2c1a1a9"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-nss125-forza-scooter-purchased-in-Banstead-Surrey-Bike-Buyer-UK-We-Buy-Any-Bike-0fe030b7d20a.webp",
+      "status": "identical",
+      "bytes": 91332,
+      "source_sha256": "66a3d964c0a2d4b350d3d3f185b824797a05a4753cb23d22b430f80f935a69e7",
+      "copy_sha256": "66a3d964c0a2d4b350d3d3f185b824797a05a4753cb23d22b430f80f935a69e7"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-pcx-125-Scooter-purchased-in-Snodland-Kent-Bike-Buyer-UK-We-Buy-Any-Bike-80b8c29cdd49.webp",
+      "status": "identical",
+      "bytes": 417942,
+      "source_sha256": "8cc7c561ff81ed679fdd9bab381b8e6fde68a175676ebf135827a8f382cd1730",
+      "copy_sha256": "8cc7c561ff81ed679fdd9bab381b8e6fde68a175676ebf135827a8f382cd1730"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-rvf-400-motorcycle-purchased-in-Rye-Sussex-Bike-Buyer-UK-89db93d8ea77.webp",
+      "status": "identical",
+      "bytes": 300204,
+      "source_sha256": "c22b1fe070743618ba5bbe263ac5e236e9df1bbf36856f7839ea494dd4fe1ae1",
+      "copy_sha256": "c22b1fe070743618ba5bbe263ac5e236e9df1bbf36856f7839ea494dd4fe1ae1"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-SH-125-scooter-purchased-in-Eastbourne-Sussex-We-Buy-Any-Bike-Bike-Buyer-UK-a2bdee4152b9.webp",
+      "status": "identical",
+      "bytes": 347606,
+      "source_sha256": "61b477744b8ee157ce25befd1e895969cb77722c45890abee7932a56631825d2",
+      "copy_sha256": "61b477744b8ee157ce25befd1e895969cb77722c45890abee7932a56631825d2"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-sh300-Scooter-purchased-in-Herne-Bay-Kent-Bike-Buyer-UK-2ab8f4be9b59.webp",
+      "status": "identical",
+      "bytes": 225576,
+      "source_sha256": "80ec64100cd137703537d84105aa7c4623b6625574f444b3e480f556f8a56a81",
+      "copy_sha256": "80ec64100cd137703537d84105aa7c4623b6625574f444b3e480f556f8a56a81"
+    },
+    {
+      "path": "public/bike-buyer/imported/Honda-VFR-800-motorcycle-purchased-in-Haslemere-Surrey-Bike-Buyer-UK-0de8be03e884.webp",
+      "status": "identical",
+      "bytes": 307672,
+      "source_sha256": "8734fedf248b875960c185a5dd78468d7fd636fb71548042f9470eea6af23b10",
+      "copy_sha256": "8734fedf248b875960c185a5dd78468d7fd636fb71548042f9470eea6af23b10"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-vfr800-motorcycle-purchased-in-Farnham-Surrey-Bike-Buyer-UK-e856db29cfbf.webp",
+      "status": "identical",
+      "bytes": 181298,
+      "source_sha256": "7ddb39dd68ac1cd4e95002ad3d07df68bd0129e7673ace35a3a156487da5d1db",
+      "copy_sha256": "7ddb39dd68ac1cd4e95002ad3d07df68bd0129e7673ace35a3a156487da5d1db"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-vtx-1800-motorcycle-purchased-in-Bromley-London-Bike-Buyer-UK-f2f8fb6f3b16.webp",
+      "status": "identical",
+      "bytes": 289388,
+      "source_sha256": "5d9913619a3897c8ac1efe12aec704f1edb5e9e53a061601c8b4ced812f0dbc1",
+      "copy_sha256": "5d9913619a3897c8ac1efe12aec704f1edb5e9e53a061601c8b4ced812f0dbc1"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-x-adv-750-scooter-purchased-in-Peacehaven-Sussex-Bike-Buyer-UK-5d5cb00d8e4f.webp",
+      "status": "identical",
+      "bytes": 195982,
+      "source_sha256": "1f8bdecb4859453f01f2218e75dc31425ba5297e4c654488256f2b76d5e18eb4",
+      "copy_sha256": "1f8bdecb4859453f01f2218e75dc31425ba5297e4c654488256f2b76d5e18eb4"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-x-adv-750-scooter-purchased-in-Wood-Green-London-Bike-Buyer-UK-40a1179fd44d.webp",
+      "status": "identical",
+      "bytes": 496016,
+      "source_sha256": "b7d3f33642fb8db2306fd7fb5faf9d7dd9e5133e2a7ca9e0ba17f14d17d0cb78",
+      "copy_sha256": "b7d3f33642fb8db2306fd7fb5faf9d7dd9e5133e2a7ca9e0ba17f14d17d0cb78"
+    },
+    {
+      "path": "public/bike-buyer/imported/honda-z-125-monkey-motorcycle-purchased-in-Fareham-Hampshire-Bike-Buyer-UK-5c8804d280ba.webp",
+      "status": "identical",
+      "bytes": 177546,
+      "source_sha256": "6d6fe1ab55f9b4a6323c3990cb67ba94eaac02a185ae1d30ef6aabf0024d6482",
+      "copy_sha256": "6d6fe1ab55f9b4a6323c3990cb67ba94eaac02a185ae1d30ef6aabf0024d6482"
+    },
+    {
+      "path": "public/bike-buyer/imported/Husqvarna-Svartpilen-125-motorcycle-purchased-in-Bromley-London-Bike-Buyer-UK-1e691f3e424c.webp",
+      "status": "identical",
+      "bytes": 354264,
+      "source_sha256": "739dede34b5b9e6e89a29669f41e7b43d12d0d57f0f183a39f477b4fe4d3e50a",
+      "copy_sha256": "739dede34b5b9e6e89a29669f41e7b43d12d0d57f0f183a39f477b4fe4d3e50a"
+    },
+    {
+      "path": "public/bike-buyer/imported/Husqvarna-svartpilen-125-motorcycle-purchased-in-Guildford-Surrey-Bike-Buyer-UK-2af56e90eb6a.webp",
+      "status": "identical",
+      "bytes": 517314,
+      "source_sha256": "372624fc6974ef6d4cb5c521f228e66b1b1861bb1d62f112c7843447435eecff",
+      "copy_sha256": "372624fc6974ef6d4cb5c521f228e66b1b1861bb1d62f112c7843447435eecff"
+    },
+    {
+      "path": "public/bike-buyer/imported/Husqvarna-svartpilen-125-motorcycle-purchased-in-Islington-London-Bike-Buyer-UK-076eaf9dc3ae.webp",
+      "status": "identical",
+      "bytes": 483812,
+      "source_sha256": "48fb55b4ac6077693a8a79a73c5a9effc0a9a923f959a064066f34a0b0f660f8",
+      "copy_sha256": "48fb55b4ac6077693a8a79a73c5a9effc0a9a923f959a064066f34a0b0f660f8"
+    },
+    {
+      "path": "public/bike-buyer/imported/Husqvarna-vitpilen-401-motorcycle-purchased-in-Walthamstow-London-Bike-Buyer-UK-afb1a80cc4b4.webp",
+      "status": "identical",
+      "bytes": 167142,
+      "source_sha256": "e364690c157d73d3970f96164a3939945edb6423b4a6e06be79576c0647f4979",
+      "copy_sha256": "e364690c157d73d3970f96164a3939945edb6423b4a6e06be79576c0647f4979"
+    },
+    {
+      "path": "public/bike-buyer/imported/hyosung-gv125-aquila-motorcycle-purchased-in-Farnborough-Hampshire-Bike-Buyer-UK-a81353e64133.webp",
+      "status": "identical",
+      "bytes": 513234,
+      "source_sha256": "228ffd6103bda5558df1a777db836b7d581d8d8b16fd62bbad69bcf6404a192f",
+      "copy_sha256": "228ffd6103bda5558df1a777db836b7d581d8d8b16fd62bbad69bcf6404a192f"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-er6-f-motorcycle-purchased-in-Portsmouth-Hampshire-Bike-Buyer-UK-d0fdcb7b52da.webp",
+      "status": "identical",
+      "bytes": 420990,
+      "source_sha256": "998d6e1a5dbb3936305c489de947d7c8706614b508568542eff4f5775332ab38",
+      "copy_sha256": "998d6e1a5dbb3936305c489de947d7c8706614b508568542eff4f5775332ab38"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-er6-n-motorcycle-purchased-in-Brighton-Sussex-Bike-Buyer-UK-2d8f0ec62246.webp",
+      "status": "identical",
+      "bytes": 145442,
+      "source_sha256": "b7919219081b1d5e12a59b04edb3e53aa51241da32c5dd60bb0c89b4473157af",
+      "copy_sha256": "b7919219081b1d5e12a59b04edb3e53aa51241da32c5dd60bb0c89b4473157af"
+    },
+    {
+      "path": "public/bike-buyer/imported/kawasaki-er6-n-motorcycle-purchased-in-Chichester-Sussex-Bike-Buyer-UK-fa3ac5427184.webp",
+      "status": "identical",
+      "bytes": 449724,
+      "source_sha256": "a26cd44cdde11ccbd156ed5086323a0049043db61afec428021c904252fe37d0",
+      "copy_sha256": "a26cd44cdde11ccbd156ed5086323a0049043db61afec428021c904252fe37d0"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-klx-250-motorcycle-purchased-in-Ilford-London-Bike-Buyer-UK-b6b05489e6eb.webp",
+      "status": "identical",
+      "bytes": 169452,
+      "source_sha256": "7aa05f4b389102f26759517b7f68a8f7274f7a0a3dbdb08e88ca88f9010fed8a",
+      "copy_sha256": "7aa05f4b389102f26759517b7f68a8f7274f7a0a3dbdb08e88ca88f9010fed8a"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-ninja-650-motorcycle-purchased-in-Lee-on-the-Solent-Hampshire-Bike-Buyer-UK-Instant-Motorcycle-Buyers-eebb6a8ac5c9.webp",
+      "status": "identical",
+      "bytes": 172514,
+      "source_sha256": "3842a88428d0a6d78aa6ef43ca1c66503eb77e5bb627cfc634351c68a075b126",
+      "copy_sha256": "3842a88428d0a6d78aa6ef43ca1c66503eb77e5bb627cfc634351c68a075b126"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-Vulcan-650-motorcycle-purchased-in-Chichester-Sussex-Bike-Buyer-UK-35d5236b9034.webp",
+      "status": "identical",
+      "bytes": 367686,
+      "source_sha256": "ef7b62fd4188453959bff1ec7cadc2afbf8f9578e27f043e7651d95368674650",
+      "copy_sha256": "ef7b62fd4188453959bff1ec7cadc2afbf8f9578e27f043e7651d95368674650"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-vulcan-650-motorcycle-purchased-in-Greenwich-London-Bike-Buyer-UK-69c83c139b42.webp",
+      "status": "identical",
+      "bytes": 456196,
+      "source_sha256": "3c73a2dadfcd2fab8c02241bb99e4a9f51bec56564ba836674bdf454ae3ef3b7",
+      "copy_sha256": "3c73a2dadfcd2fab8c02241bb99e4a9f51bec56564ba836674bdf454ae3ef3b7"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-w800-motorcycle-purchased-in-Tunbridge-Wells-Kent-Bike-Buyer-UK-d66f4fac4dac.webp",
+      "status": "identical",
+      "bytes": 451702,
+      "source_sha256": "fb747ed7aa504926288007745d0312ef8cc542216643bc86221e209803729e18",
+      "copy_sha256": "fb747ed7aa504926288007745d0312ef8cc542216643bc86221e209803729e18"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-z1000sx-motorcycle-purchased-in-Richmond-London-Bike-Buyer-UK-17154e1fc900.webp",
+      "status": "identical",
+      "bytes": 210074,
+      "source_sha256": "dd8e18a3f7211dfdb067566e9e6ed0bc3dbbb82dd2e7cf9e1ad35f5ebc4c9914",
+      "copy_sha256": "dd8e18a3f7211dfdb067566e9e6ed0bc3dbbb82dd2e7cf9e1ad35f5ebc4c9914"
+    },
+    {
+      "path": "public/bike-buyer/imported/Kawasaki-z125-motorcycle-purchased-in-Caterham-Surrey-Bike-Buyer-UK-8f2c3b4515a8.webp",
+      "status": "identical",
+      "bytes": 176610,
+      "source_sha256": "3a80de67633a3c9b02de4ec2b785915b6794d89279c5d05f3eec3ff73581c352",
+      "copy_sha256": "3a80de67633a3c9b02de4ec2b785915b6794d89279c5d05f3eec3ff73581c352"
+    },
+    {
+      "path": "public/bike-buyer/imported/ktm-duke-125-motorcycle-purchased-in-Basingstoke-Hampshire-Bike-Buyer-UK-8b7298369dad.webp",
+      "status": "identical",
+      "bytes": 144686,
+      "source_sha256": "41e3f03a4ca38dc89484977bb04815bb590abf6e92c591a3542e92762a27ed14",
+      "copy_sha256": "41e3f03a4ca38dc89484977bb04815bb590abf6e92c591a3542e92762a27ed14"
+    },
+    {
+      "path": "public/bike-buyer/imported/ktm-duke-125-motorcycle-purchased-in-Camberley-Surrey-Bike-Buyer-UK-5b270e54dbb7.webp",
+      "status": "identical",
+      "bytes": 378558,
+      "source_sha256": "21af2262e5c4feef236030c43f5b4418589842b19157cee6c0342f0d5588cfe8",
+      "copy_sha256": "21af2262e5c4feef236030c43f5b4418589842b19157cee6c0342f0d5588cfe8"
+    },
+    {
+      "path": "public/bike-buyer/imported/ktm-duke-125-motorcycle-purchased-in-Rustington-Sussex-Bike-Buyer-UK-e1772672979528-2d159969c6cf.webp",
+      "status": "identical",
+      "bytes": 238510,
+      "source_sha256": "d45db20b933c43513185b56ff25bb33982bf2b3c6e7c336fade4430e647acf66",
+      "copy_sha256": "d45db20b933c43513185b56ff25bb33982bf2b3c6e7c336fade4430e647acf66"
+    },
+    {
+      "path": "public/bike-buyer/imported/ktm-duke-690-motorcycle-purchased-in-Southampton-Hampshire-Bike-Buyer-UK-5e6734cd9958.webp",
+      "status": "identical",
+      "bytes": 143116,
+      "source_sha256": "7e4022a5980e17447698b0d41472399468ab75082ea778444e19fa781cfc79f4",
+      "copy_sha256": "7e4022a5980e17447698b0d41472399468ab75082ea778444e19fa781cfc79f4"
+    },
+    {
+      "path": "public/bike-buyer/imported/ktm-rc-125-motorcycle-purchased-in-Dartford-Kent-Bike-Buyer-UK-9108f770920b.webp",
+      "status": "identical",
+      "bytes": 459732,
+      "source_sha256": "0ca95fd1dd0f07c972dec6a7ebbb1e8fa7de88bb6d925d25b16e7d45fbb2bfe7",
+      "copy_sha256": "0ca95fd1dd0f07c972dec6a7ebbb1e8fa7de88bb6d925d25b16e7d45fbb2bfe7"
+    },
+    {
+      "path": "public/bike-buyer/imported/ktm-rc-125-motorcycle-purchased-in-Godalming-Surrey-Bike-Buyer-UK-e28dc2bd2e81.webp",
+      "status": "identical",
+      "bytes": 516074,
+      "source_sha256": "018f8ba3246143eef0ddcdbc08250680148e6b1ff99ffe24a5f6a6eef3d96483",
+      "copy_sha256": "018f8ba3246143eef0ddcdbc08250680148e6b1ff99ffe24a5f6a6eef3d96483"
+    },
+    {
+      "path": "public/bike-buyer/imported/ktm-rc-125-motorcycle-purchased-in-Whitstable-Kent-Bike-Buyer-UK-0779b4261144.webp",
+      "status": "identical",
+      "bytes": 423656,
+      "source_sha256": "af0f4ed57c1b0e4e4f25609e0ac9515c0a17a90ca9e64c7651f0a936c8272fb0",
+      "copy_sha256": "af0f4ed57c1b0e4e4f25609e0ac9515c0a17a90ca9e64c7651f0a936c8272fb0"
+    },
+    {
+      "path": "public/bike-buyer/imported/ktm-rc125-motorcycle-purchased-in-Brighton-Sussex-Bike-Buyer-UK-f48ee9e60005.webp",
+      "status": "identical",
+      "bytes": 507106,
+      "source_sha256": "d4f938a90bb1edc210172fcabdb6d2b19ceea1eb8b2369391846657e68c40de9",
+      "copy_sha256": "d4f938a90bb1edc210172fcabdb6d2b19ceea1eb8b2369391846657e68c40de9"
+    },
+    {
+      "path": "public/bike-buyer/imported/moto-guzzi-v11-lemans-motorcycle-purchased-in-Faversham-Kent-Bike-Buyer-UK-dde7340261de.webp",
+      "status": "identical",
+      "bytes": 495804,
+      "source_sha256": "fdf19aa5fec5559fcf2e0eaef266f9fa6b327315611623c39ab372f2da892492",
+      "copy_sha256": "fdf19aa5fec5559fcf2e0eaef266f9fa6b327315611623c39ab372f2da892492"
+    },
+    {
+      "path": "public/bike-buyer/imported/moto-guzzi-v7-racer-motorcycle-purchased-in-Burgess-Hill-Sussex-Bike-Buyer-UK-f9a9888f7655.webp",
+      "status": "identical",
+      "bytes": 284594,
+      "source_sha256": "1727496cf8ee4c6e50d99ca8ce5d157eb9dbe83fa25f7f5bbf8994d08f629d41",
+      "copy_sha256": "1727496cf8ee4c6e50d99ca8ce5d157eb9dbe83fa25f7f5bbf8994d08f629d41"
+    },
+    {
+      "path": "public/bike-buyer/imported/mutt-fat-sabbeth-125-motorcycle-purchased-in-Canterbury-Kent-Bike-Buyer-UK-69e5123d357d.webp",
+      "status": "identical",
+      "bytes": 496090,
+      "source_sha256": "466a4334d789172363b457ccb0d6f2b8fabc7bc128bc6b9d74c3023e0d38ccbf",
+      "copy_sha256": "466a4334d789172363b457ccb0d6f2b8fabc7bc128bc6b9d74c3023e0d38ccbf"
+    },
+    {
+      "path": "public/bike-buyer/imported/mutt-mastif-125-motorcycle-purchased-in-Gillingham-Kent-Bike-Buyer-UK-2117168b373c.webp",
+      "status": "identical",
+      "bytes": 526202,
+      "source_sha256": "870b018cc2b0f2593faa7d9e6aed4b6f8340eb71d5f867c5f604ce4d35bedb9e",
+      "copy_sha256": "870b018cc2b0f2593faa7d9e6aed4b6f8340eb71d5f867c5f604ce4d35bedb9e"
+    },
+    {
+      "path": "public/bike-buyer/imported/mutt-mongrel-125-motorcycle-purchased-in-Frimley-Surrey-Bike-Buyer-UK-e0b6666cada6.webp",
+      "status": "identical",
+      "bytes": 480318,
+      "source_sha256": "df2a6a1b9d5d70c0c464237b09ab62e1f4c1e109e989f19c4596b91dbb3b95d5",
+      "copy_sha256": "df2a6a1b9d5d70c0c464237b09ab62e1f4c1e109e989f19c4596b91dbb3b95d5"
+    },
+    {
+      "path": "public/bike-buyer/imported/Peugeot-Django-125-scooter-purchased-in-Hove-Sussex-Bike-Buyer-UK-605721d1b81f.webp",
+      "status": "identical",
+      "bytes": 328276,
+      "source_sha256": "41ddd57c3237712b6ba6730676d6ac2a00085ab632380dc9f80118a0584464fd",
+      "copy_sha256": "41ddd57c3237712b6ba6730676d6ac2a00085ab632380dc9f80118a0584464fd"
+    },
+    {
+      "path": "public/bike-buyer/imported/peugeot-pm-01-motorcycle-purchased-in-Chiswick-London-Bike-Buyer-UK-e55bd91bafb6.webp",
+      "status": "identical",
+      "bytes": 422468,
+      "source_sha256": "86032a8c23fe462b899aab5b5b7089cfabe8dab4dc78bfada179eebbd913eca6",
+      "copy_sha256": "86032a8c23fe462b899aab5b5b7089cfabe8dab4dc78bfada179eebbd913eca6"
+    },
+    {
+      "path": "public/bike-buyer/imported/peugeot-speedfight-125-scooter-purchased-in-Virginia-Water-Surrey-Bike-Buyer-UK-645c54979cb2.webp",
+      "status": "identical",
+      "bytes": 41648,
+      "source_sha256": "328a9f13139395d5fa2dca06e984554249caaeeb2c7e43dfb49b8a6bdaa73c18",
+      "copy_sha256": "328a9f13139395d5fa2dca06e984554249caaeeb2c7e43dfb49b8a6bdaa73c18"
+    },
+    {
+      "path": "public/bike-buyer/imported/peugeot-tweet-125-motorcycle-purchased-in-Totton-Hampshire-Bike-Buyer-UK-204d21c27e4d.webp",
+      "status": "identical",
+      "bytes": 110034,
+      "source_sha256": "6e69f4dab2f8f4b1b463662ee5ec5d74ab453913c6a470af6ce80931ff0552be",
+      "copy_sha256": "6e69f4dab2f8f4b1b463662ee5ec5d74ab453913c6a470af6ce80931ff0552be"
+    },
+    {
+      "path": "public/bike-buyer/imported/piaggio-mp3-300-Scooter-purchased-in-Camberley-Surrey-Bike-Buyer-UK-b139ba56837d.webp",
+      "status": "identical",
+      "bytes": 406864,
+      "source_sha256": "ac856ffd5f0935435158d6177a4a474db229c115f183d7bb5154fee72bfd7d2d",
+      "copy_sha256": "ac856ffd5f0935435158d6177a4a474db229c115f183d7bb5154fee72bfd7d2d"
+    },
+    {
+      "path": "public/bike-buyer/imported/piaggio-mp3-300-Scooter-purchased-in-Haslemere-Surrey-Bike-Buyer-UK-8fec3eb7127b.webp",
+      "status": "identical",
+      "bytes": 91466,
+      "source_sha256": "740a7856036538b4e62610d8bdd7200361cf738dd76db347f3782dbd1da355fb",
+      "copy_sha256": "740a7856036538b4e62610d8bdd7200361cf738dd76db347f3782dbd1da355fb"
+    },
+    {
+      "path": "public/bike-buyer/imported/piaggio-mp3-500-Scooter-purchased-in-Whiteley-Hampshire-Bike-Buyer-UK-0e8e1189370e.webp",
+      "status": "identical",
+      "bytes": 76894,
+      "source_sha256": "37d2694551dbe64f1c5f70091ddccc27b3070d6c1702cdadad5d56aa67a2323f",
+      "copy_sha256": "37d2694551dbe64f1c5f70091ddccc27b3070d6c1702cdadad5d56aa67a2323f"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-gt-continetal-535-motorcycle-purchased-in-Ashford-Surrey-Surrey-Bike-Buyer-UK-50c67c893a57.webp",
+      "status": "identical",
+      "bytes": 435260,
+      "source_sha256": "397a4b835cbc5668b900573a71a54de931f09eb24949c64921cc45522b868f2c",
+      "copy_sha256": "397a4b835cbc5668b900573a71a54de931f09eb24949c64921cc45522b868f2c"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-guerella-450-motorcycle-purchased-in-Newhaven-Sussex-Bike-Buyer-UK-fd919e1e2c57.webp",
+      "status": "identical",
+      "bytes": 478410,
+      "source_sha256": "ac94658b3cd24f1b6b366f45858e25b99f15246fa7378eca0951abe1156cea64",
+      "copy_sha256": "ac94658b3cd24f1b6b366f45858e25b99f15246fa7378eca0951abe1156cea64"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-Himalayan-motorcycle-purchased-in-Ashford-Kent-Bike-Buyer-UK-4bd7f26003aa.webp",
+      "status": "identical",
+      "bytes": 301838,
+      "source_sha256": "e9be8d82a6d1eebc2b2d03f011254b9ea81f040ef573bcfd7e5f8c1fb9d61ac6",
+      "copy_sha256": "e9be8d82a6d1eebc2b2d03f011254b9ea81f040ef573bcfd7e5f8c1fb9d61ac6"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-Himalayan-motorcycle-purchased-in-Shoreham-by-Sea-Sussex-Bike-Buyer-UK-cb903a49504c.webp",
+      "status": "identical",
+      "bytes": 186910,
+      "source_sha256": "ac22d39b7b1f4ac2f44b6179532f626bea02f6ae6dc26ae9f55e6f2981de1bae",
+      "copy_sha256": "ac22d39b7b1f4ac2f44b6179532f626bea02f6ae6dc26ae9f55e6f2981de1bae"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-hunter-350-motorcycle-purchased-in-Bishop_s-Waltham-Hampshire-Bike-Buyer-UK-Instant-Motorcycle-Buyers-1a528b01f704.webp",
+      "status": "identical",
+      "bytes": 513184,
+      "source_sha256": "07a91caaef5fc5f75ce1cff3c249d618b4fcafc7d05ab1aba307a0ba996c0a89",
+      "copy_sha256": "07a91caaef5fc5f75ce1cff3c249d618b4fcafc7d05ab1aba307a0ba996c0a89"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-hunter-350-motorcycle-purchased-in-Caterham-Surrey-Bike-Buyer-UK-0d495c1d7c39.webp",
+      "status": "identical",
+      "bytes": 460810,
+      "source_sha256": "161b97f5ce3248a6aca4cb7731efc3d62b14109970505b249d0c08b273c63a43",
+      "copy_sha256": "161b97f5ce3248a6aca4cb7731efc3d62b14109970505b249d0c08b273c63a43"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-hunter-350-motorcycle-purchased-in-Southall-London-Bike-Buyer-UK-5ae7c15d4fed.webp",
+      "status": "identical",
+      "bytes": 472802,
+      "source_sha256": "eaa14b5fc945597c487d2f6696272b4cd07bde5b944dd923a1600e2374cc97c0",
+      "copy_sha256": "eaa14b5fc945597c487d2f6696272b4cd07bde5b944dd923a1600e2374cc97c0"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-interceptor-650-motorcycle-purchased-in-Maidstone-Kent-Bike-Buyer-UK-Fast-Bike-Valuation-a5b6033aab75.webp",
+      "status": "identical",
+      "bytes": 155446,
+      "source_sha256": "0065121bf70776f5cfad0cdf0e0781831ec5d851c221ecb07e288fc80feaddbf",
+      "copy_sha256": "0065121bf70776f5cfad0cdf0e0781831ec5d851c221ecb07e288fc80feaddbf"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-interceptor-650-motorcycle-purchased-in-Petworth-Sussex-Bike-Buyer-UK-eb7f922eaa7d.webp",
+      "status": "identical",
+      "bytes": 424930,
+      "source_sha256": "03f0d0e9ca282468ec22b8885e81e3041607065410a78e54d7e5e32a773c2f0c",
+      "copy_sha256": "03f0d0e9ca282468ec22b8885e81e3041607065410a78e54d7e5e32a773c2f0c"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-Meteor-350-motorcycle-purchased-in-Eastbourne-Sussex-Bike-Buyer-UK-e3a2c673e4ae.webp",
+      "status": "identical",
+      "bytes": 328896,
+      "source_sha256": "f3da5467bc3235483ed90f94031fe1e7b57150e799418a1f418eed01ef2b0932",
+      "copy_sha256": "f3da5467bc3235483ed90f94031fe1e7b57150e799418a1f418eed01ef2b0932"
+    },
+    {
+      "path": "public/bike-buyer/imported/Royal-Enfield-Shotgun-650-motorcycle-purchased-in-Reigate-Surrey-Bike-Buyer-UK-9efbea3cb1f0.webp",
+      "status": "identical",
+      "bytes": 276608,
+      "source_sha256": "d6236557282859d8f592464e46e19b5035915d8d29f647a019590091c486c570",
+      "copy_sha256": "d6236557282859d8f592464e46e19b5035915d8d29f647a019590091c486c570"
+    },
+    {
+      "path": "public/bike-buyer/imported/Sinnis-Akuma-125-motorcycle-purchased-in-Crawley-Sussex-Bike-Buyer-UK-70f35c9ab658.webp",
+      "status": "identical",
+      "bytes": 358130,
+      "source_sha256": "e946e9602dccec3c18fcd40c2b1bc3848947923c3af6ba753ced8180b0caaf14",
+      "copy_sha256": "e946e9602dccec3c18fcd40c2b1bc3848947923c3af6ba753ced8180b0caaf14"
+    },
+    {
+      "path": "public/bike-buyer/imported/sinnis-apache-125-motorcycle-purchased-in-Haywards-Heath-Sussex-Bike-Buyer-UK-8053b418534d.webp",
+      "status": "identical",
+      "bytes": 640416,
+      "source_sha256": "358566e1393ca630e17beaa4f1b77126fcfe0e87d2c6e9469183f374a3f68ffc",
+      "copy_sha256": "358566e1393ca630e17beaa4f1b77126fcfe0e87d2c6e9469183f374a3f68ffc"
+    },
+    {
+      "path": "public/bike-buyer/imported/sinnis-apache-125-motorcycle-purchased-in-Locks-Heath-Hampshire-Bike-Buyer-UK-5b2c7f73e866.webp",
+      "status": "identical",
+      "bytes": 496982,
+      "source_sha256": "caeffac85c78922d04f05d0a4853b6f1d52c24dff7e569efc77b4cd49656dda4",
+      "copy_sha256": "caeffac85c78922d04f05d0a4853b6f1d52c24dff7e569efc77b4cd49656dda4"
+    },
+    {
+      "path": "public/bike-buyer/imported/sinnis-gpx-125-motorcycle-purchased-in-Aldershot-Hampshire-Bike-Buyer-UK-a14f421c4b6b.webp",
+      "status": "identical",
+      "bytes": 524936,
+      "source_sha256": "041139acc449bf53732f8fc6d7e636eee31b2939bf571888922a6ef0fd764885",
+      "copy_sha256": "041139acc449bf53732f8fc6d7e636eee31b2939bf571888922a6ef0fd764885"
+    },
+    {
+      "path": "public/bike-buyer/imported/sinnis-hoodlum-125-motorcycle-purchased-in-Stratford-London-Bike-Buyer-UK-c6f1270c59d4.webp",
+      "status": "identical",
+      "bytes": 463362,
+      "source_sha256": "1a975a09a749fd06cc5a7ad30ff3d432984212d32231222f128d408c623ffe19",
+      "copy_sha256": "1a975a09a749fd06cc5a7ad30ff3d432984212d32231222f128d408c623ffe19"
+    },
+    {
+      "path": "public/bike-buyer/imported/sinnis-terrain-125-motorcycle-purchased-in-Alton-Hampshire-Bike-Buyer-UK-8f60d15f6799.webp",
+      "status": "identical",
+      "bytes": 409284,
+      "source_sha256": "8cf8904b52d7dcffd468bbd4efad25dc07e05dfab6c4854664a7034b02690130",
+      "copy_sha256": "8cf8904b52d7dcffd468bbd4efad25dc07e05dfab6c4854664a7034b02690130"
+    },
+    {
+      "path": "public/bike-buyer/imported/sinnis-terrain-125-motorcycle-purchased-in-Bishop_s-Waltham-Hampshire-Bike-Buyer-UK-be8b6a8ce35f.webp",
+      "status": "identical",
+      "bytes": 473450,
+      "source_sha256": "f1f28e765a8e2b52e411ac94002e233f1a981c1a62ffe926fb48250bcf6ca336",
+      "copy_sha256": "f1f28e765a8e2b52e411ac94002e233f1a981c1a62ffe926fb48250bcf6ca336"
+    },
+    {
+      "path": "public/bike-buyer/imported/sinnis-terrain-125-motorcycle-purchased-in-Staines-upon-Thames-Surrey-Bike-Buyer-UK-75047109e04c.webp",
+      "status": "identical",
+      "bytes": 550626,
+      "source_sha256": "824ebd8d575aa9dae46152a4d32478ee1431e1572a21e2ee8c5a5b6336e16eca",
+      "copy_sha256": "824ebd8d575aa9dae46152a4d32478ee1431e1572a21e2ee8c5a5b6336e16eca"
+    },
+    {
+      "path": "public/bike-buyer/imported/suzuki-bandit-650-motorcycle-purchased-in-Ringwood-Hampshire-Bike-Buyer-UK-a38b5bbb132e.webp",
+      "status": "identical",
+      "bytes": 476562,
+      "source_sha256": "04c16e82c861465264a3d888f3a95089a0a7849b2ba60c97c3df3c3f32c8af5f",
+      "copy_sha256": "04c16e82c861465264a3d888f3a95089a0a7849b2ba60c97c3df3c3f32c8af5f"
+    },
+    {
+      "path": "public/bike-buyer/imported/suzuki-gsxr-125-motorcycle-purchased-in-Ramsgate-Kent-Bike-Buyer-UK-35840571e3b5.webp",
+      "status": "identical",
+      "bytes": 149090,
+      "source_sha256": "024d3cd1a11d18329c65cdb9df938f00c20bc48c61b8a646eab6cfc545cf8d05",
+      "copy_sha256": "024d3cd1a11d18329c65cdb9df938f00c20bc48c61b8a646eab6cfc545cf8d05"
+    },
+    {
+      "path": "public/bike-buyer/imported/suzuki-gsxr-600-motorcycle-purchased-in-Islington-London-Bike-Buyer-UK-fb31a622f381.webp",
+      "status": "identical",
+      "bytes": 152060,
+      "source_sha256": "d76f1ab9f8371ba3ee3a947faa52cc3f6b9a03cfb91ea3cad089b93568beb432",
+      "copy_sha256": "d76f1ab9f8371ba3ee3a947faa52cc3f6b9a03cfb91ea3cad089b93568beb432"
+    },
+    {
+      "path": "public/bike-buyer/imported/suzuki-gsxs-125-motorcycle-purchased-in-Kings-Hill-Kent-Bike-Buyer-UK-e74689249159.webp",
+      "status": "identical",
+      "bytes": 493238,
+      "source_sha256": "98e4fd91cd79ef73b5c023bf7318e21a548192a957cff4aa75ed2bfde8d8f9dc",
+      "copy_sha256": "98e4fd91cd79ef73b5c023bf7318e21a548192a957cff4aa75ed2bfde8d8f9dc"
+    },
+    {
+      "path": "public/bike-buyer/imported/suzuki-uk110-address-scooter-purchased-in-Whitstable-Kent-Bike-Buyer-UK-83dd54967704.webp",
+      "status": "identical",
+      "bytes": 184232,
+      "source_sha256": "bb3560c60473409cc4f2622f3c163cf38cd6b0e55f614524d8b19678451114fa",
+      "copy_sha256": "bb3560c60473409cc4f2622f3c163cf38cd6b0e55f614524d8b19678451114fa"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-bobber-motorcycle-purchased-in-Littlehampton-Sussex-Bike-Buyer-UK-667043e8491c.webp",
+      "status": "identical",
+      "bytes": 185226,
+      "source_sha256": "67086438ea17bbddb9bb127d08867133f35f6eefa1968184b4fa145413e0069c",
+      "copy_sha256": "67086438ea17bbddb9bb127d08867133f35f6eefa1968184b4fa145413e0069c"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-bonniville-865-motorcycle-purchased-in-Hedge-End-Hampshire-Bike-Buyer-UK-8348455ff44a.webp",
+      "status": "identical",
+      "bytes": 154014,
+      "source_sha256": "33cea76abe60743a4295589fe93e23f7da2d8160c0eda779f53bfa03215526e2",
+      "copy_sha256": "33cea76abe60743a4295589fe93e23f7da2d8160c0eda779f53bfa03215526e2"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-explorer-motorcycle-purchased-in-Maidstone-Kent-Bike-Buyer-UK-8e291fd4debe.webp",
+      "status": "identical",
+      "bytes": 173226,
+      "source_sha256": "1de452417fcb1fb7a91e2873d508e22151e1eca520c57afbc8e133d0e4433ebe",
+      "copy_sha256": "1de452417fcb1fb7a91e2873d508e22151e1eca520c57afbc8e133d0e4433ebe"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-explorer-motorcycle-purchased-in-Tenterden-Kent-Bike-Buyer-UK-c29f8ed6b475.webp",
+      "status": "identical",
+      "bytes": 172702,
+      "source_sha256": "37cb6484dd784380558eb67a2d9a928c33b877737eaaf4452402a093ce743775",
+      "copy_sha256": "37cb6484dd784380558eb67a2d9a928c33b877737eaaf4452402a093ce743775"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-explorer-motorcycle-purchased-in-Tunbridge-Wells-Kent-Bike-Buyer-UK-fcffc0862166.webp",
+      "status": "identical",
+      "bytes": 463504,
+      "source_sha256": "b30d0dea3594312d72b3bdac2a3077b84c9953d97e7b7d88ccdd76e978a26db7",
+      "copy_sha256": "b30d0dea3594312d72b3bdac2a3077b84c9953d97e7b7d88ccdd76e978a26db7"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-speed-triple-motorcycle-purchased-in-Broadstairs-Kent-Bike-Buyer-UK-2292087ea4db.webp",
+      "status": "identical",
+      "bytes": 88238,
+      "source_sha256": "cdc7b5dfa4e598e1ccf1e5affac96ac34e2cd55e737ca71bec03536ccf402e49",
+      "copy_sha256": "cdc7b5dfa4e598e1ccf1e5affac96ac34e2cd55e737ca71bec03536ccf402e49"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-street-triple-motorcycle-purchased-in-Lancing-Sussex-Bike-Buyer-UK-Fast-Bike-Valuation-bf5897e246bd.webp",
+      "status": "identical",
+      "bytes": 477786,
+      "source_sha256": "46d1addc99641f1cf0cb4e6f54a3fb749d71522d88bae04a31d724b583a81bae",
+      "copy_sha256": "46d1addc99641f1cf0cb4e6f54a3fb749d71522d88bae04a31d724b583a81bae"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-street-twin-motorcycle-purchased-in-Hythe-Hampshire-Hampshire-Bike-Buyer-UK-1b8df25a2e17.webp",
+      "status": "identical",
+      "bytes": 566860,
+      "source_sha256": "2d9cc38fa5b640c8ef9a10701136bb73fed1fd428d7ce3d573632a9305bc1bc6",
+      "copy_sha256": "2d9cc38fa5b640c8ef9a10701136bb73fed1fd428d7ce3d573632a9305bc1bc6"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-street-twin-motorcycle-purchased-in-Islington-London-Bike-Buyer-UK-8c428b47c42e.webp",
+      "status": "identical",
+      "bytes": 473144,
+      "source_sha256": "c28376a8d8c15fe182cc49f080b9452a92ca7350be1c3573e38eaa67b69f7720",
+      "copy_sha256": "c28376a8d8c15fe182cc49f080b9452a92ca7350be1c3573e38eaa67b69f7720"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-street-twin-motorcycle-purchased-in-Sevenoaks-Kent-Bike-Buyer-UK-1e148d32c5e5.webp",
+      "status": "identical",
+      "bytes": 178004,
+      "source_sha256": "b9a66f63d244199a1da91b7e37231db9c55aff47f708d4bf7d40a01fb3cd94a4",
+      "copy_sha256": "b9a66f63d244199a1da91b7e37231db9c55aff47f708d4bf7d40a01fb3cd94a4"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-street-twin-motorcycle-purchased-in-Tunbridge-Wells-Kent-Bike-Buyer-UK-aa3bb6927573.webp",
+      "status": "identical",
+      "bytes": 193104,
+      "source_sha256": "80a18d474e47116a6ff6d3e9a1b0bb19de9db1797157b56039340bd165ab1e3a",
+      "copy_sha256": "80a18d474e47116a6ff6d3e9a1b0bb19de9db1797157b56039340bd165ab1e3a"
+    },
+    {
+      "path": "public/bike-buyer/imported/triumph-tiger-sport-660-motorcycle-purchased-in-Battle-Sussex-Bike-Buyer-UK-cf7b3b2fae0f.webp",
+      "status": "identical",
+      "bytes": 471748,
+      "source_sha256": "aa0699e7ef92e60447feba1a161edcfb360a6fe882043b884f2d358c2eea6572",
+      "copy_sha256": "aa0699e7ef92e60447feba1a161edcfb360a6fe882043b884f2d358c2eea6572"
+    },
+    {
+      "path": "public/bike-buyer/imported/vepsa-gts-300-scooter-purchased-in-Hackney-London-Bike-Buyer-UK-5a1e8acaa410.webp",
+      "status": "identical",
+      "bytes": 147528,
+      "source_sha256": "b76827ff1f5f8972397882d62d6e8afb7cf4d745967055a247babed3c4f5140d",
+      "copy_sha256": "b76827ff1f5f8972397882d62d6e8afb7cf4d745967055a247babed3c4f5140d"
+    },
+    {
+      "path": "public/bike-buyer/imported/vespa-gts-125-Scooter-purchased-in-Camberley-Surrey-Bike-Buyer-UK-7ce70853f790.webp",
+      "status": "identical",
+      "bytes": 186558,
+      "source_sha256": "99ab474813a197936f4f9415d4a611aeb3eb755012fbaf297742ef85e4d17c2f",
+      "copy_sha256": "99ab474813a197936f4f9415d4a611aeb3eb755012fbaf297742ef85e4d17c2f"
+    },
+    {
+      "path": "public/bike-buyer/imported/Vespa-Sprint-125-scooter-purchased-in-Lancing-Sussex-Bike-Buyer-UK-4dc32274828f.webp",
+      "status": "identical",
+      "bytes": 341832,
+      "source_sha256": "08d799ce92990366fa8a80a46f2913c4fb6239c67fc74b8b14a3b786f15a90de",
+      "copy_sha256": "08d799ce92990366fa8a80a46f2913c4fb6239c67fc74b8b14a3b786f15a90de"
+    },
+    {
+      "path": "public/bike-buyer/imported/WK-Bikes-Scrambler-125-motorcycle-purchased-in-Wandsworth-London-Bike-Buyer-UK-2c18e19137ec.webp",
+      "status": "identical",
+      "bytes": 348270,
+      "source_sha256": "1ca4ea80c68b34ee69834fab90870155bb98a256f4a9a9f4ceb1d5aa03088c8f",
+      "copy_sha256": "1ca4ea80c68b34ee69834fab90870155bb98a256f4a9a9f4ceb1d5aa03088c8f"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-fz1n-motorcycle-purchased-in-Frimley-Surrey-Bike-Buyer-UK-1f106ec45118.webp",
+      "status": "identical",
+      "bytes": 486718,
+      "source_sha256": "1581bc7dca43936b6ae3cc374e21b105e4de0aa0c2e1ccbe9b51cae9bf655536",
+      "copy_sha256": "1581bc7dca43936b6ae3cc374e21b105e4de0aa0c2e1ccbe9b51cae9bf655536"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-Majesty-250-scooter-purchased-in-Rochester-Kent-Bike-Buyer-UK-dd7f65c44b2c.webp",
+      "status": "identical",
+      "bytes": 309034,
+      "source_sha256": "23dc171b9d867a87f82d61106f2a031cb2f82129ec35e7325bdc8a58f3e84b3a",
+      "copy_sha256": "23dc171b9d867a87f82d61106f2a031cb2f82129ec35e7325bdc8a58f3e84b3a"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-MT-07-motorcycle-purchased-in-Worthing-Sussex-We-Buy-Any-Bike-Bike-Buyer-UK-586492e095c2.webp",
+      "status": "identical",
+      "bytes": 320264,
+      "source_sha256": "17239894a03efedea74f95eb2d0cefbf8e091716df24d33a9d819f32adacc01e",
+      "copy_sha256": "17239894a03efedea74f95eb2d0cefbf8e091716df24d33a9d819f32adacc01e"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-mt-09-motorcycle-purchased-in-Haslemere-Surrey-Bike-Buyer-UK-dc8a9a46855f.webp",
+      "status": "identical",
+      "bytes": 77368,
+      "source_sha256": "38655292c010ceda23b4312b9f5d35cab537c55b27d47ac69e727bdc789da9c5",
+      "copy_sha256": "38655292c010ceda23b4312b9f5d35cab537c55b27d47ac69e727bdc789da9c5"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-mt-09-motorcycle-purchased-in-Petersfield-Hampshire-Bike-Buyer-UK-08a0315169c6.webp",
+      "status": "identical",
+      "bytes": 185264,
+      "source_sha256": "0042f189a2892b926806eba5c0bfb4c3aa81b06ac2bb36caa810f1a1a9fc0224",
+      "copy_sha256": "0042f189a2892b926806eba5c0bfb4c3aa81b06ac2bb36caa810f1a1a9fc0224"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-mt-09-motorcycle-purchased-in-Portsmouth-Hampshire-Bike-Buyer-UK-711d7d57d6eb.webp",
+      "status": "identical",
+      "bytes": 370404,
+      "source_sha256": "548eff2f9d6ca07954521d5ed34a34f1292699a1cdeb417cb22790682e3e7767",
+      "copy_sha256": "548eff2f9d6ca07954521d5ed34a34f1292699a1cdeb417cb22790682e3e7767"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-mt-125-motorcycle-purchased-in-Feltham-London-Bike-Buyer-UK-8984d60b277e.webp",
+      "status": "identical",
+      "bytes": 360084,
+      "source_sha256": "45771b7c7c2ad1949e6f817f70a16c9878547920f0c7a301817f64583d178f56",
+      "copy_sha256": "45771b7c7c2ad1949e6f817f70a16c9878547920f0c7a301817f64583d178f56"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-mt-125-motorcycle-purchased-in-Lymington-Hampshire-Bike-Buyer-UK-a3f85488048b.webp",
+      "status": "identical",
+      "bytes": 444834,
+      "source_sha256": "897ca731788aa5cc253cd71be0e4047d06a73cbb1f13ae28491a9710497ae83e",
+      "copy_sha256": "897ca731788aa5cc253cd71be0e4047d06a73cbb1f13ae28491a9710497ae83e"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-NMAX-125-scooter-purchased-in-Chelsea-London-We-Buy-Any-Bike-Bike-Buyer-UK-de92931e90b3.webp",
+      "status": "identical",
+      "bytes": 362826,
+      "source_sha256": "73cde5c27c0670429627826a1b5a5ba21945119f0a627d2a2b05657989167c80",
+      "copy_sha256": "73cde5c27c0670429627826a1b5a5ba21945119f0a627d2a2b05657989167c80"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-NMAX-125-Scooter-purchased-in-Haywards-Heath-Sussex-Bike-Buyer-UK-4ec9b2205444.webp",
+      "status": "identical",
+      "bytes": 143002,
+      "source_sha256": "ee80f93cfe5a5fd27f221dd7adfad4d92399bcd52bff0cf67adf49267e003c36",
+      "copy_sha256": "ee80f93cfe5a5fd27f221dd7adfad4d92399bcd52bff0cf67adf49267e003c36"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-NMAX-125-Scooter-purchased-in-Portsmouth-Hampshire-Bike-Buyer-UK-1795ec34fb25.webp",
+      "status": "identical",
+      "bytes": 155404,
+      "source_sha256": "8c74d65a1c80058b7cf78fa148f4c182e9979e8ab3243e746e173de9f4431bda",
+      "copy_sha256": "8c74d65a1c80058b7cf78fa148f4c182e9979e8ab3243e746e173de9f4431bda"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-tmax-560-scooter-purchased-in-New-Milton-Hampshire-Bike-Buyer-UK-71cfb78b09fd.webp",
+      "status": "identical",
+      "bytes": 196826,
+      "source_sha256": "4ee8bea8242bb014b705aa4edc56821c7ed43584918ebce003eccd43229a0d43",
+      "copy_sha256": "4ee8bea8242bb014b705aa4edc56821c7ed43584918ebce003eccd43229a0d43"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-tracer-700-motorcycle-purchased-in-Hythe-Hampshire-Hampshire-Bike-Buyer-UK-be00c336c70f.webp",
+      "status": "identical",
+      "bytes": 339960,
+      "source_sha256": "61e6e3ed22e6c748f91ef3f69bd6e249264fd1d161134a78f9ed8819dbff82a8",
+      "copy_sha256": "61e6e3ed22e6c748f91ef3f69bd6e249264fd1d161134a78f9ed8819dbff82a8"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-tracer-700-motorcycle-purchased-in-Kingston-London-Bike-Buyer-UK-Instant-Motorcycle-Buyers-d45f419d4b8b.webp",
+      "status": "identical",
+      "bytes": 470420,
+      "source_sha256": "0c838b8cdc626028f30bf94bdc0ccacb98583b6d42e420707bd3585a902775bb",
+      "copy_sha256": "0c838b8cdc626028f30bf94bdc0ccacb98583b6d42e420707bd3585a902775bb"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-Tricity-125-scooter-purchased-in-Brighton-Sussex-Bike-Buyer-UK-41a0676e6bd6.webp",
+      "status": "identical",
+      "bytes": 295706,
+      "source_sha256": "1b505c69ac2ae3d3efa17fc5953ebd301fcb46db13b5ac251b9dba5a41ae9890",
+      "copy_sha256": "1b505c69ac2ae3d3efa17fc5953ebd301fcb46db13b5ac251b9dba5a41ae9890"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-tricity-125-scooter-purchased-in-Cobham-Surrey-Bike-Buyer-UK-eab187ddeb23.webp",
+      "status": "identical",
+      "bytes": 208438,
+      "source_sha256": "2575a26c17fcdb02018f4c043f2df7f0915695f69bfc635e33df3969e6c81350",
+      "copy_sha256": "2575a26c17fcdb02018f4c043f2df7f0915695f69bfc635e33df3969e6c81350"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-tricity-125-scooter-purchased-in-Rochester-Kent-Bike-Buyer-UK-5051cef2f3ee.webp",
+      "status": "identical",
+      "bytes": 392980,
+      "source_sha256": "60824ab1308b95a3118c376d083d9a8a039b70b182727db3d5424e8f974208a7",
+      "copy_sha256": "60824ab1308b95a3118c376d083d9a8a039b70b182727db3d5424e8f974208a7"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-tricity-300-scooter-purchased-in-Aylesford-Kent-Bike-Buyer-UK-c8f29a59c1d7.webp",
+      "status": "identical",
+      "bytes": 270016,
+      "source_sha256": "9f69d9acd18ddf1c2b44e70b8383ba687a831983ce02c74a6653fac09d3b10be",
+      "copy_sha256": "9f69d9acd18ddf1c2b44e70b8383ba687a831983ce02c74a6653fac09d3b10be"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-xmax-125-Scooter-purchased-in-Locks-Heath-Hampshire-Bike-Buyer-UK-a984fe910b36.webp",
+      "status": "identical",
+      "bytes": 423486,
+      "source_sha256": "7d7d77c11066af4644730d0275a79df0ab1318c8ad17b1c67f972e30831a48b4",
+      "copy_sha256": "7d7d77c11066af4644730d0275a79df0ab1318c8ad17b1c67f972e30831a48b4"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-xmax-250-Scooter-purchased-in-Feltham-London-Bike-Buyer-UK-6a62e8d11d02.webp",
+      "status": "identical",
+      "bytes": 266364,
+      "source_sha256": "5932635279b6b8bd09dac60fcb67e697567173c7cf8aa88bd638e72e0dbe11d8",
+      "copy_sha256": "5932635279b6b8bd09dac60fcb67e697567173c7cf8aa88bd638e72e0dbe11d8"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-xsr-125-motorcycle-purchased-in-Gravesend-Kent-Bike-Buyer-UK-94bf04a9acd5.webp",
+      "status": "identical",
+      "bytes": 409134,
+      "source_sha256": "95a005122ba34509c9207cb31dcae9acfeba3fe9490035569aed05f1ee9e3f1d",
+      "copy_sha256": "95a005122ba34509c9207cb31dcae9acfeba3fe9490035569aed05f1ee9e3f1d"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-xsr-700-kenny-roberts-motorcycle-purchased-in-Gravesend-Kent-Bike-Buyer-UK-4047f29ffc51.webp",
+      "status": "identical",
+      "bytes": 482290,
+      "source_sha256": "bac912bafcdebd7d703e348db2f88c955de93a91491603251f2fcd812be55de9",
+      "copy_sha256": "bac912bafcdebd7d703e348db2f88c955de93a91491603251f2fcd812be55de9"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-xsr-700-motorcycle-purchased-in-Feltham-London-Bike-Buyer-UK-4a22e6784c39.webp",
+      "status": "identical",
+      "bytes": 223434,
+      "source_sha256": "9e14207b11943742be31ae17125c6840bcb84e018e31109f1e46a195bead3cf6",
+      "copy_sha256": "9e14207b11943742be31ae17125c6840bcb84e018e31109f1e46a195bead3cf6"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-xt-125-motorcycle-purchased-in-Redhill-Surrey-Bike-Buyer-UK-d29561003f71.webp",
+      "status": "identical",
+      "bytes": 193072,
+      "source_sha256": "0fa3a4c01f9f36713df2d63bbf46a1278e9dd5a6c19fa932aa57f7c5792353c1",
+      "copy_sha256": "0fa3a4c01f9f36713df2d63bbf46a1278e9dd5a6c19fa932aa57f7c5792353c1"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-xv950r-motorcycle-purchased-in-Sunbury-on-Thames-Surrey-Bike-Buyer-UK-11b8fde7197d.webp",
+      "status": "identical",
+      "bytes": 89068,
+      "source_sha256": "7d21e70b159ea793540a2a45bd8038d6da874b36f2ec1dc4e7904411aeffe915",
+      "copy_sha256": "7d21e70b159ea793540a2a45bd8038d6da874b36f2ec1dc4e7904411aeffe915"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-ybr-125-custom-motorcycle-purchased-in-Walton-on-Thames-Surrey-Bike-Buyer-UK-b6c16789db26.webp",
+      "status": "identical",
+      "bytes": 434708,
+      "source_sha256": "3ea400a5feb4458e5e48079777353c97dff81db3f5518c352b36b2f24b88f120",
+      "copy_sha256": "3ea400a5feb4458e5e48079777353c97dff81db3f5518c352b36b2f24b88f120"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-ybr-125-custom-motorcycle-purchased-in-Winchester-Hampshire-Bike-Buyer-UK-60c34e8b9839.webp",
+      "status": "identical",
+      "bytes": 422894,
+      "source_sha256": "4135a55a8e05f35eb4b243d9a00e3b33c95544a554a57a5d4a3a1c2fa530f3a7",
+      "copy_sha256": "4135a55a8e05f35eb4b243d9a00e3b33c95544a554a57a5d4a3a1c2fa530f3a7"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-ybr-125-motorcycle-purchased-in-Canterbury-Kent-Bike-Buyer-UK-3c9e7b044fbe.webp",
+      "status": "identical",
+      "bytes": 292522,
+      "source_sha256": "8127546a07b5fbcec438bcfb231df683f1a9e4b5d6e5b0c0b76a4b809d00c76b",
+      "copy_sha256": "8127546a07b5fbcec438bcfb231df683f1a9e4b5d6e5b0c0b76a4b809d00c76b"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-ybr-125-motorcycle-purchased-in-Redhill-Surrey-Bike-Buyer-UK-790864dc7983.webp",
+      "status": "identical",
+      "bytes": 454508,
+      "source_sha256": "5c1c65ed3f8f0ae2fae309118ab9e913ac9bc9a4d288eb528ba9e69a4b391fec",
+      "copy_sha256": "5c1c65ed3f8f0ae2fae309118ab9e913ac9bc9a4d288eb528ba9e69a4b391fec"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-ys-125-motorcycle-purchased-in-Basingstoke-Hampshire-Bike-Buyer-UK-1f7f3cc9f859.webp",
+      "status": "identical",
+      "bytes": 450896,
+      "source_sha256": "7bb61b4071a6db46c0d7128d01eff22887a34dbb3221bed343486bac5fb36931",
+      "copy_sha256": "7bb61b4071a6db46c0d7128d01eff22887a34dbb3221bed343486bac5fb36931"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-ys-125-motorcycle-purchased-in-Cowplain-Hampshire-Bike-Buyer-UK-41ab223edfec.webp",
+      "status": "identical",
+      "bytes": 444898,
+      "source_sha256": "a8d1ce62bec7f38a2019da14c2eaa777d9ea71623a1e365f1d57a368656bc079",
+      "copy_sha256": "a8d1ce62bec7f38a2019da14c2eaa777d9ea71623a1e365f1d57a368656bc079"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-ys-125-motorcycle-purchased-in-Farnborough-Hampshire-Bike-Buyer-UK-111edb8c9335.webp",
+      "status": "identical",
+      "bytes": 72314,
+      "source_sha256": "a5cc11684e75c35527556a8612fa6d410f10e0f8203591c5b4b941690c37933b",
+      "copy_sha256": "a5cc11684e75c35527556a8612fa6d410f10e0f8203591c5b4b941690c37933b"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-ys-125-motorcycle-purchased-in-Feltham-London-Bike-Buyer-UK-ff463d43b6f3.webp",
+      "status": "identical",
+      "bytes": 462752,
+      "source_sha256": "680cddab5ff329b164eef246495160c63e8212402c73580197641e2d6890c306",
+      "copy_sha256": "680cddab5ff329b164eef246495160c63e8212402c73580197641e2d6890c306"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-yzf-r125-motorcycle-purchased-in-Broadstairs-Kent-Bike-Buyer-UK-b6fd94732b9d.webp",
+      "status": "identical",
+      "bytes": 260720,
+      "source_sha256": "c9ad9891b778b963e34ecbb4db2163c7cb958e90183a528dfff406c07f200366",
+      "copy_sha256": "c9ad9891b778b963e34ecbb4db2163c7cb958e90183a528dfff406c07f200366"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-yzf-r125-motorcycle-purchased-in-Chiswick-London-Bike-Buyer-UK-282836dc206e.webp",
+      "status": "identical",
+      "bytes": 162632,
+      "source_sha256": "c97176c79bf3494ca46ecfbcffb7c185feb5f592aae5121f9b12f26dc8774e41",
+      "copy_sha256": "c97176c79bf3494ca46ecfbcffb7c185feb5f592aae5121f9b12f26dc8774e41"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-yzf-r125-motorcycle-purchased-in-Lewes-Sussex-Bike-Buyer-UK-Instant-Motorcycle-Buyers-2ef7ed0c9531.webp",
+      "status": "identical",
+      "bytes": 176352,
+      "source_sha256": "5896d568bb97dab25a2f3eae65278173c15c3c00cf655c2ea307b5837398d76c",
+      "copy_sha256": "5896d568bb97dab25a2f3eae65278173c15c3c00cf655c2ea307b5837398d76c"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-yzf-r125-motorcycle-purchased-in-Worthing-Sussex-Bike-Buyer-UK-3fa7e82052cc.webp",
+      "status": "identical",
+      "bytes": 170408,
+      "source_sha256": "7c0c2caec7dea2cb65c4c8e9aa3cbfa5f715375a887fdb5c7bd9d188826671af",
+      "copy_sha256": "7c0c2caec7dea2cb65c4c8e9aa3cbfa5f715375a887fdb5c7bd9d188826671af"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-YZF-R6-motorcycle-purchased-in-Orpington-Kent-Bike-Buyer-UK-f2b68999c916.webp",
+      "status": "identical",
+      "bytes": 387682,
+      "source_sha256": "09d1719d4675222c9182f0c48e24acd9bdd2f61e0cfc0c5a75988cb1503ae497",
+      "copy_sha256": "09d1719d4675222c9182f0c48e24acd9bdd2f61e0cfc0c5a75988cb1503ae497"
+    },
+    {
+      "path": "public/bike-buyer/imported/yamaha-yzf-r6-motorcycle-purchased-in-Swanley-Kent-Bike-Buyer-UK-c60fd38521e7.webp",
+      "status": "identical",
+      "bytes": 517246,
+      "source_sha256": "3ea95ec8eae8ee876c40c0ef384a8790abec7254685e55b2c755415801b3fd4d",
+      "copy_sha256": "3ea95ec8eae8ee876c40c0ef384a8790abec7254685e55b2c755415801b3fd4d"
+    },
+    {
+      "path": "public/bike-buyer/imported/Yamaha-yzf-r6-motorcycle-purchased-in-Woking-Surrey-Bike-Buyer-UK-b1cefcc6d326.webp",
+      "status": "identical",
+      "bytes": 212200,
+      "source_sha256": "629444e0f6fa3173c60f1fa29b6c4cb58740533a72a7f83d84f8e8a74c274623",
+      "copy_sha256": "629444e0f6fa3173c60f1fa29b6c4cb58740533a72a7f83d84f8e8a74c274623"
+    },
+    {
+      "path": "public/bike-buyer/inter-latin.ttf",
+      "status": "identical",
+      "bytes": 124816,
+      "source_sha256": "814520422be87635f525720a1f0a3ca404b32976ef481ab394209ffd7540f24a",
+      "copy_sha256": "814520422be87635f525720a1f0a3ca404b32976ef481ab394209ffd7540f24a"
+    },
+    {
+      "path": "public/bike-buyer/inter-latin.woff2",
+      "status": "identical",
+      "bytes": 56748,
+      "source_sha256": "9b08aae0d5e2b76841dd85cbf4941129d99cd6f7a124760a1c67aece71982115",
+      "copy_sha256": "9b08aae0d5e2b76841dd85cbf4941129d99cd6f7a124760a1c67aece71982115"
+    },
+    {
+      "path": "public/bike-buyer/Inter-OFL.txt",
+      "status": "identical",
+      "bytes": 4470,
+      "source_sha256": "f14f2b95a38f4f20cad4d27f7710593f37534c046641be0348da7c28365f4e39",
+      "copy_sha256": "f14f2b95a38f4f20cad4d27f7710593f37534c046641be0348da7c28365f4e39"
+    },
+    {
+      "path": "public/bike-buyer/inter-tight-latin.ttf",
+      "status": "identical",
+      "bytes": 80556,
+      "source_sha256": "5427238a91ebd0132cb0266cea461c7f460c35293b37e5302fa303212cf4a608",
+      "copy_sha256": "5427238a91ebd0132cb0266cea461c7f460c35293b37e5302fa303212cf4a608"
+    },
+    {
+      "path": "public/bike-buyer/InterTight-OFL.txt",
+      "status": "identical",
+      "bytes": 4476,
+      "source_sha256": "7bb9fbf670a56dcfbb1889314d248fa21c92acf2548ae42c08a67788ea50336c",
+      "copy_sha256": "7bb9fbf670a56dcfbb1889314d248fa21c92acf2548ae42c08a67788ea50336c"
+    },
+    {
+      "path": "public/bike-buyer/kawasaki.webp",
+      "status": "identical",
+      "bytes": 4980,
+      "source_sha256": "17c381e48d6bdda6db1d7d724164a827702e1bf5bb4f57c5f46c81b51d8cb974",
+      "copy_sha256": "17c381e48d6bdda6db1d7d724164a827702e1bf5bb4f57c5f46c81b51d8cb974"
+    },
+    {
+      "path": "public/bike-buyer/logo.webp",
+      "status": "identical",
+      "bytes": 4692,
+      "source_sha256": "77e6f3a1df3da38fe84cca680a0f84e9505f4ff302ca991cb27ca228876e059f",
+      "copy_sha256": "77e6f3a1df3da38fe84cca680a0f84e9505f4ff302ca991cb27ca228876e059f"
+    },
+    {
+      "path": "public/bike-buyer/preview-icon.svg",
+      "status": "identical",
+      "bytes": 249,
+      "source_sha256": "af69a697df9580f318e1a1325aeb0d6a17b09930eb0bb09320690112f3a251dd",
+      "copy_sha256": "af69a697df9580f318e1a1325aeb0d6a17b09930eb0bb09320690112f3a251dd"
+    },
+    {
+      "path": "public/bike-buyer/review/desktop-1440.png",
+      "status": "identical",
+      "bytes": 1018358,
+      "source_sha256": "aa280b07762cd663713edc6db88e3cbc551f3035e49d0e4aa6abfd66ae3ea71a",
+      "copy_sha256": "aa280b07762cd663713edc6db88e3cbc551f3035e49d0e4aa6abfd66ae3ea71a"
+    },
+    {
+      "path": "public/bike-buyer/review/desktop-full.png",
+      "status": "identical",
+      "bytes": 2915802,
+      "source_sha256": "f8d7a8aa72217420b959305590f80ce18f7972a07850253cefcd9dd930e273e9",
+      "copy_sha256": "f8d7a8aa72217420b959305590f80ce18f7972a07850253cefcd9dd930e273e9"
+    },
+    {
+      "path": "public/bike-buyer/review/mobile-390.png",
+      "status": "identical",
+      "bytes": 293117,
+      "source_sha256": "71cc69036a1d4b638bade51eafd3df4a117ca7273a4c427b0529142c0eb1309b",
+      "copy_sha256": "71cc69036a1d4b638bade51eafd3df4a117ca7273a4c427b0529142c0eb1309b"
+    },
+    {
+      "path": "public/bike-buyer/review/mobile-full.png",
+      "status": "identical",
+      "bytes": 1725526,
+      "source_sha256": "491964e727f4c7899d8400c6d6a974c3cec667b466be8ddeec9704cd1908eeb9",
+      "copy_sha256": "491964e727f4c7899d8400c6d6a974c3cec667b466be8ddeec9704cd1908eeb9"
+    },
+    {
+      "path": "public/bike-buyer/review/mobile-shortcut.png",
+      "status": "identical",
+      "bytes": 58345,
+      "source_sha256": "4206d9ba2a4f3226a49df45663f91b68f22a41d756e9c44654e13661342bec60",
+      "copy_sha256": "4206d9ba2a4f3226a49df45663f91b68f22a41d756e9c44654e13661342bec60"
+    },
+    {
+      "path": "public/bike-buyer/review/reviews-desktop.png",
+      "status": "identical",
+      "bytes": 85320,
+      "source_sha256": "ed2483dd5be952edb2f18c8bf3ade7194a1c4a0928e4fb2960dfa313d3e6c3b4",
+      "copy_sha256": "ed2483dd5be952edb2f18c8bf3ade7194a1c4a0928e4fb2960dfa313d3e6c3b4"
+    },
+    {
+      "path": "public/bike-buyer/review/reviews-mobile.png",
+      "status": "identical",
+      "bytes": 47483,
+      "source_sha256": "8dc0f8325436a89e200f9715fc8cf2ac9a98f8a1adaff1c3cc2e79c0a3c2418b",
+      "copy_sha256": "8dc0f8325436a89e200f9715fc8cf2ac9a98f8a1adaff1c3cc2e79c0a3c2418b"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/archive-1440.png",
+      "status": "identical",
+      "bytes": 592848,
+      "source_sha256": "3e721670d6588be5af5152199b170992e2003cc624e104aa73af990bb999847b",
+      "copy_sha256": "3e721670d6588be5af5152199b170992e2003cc624e104aa73af990bb999847b"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/archive-390.png",
+      "status": "identical",
+      "bytes": 220356,
+      "source_sha256": "bccf5ee2061ba542ee1f804d5e442729fbc98f35becf99540f03804d0d4445f6",
+      "copy_sha256": "bccf5ee2061ba542ee1f804d5e442729fbc98f35becf99540f03804d0d4445f6"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/archive-768.png",
+      "status": "identical",
+      "bytes": 455665,
+      "source_sha256": "f79763d9b664fa00bc450b61441d87c94afe0bbfd72f749037319bae67d9167f",
+      "copy_sha256": "f79763d9b664fa00bc450b61441d87c94afe0bbfd72f749037319bae67d9167f"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/contact-1440.png",
+      "status": "identical",
+      "bytes": 116610,
+      "source_sha256": "7763a84de6b27aad7bf89a320affe2e2bf326de229917a3f5d2e2c9fde7549e4",
+      "copy_sha256": "7763a84de6b27aad7bf89a320affe2e2bf326de229917a3f5d2e2c9fde7549e4"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/contact-390.png",
+      "status": "identical",
+      "bytes": 80800,
+      "source_sha256": "ad61159fba5f9bd7c5be0bd753b9409f7c1cb77586367afb615cafdd1ddec41c",
+      "copy_sha256": "ad61159fba5f9bd7c5be0bd753b9409f7c1cb77586367afb615cafdd1ddec41c"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/contact-768.png",
+      "status": "identical",
+      "bytes": 98846,
+      "source_sha256": "50e674ee714951c0bd7d039537e00e732711e581b3166c6d33e081d68cb77e6a",
+      "copy_sha256": "50e674ee714951c0bd7d039537e00e732711e581b3166c6d33e081d68cb77e6a"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/faq-1440.png",
+      "status": "identical",
+      "bytes": 113873,
+      "source_sha256": "41c1bd77d5b5f27feccbba0dda6253dc0db42764209af68b388c815e1a7c762b",
+      "copy_sha256": "41c1bd77d5b5f27feccbba0dda6253dc0db42764209af68b388c815e1a7c762b"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/faq-390.png",
+      "status": "identical",
+      "bytes": 80130,
+      "source_sha256": "0d5d8035de7e05c9b724c1f92fcbb4e07de9710d8e724e65f2807549c68c4351",
+      "copy_sha256": "0d5d8035de7e05c9b724c1f92fcbb4e07de9710d8e724e65f2807549c68c4351"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/faq-768.png",
+      "status": "identical",
+      "bytes": 95185,
+      "source_sha256": "fd2e51cb3bb6a506735ea31573c67de68d8b9053f7fee9d67833fdcae53b35ba",
+      "copy_sha256": "fd2e51cb3bb6a506735ea31573c67de68d8b9053f7fee9d67833fdcae53b35ba"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/guide-1440.png",
+      "status": "identical",
+      "bytes": 126793,
+      "source_sha256": "ee56a50ac43b5c3cf58df6c2d50c29a4dad1aef2616074881ea81452b68b666e",
+      "copy_sha256": "ee56a50ac43b5c3cf58df6c2d50c29a4dad1aef2616074881ea81452b68b666e"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/guide-390.png",
+      "status": "identical",
+      "bytes": 89121,
+      "source_sha256": "4cc5695760cae04b5b78eecd84225df4b225ae64b67049dc99c9719d50b221b9",
+      "copy_sha256": "4cc5695760cae04b5b78eecd84225df4b225ae64b67049dc99c9719d50b221b9"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/guide-768.png",
+      "status": "identical",
+      "bytes": 114767,
+      "source_sha256": "558427def94415e2c714d0193c3f9d3a0a1c36d0867200e156840776a3d53547",
+      "copy_sha256": "558427def94415e2c714d0193c3f9d3a0a1c36d0867200e156840776a3d53547"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/homepage-1440.png",
+      "status": "identical",
+      "bytes": 947300,
+      "source_sha256": "98e835d1056d1ded05d460047f44f68b3e6dd27547b95162865ddaf8d8733b85",
+      "copy_sha256": "98e835d1056d1ded05d460047f44f68b3e6dd27547b95162865ddaf8d8733b85"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/homepage-390.png",
+      "status": "identical",
+      "bytes": 227095,
+      "source_sha256": "ab41e8e962cad720cfa02546c2e3ee077fc2214422de7de903e62820ca3edf26",
+      "copy_sha256": "ab41e8e962cad720cfa02546c2e3ee077fc2214422de7de903e62820ca3edf26"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/homepage-768.png",
+      "status": "identical",
+      "bytes": 422621,
+      "source_sha256": "7c454cd6e4960cdc097f66a5b798d78d5e1ffc195f18551d93e7be28bdb76584",
+      "copy_sha256": "7c454cd6e4960cdc097f66a5b798d78d5e1ffc195f18551d93e7be28bdb76584"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/legal-1440.png",
+      "status": "identical",
+      "bytes": 121763,
+      "source_sha256": "7cb78d652ee39b9b281d9102f68ba489cb4bf20bd1ef93adb2dd92345c0bf15c",
+      "copy_sha256": "7cb78d652ee39b9b281d9102f68ba489cb4bf20bd1ef93adb2dd92345c0bf15c"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/legal-390.png",
+      "status": "identical",
+      "bytes": 90057,
+      "source_sha256": "1297863f27ff51a663aed324525415d6f00be31ed4cc3abbb2fb04fb47c2518a",
+      "copy_sha256": "1297863f27ff51a663aed324525415d6f00be31ed4cc3abbb2fb04fb47c2518a"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/legal-768.png",
+      "status": "identical",
+      "bytes": 103079,
+      "source_sha256": "e426ead1913379b0305ed180bc8ec4b72c51d83a34b2133614166ba1440dce36",
+      "copy_sha256": "e426ead1913379b0305ed180bc8ec4b72c51d83a34b2133614166ba1440dce36"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/location-1440.png",
+      "status": "identical",
+      "bytes": 109980,
+      "source_sha256": "e50f09cf9d97b72dc5850e0e48f8cf91ef3a8132c8706909e21ad89b26cdae66",
+      "copy_sha256": "e50f09cf9d97b72dc5850e0e48f8cf91ef3a8132c8706909e21ad89b26cdae66"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/location-390.png",
+      "status": "identical",
+      "bytes": 77479,
+      "source_sha256": "7936d999b0fd1dde16c92ac80f3230bac7fed2d14ba40a9b9f4836c6f179c243",
+      "copy_sha256": "7936d999b0fd1dde16c92ac80f3230bac7fed2d14ba40a9b9f4836c6f179c243"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/location-768.png",
+      "status": "identical",
+      "bytes": 102833,
+      "source_sha256": "f9fa93996dd61bc20d9bfd7a32564109b5d7e9b227cd96b1bac8d5a3480e9426",
+      "copy_sha256": "f9fa93996dd61bc20d9bfd7a32564109b5d7e9b227cd96b1bac8d5a3480e9426"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/manufacturer-1440.png",
+      "status": "identical",
+      "bytes": 174975,
+      "source_sha256": "bef7f53f2aefbd1c66f5916c8115847be31dde5fc44f5e0bc7dbcdd394fa7ab5",
+      "copy_sha256": "bef7f53f2aefbd1c66f5916c8115847be31dde5fc44f5e0bc7dbcdd394fa7ab5"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/manufacturer-390.png",
+      "status": "identical",
+      "bytes": 90427,
+      "source_sha256": "8c0094d5b432d6d5fbbeb63f03215acece2dac52c50f1409eca33a198e752ab6",
+      "copy_sha256": "8c0094d5b432d6d5fbbeb63f03215acece2dac52c50f1409eca33a198e752ab6"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/manufacturer-768.png",
+      "status": "identical",
+      "bytes": 123546,
+      "source_sha256": "90a8f1c1612e393a98acb31dcea5c953322f0bd469024f474ac5f58c94127ce0",
+      "copy_sha256": "90a8f1c1612e393a98acb31dcea5c953322f0bd469024f474ac5f58c94127ce0"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/model-1440.png",
+      "status": "identical",
+      "bytes": 216128,
+      "source_sha256": "9e6eefab14d57898f853c2812a68f8c237cc12eb2e450fddf6bc0638ec871300",
+      "copy_sha256": "9e6eefab14d57898f853c2812a68f8c237cc12eb2e450fddf6bc0638ec871300"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/model-390.png",
+      "status": "identical",
+      "bytes": 125358,
+      "source_sha256": "5d34af2391e0c043b485e803756e6aea84af59159f10776b9428779edca185f8",
+      "copy_sha256": "5d34af2391e0c043b485e803756e6aea84af59159f10776b9428779edca185f8"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/model-768.png",
+      "status": "identical",
+      "bytes": 195923,
+      "source_sha256": "ee2fedee881094ae455e82b79d8c00ece6132c7d50350f891eccdbd43209caf4",
+      "copy_sha256": "ee2fedee881094ae455e82b79d8c00ece6132c7d50350f891eccdbd43209caf4"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/purchase-1440.png",
+      "status": "identical",
+      "bytes": 641475,
+      "source_sha256": "95d8f56f55122835632ffc1f7fb5500c874a559ad836f41d2be6600bd8cb670e",
+      "copy_sha256": "95d8f56f55122835632ffc1f7fb5500c874a559ad836f41d2be6600bd8cb670e"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/purchase-390.png",
+      "status": "identical",
+      "bytes": 206986,
+      "source_sha256": "b284e36fa89499e5484874eedf5dcd537b169c5cdf700bbe2c4498819e8769b8",
+      "copy_sha256": "b284e36fa89499e5484874eedf5dcd537b169c5cdf700bbe2c4498819e8769b8"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/purchase-768.png",
+      "status": "identical",
+      "bytes": 531375,
+      "source_sha256": "46a02598f243b4026e240ce07e3a0084df8498017f7e6e21dc125ac12f83d11a",
+      "copy_sha256": "46a02598f243b4026e240ce07e3a0084df8498017f7e6e21dc125ac12f83d11a"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/valuation-1440.png",
+      "status": "identical",
+      "bytes": 84723,
+      "source_sha256": "b8355b6272afd981b48f02264caa4745b5ad5c9be54e9229687e2acbe209d3d5",
+      "copy_sha256": "b8355b6272afd981b48f02264caa4745b5ad5c9be54e9229687e2acbe209d3d5"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/valuation-390.png",
+      "status": "identical",
+      "bytes": 52903,
+      "source_sha256": "b2a095d80c8534b8d4f1d28d89803f65a3c3413797ff88e22e5762807a7cd60b",
+      "copy_sha256": "b2a095d80c8534b8d4f1d28d89803f65a3c3413797ff88e22e5762807a7cd60b"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/valuation-768.png",
+      "status": "identical",
+      "bytes": 71713,
+      "source_sha256": "a1f501d5f708bf2bb7d7df08712d4ed590857a07f6dfe37b0aef72e9a6e0c650",
+      "copy_sha256": "a1f501d5f708bf2bb7d7df08712d4ed590857a07f6dfe37b0aef72e9a6e0c650"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/valuation-catalogue-1440.png",
+      "status": "identical",
+      "bytes": 87798,
+      "source_sha256": "9f3fc132b241d5bf82393631c43a1a7828fd992e2e6fee1a8979a9186dda197a",
+      "copy_sha256": "9f3fc132b241d5bf82393631c43a1a7828fd992e2e6fee1a8979a9186dda197a"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/valuation-catalogue-390.png",
+      "status": "identical",
+      "bytes": 55822,
+      "source_sha256": "85df19a516d3f07ddfce485974490b6701771bd8a0a1867d890fda2a5cc96067",
+      "copy_sha256": "85df19a516d3f07ddfce485974490b6701771bd8a0a1867d890fda2a5cc96067"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/valuation-catalogue-768.png",
+      "status": "identical",
+      "bytes": 74599,
+      "source_sha256": "d4e8f9aea01fe5bff78a41787f5663a57bcf9bfd6b58de4398a9c88e7aa03c8e",
+      "copy_sha256": "d4e8f9aea01fe5bff78a41787f5663a57bcf9bfd6b58de4398a9c88e7aa03c8e"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/vrm-v2-form-1440.png",
+      "status": "identical",
+      "bytes": 89176,
+      "source_sha256": "cf56585da45a38ec50c0c65f3083763381b4820eb9c2e8bc8c8fe3ce82571a8e",
+      "copy_sha256": "cf56585da45a38ec50c0c65f3083763381b4820eb9c2e8bc8c8fe3ce82571a8e"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/vrm-v2-form-390.png",
+      "status": "identical",
+      "bytes": 58082,
+      "source_sha256": "64111220187c2195f9b8a88247f04f2e01573d569fe77f0e6f1be22a15e71a17",
+      "copy_sha256": "64111220187c2195f9b8a88247f04f2e01573d569fe77f0e6f1be22a15e71a17"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/vrm-v2-form-768.png",
+      "status": "identical",
+      "bytes": 74623,
+      "source_sha256": "24dcb55acea3b57de67ad34c4208fff041032531d88bdf75b2ff9fb53335749b",
+      "copy_sha256": "24dcb55acea3b57de67ad34c4208fff041032531d88bdf75b2ff9fb53335749b"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/vrm-v2-result-1440.png",
+      "status": "identical",
+      "bytes": 99890,
+      "source_sha256": "189998de335b62683995aa646d207191f78cf973b22e973d6d6a4ce98a57dd75",
+      "copy_sha256": "189998de335b62683995aa646d207191f78cf973b22e973d6d6a4ce98a57dd75"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/vrm-v2-result-390.png",
+      "status": "identical",
+      "bytes": 68061,
+      "source_sha256": "4f6ed0e2788ee5c5abd70e30cab69317b9cce32c49679d7b6e9b98bbffac1319",
+      "copy_sha256": "4f6ed0e2788ee5c5abd70e30cab69317b9cce32c49679d7b6e9b98bbffac1319"
+    },
+    {
+      "path": "public/bike-buyer/review/staging/vrm-v2-result-768.png",
+      "status": "identical",
+      "bytes": 86506,
+      "source_sha256": "8ba647862d0424d6928b19661d7e2d19ece2f4586b91af77d9e77988eaace824",
+      "copy_sha256": "8ba647862d0424d6928b19661d7e2d19ece2f4586b91af77d9e77988eaace824"
+    },
+    {
+      "path": "public/bike-buyer/review/tablet-full.png",
+      "status": "identical",
+      "bytes": 1514170,
+      "source_sha256": "b694ea6866ae563bcca428de4aaee79c5d8849258eb201ac1357ad86597e33ee",
+      "copy_sha256": "b694ea6866ae563bcca428de4aaee79c5d8849258eb201ac1357ad86597e33ee"
+    },
+    {
+      "path": "public/bike-buyer/social-card.png",
+      "status": "identical",
+      "bytes": 52449,
+      "source_sha256": "238cd2715affa2b990cfee1b0444fc3fc2d51ed89cf0a7d9cdcd9c681ec66051",
+      "copy_sha256": "238cd2715affa2b990cfee1b0444fc3fc2d51ed89cf0a7d9cdcd9c681ec66051"
+    },
+    {
+      "path": "public/bike-buyer/suzuki.webp",
+      "status": "identical",
+      "bytes": 9588,
+      "source_sha256": "85351bc7bd34e864037c6e586c46609d3eb5b427e7d41ac4b3821f3f0be548db",
+      "copy_sha256": "85351bc7bd34e864037c6e586c46609d3eb5b427e7d41ac4b3821f3f0be548db"
+    },
+    {
+      "path": "public/bike-buyer/triumph.webp",
+      "status": "identical",
+      "bytes": 10294,
+      "source_sha256": "8c006e1dba4728ac609d7d4160b37966820fe5a019115c7442126172221eac0a",
+      "copy_sha256": "8c006e1dba4728ac609d7d4160b37966820fe5a019115c7442126172221eac0a"
+    },
+    {
+      "path": "public/bike-buyer/yamaha-bike-07dfdc4f62.webp",
+      "status": "identical",
+      "bytes": 286038,
+      "source_sha256": "07dfdc4f6241e3a38e0c6e6d6de1e8f1d01aa27cd1a96f861dba6e0cbcd9bdc0",
+      "copy_sha256": "07dfdc4f6241e3a38e0c6e6d6de1e8f1d01aa27cd1a96f861dba6e0cbcd9bdc0"
+    },
+    {
+      "path": "public/bike-buyer/yamaha.webp",
+      "status": "identical",
+      "bytes": 17842,
+      "source_sha256": "732a3a8915331ab4f7d734898b2ef6de521dad60784123a97670cbe5580c24ca",
+      "copy_sha256": "732a3a8915331ab4f7d734898b2ef6de521dad60784123a97670cbe5580c24ca"
+    },
+    {
+      "path": "src/app/bike-buyer.css",
+      "status": "line-endings-only",
+      "bytes": 2972,
+      "source_sha256": "605e3ee185b5bccad34275c4837d9a13325b5293da74068842705583936828b8",
+      "copy_sha256": "aebfdd59cc89f5e0478f2ca1c7b29e1e2b47c6ed9a2992a388f1deb4402841c4"
+    },
+    {
+      "path": "src/app/globals.css",
+      "status": "line-endings-only",
+      "bytes": 252,
+      "source_sha256": "4c4feda91184385b75fd522f838ad44486d3d4749aade05165e89579fed80614",
+      "copy_sha256": "298b98833f533cee0679aae9c9fdc6954abfd8f6c2c0fd755bee68759efc30c2"
+    },
+    {
+      "path": "src/components/bike-buyer/BrandFrame.tsx",
+      "status": "line-endings-only",
+      "bytes": 3682,
+      "source_sha256": "ab74a0849ba9b01e6d3d3a0c82dbc993deb67e3194c401577af9dc3b6e2a98ad",
+      "copy_sha256": "e896cab68daa45fbb784c4903bd69aaba397d70b8679d9fc22c7b4e8d5dc578e"
+    },
+    {
+      "path": "src/components/bike-buyer/contact-details.module.css",
+      "status": "line-endings-only",
+      "bytes": 263,
+      "source_sha256": "7a13e3727c8c62ef46e818dafc9dc7eda85963c8d024c269bb9b6bbb93bea14c",
+      "copy_sha256": "6a2c2cc04389b6f7860601174a23d1daf46b2786a2b8e5ec19b7ca6a54ec00e8"
+    },
+    {
+      "path": "src/components/bike-buyer/ContactDetails.tsx",
+      "status": "line-endings-only",
+      "bytes": 473,
+      "source_sha256": "e7fdff42be28c0dad3e310bb4560ab11881cb3162153c8863098103733176b67",
+      "copy_sha256": "ea6501ced5269622eb3b0bd0d6e97e1f744c6bd01a0a1ab802c0daaebbb4f05c"
+    },
+    {
+      "path": "src/components/bike-buyer/home.module.css",
+      "status": "line-endings-only",
+      "bytes": 21604,
+      "source_sha256": "18b104449bd65e7603a05db52cb5eb39d1df33dfa3adce6e0464b8cb318dd6e6",
+      "copy_sha256": "4589d3f0d3986332e1864ed651506c52029a8cbbabb1737a1f41c2a859ba3680"
+    },
+    {
+      "path": "src/components/bike-buyer/homepage-template.module.css",
+      "status": "line-endings-only",
+      "bytes": 33449,
+      "source_sha256": "ffc3aaa4cfc580115753ea8ce1eaecfa9ca9c610f9951e56ce242fa7f3760c16",
+      "copy_sha256": "3d8beba3ab446b167e20b393ffc452c38c77c06d66629b04dfc80368eb3aef9e"
+    },
+    {
+      "path": "src/components/bike-buyer/HomepageTemplate.tsx",
+      "status": "modified",
+      "bytes": 17038,
+      "source_sha256": "581009b92c6b90ccd97a25d765802fdc58bece88b9e7141057597289df884620",
+      "copy_sha256": "5880eaab3ce5c524b792d3b64462057227a08f240deac41a75f179acdb68a09a"
+    },
+    {
+      "path": "src/components/bike-buyer/HomepageValuation.tsx",
+      "status": "line-endings-only",
+      "bytes": 3711,
+      "source_sha256": "0723b14cce7826caf834da08380b0964ec5df7c2700805eddb34b98ab55d2ae7",
+      "copy_sha256": "181cb102157d01a7bf02de75bc8ae17b2b8846aa6350c734115d2ca56e29daa9"
+    },
+    {
+      "path": "src/components/bike-buyer/MobileValuationLink.tsx",
+      "status": "line-endings-only",
+      "bytes": 2585,
+      "source_sha256": "4adfea7376ede5374a5118deeb6270a03d1eba4c8ef3bde6b64fd79fd60cfd96",
+      "copy_sha256": "480da8b76b544dea6c1bd7ca710524260fe9cd128f20d1d1dfd435e5eb814d56"
+    },
+    {
+      "path": "src/components/bike-buyer/NavigationMenu.tsx",
+      "status": "line-endings-only",
+      "bytes": 735,
+      "source_sha256": "d5db8df4a992bf7da665676ed1f323b5e3465e378a6cd625c90b84b76530a85a",
+      "copy_sha256": "17db73f84c9fed9ed6b30d9f67bdb35f0d3a4bb3818ffaa3bc12673d4ba384ed"
+    },
+    {
+      "path": "src/components/bike-buyer/NotFoundPage.tsx",
+      "status": "line-endings-only",
+      "bytes": 752,
+      "source_sha256": "787954249679bbdf749580012be90fb3b69ef5a0dba154051280f27dcf380b9e",
+      "copy_sha256": "5f13439400b62e8b6d6dfe978b50b267fc1065b8a22617041b96b4fd4d1d3cb5"
+    },
+    {
+      "path": "src/components/bike-buyer/PreviewSeo.tsx",
+      "status": "modified",
+      "bytes": 5827,
+      "source_sha256": "7bac825f1796560a30fd29144b39b8231ee70c42e987b50409582e880e0d9a96",
+      "copy_sha256": "dc0acc363c79e7d4cc70a8a3e4512955d2512908afce725e0120e08d00f5ddd4"
+    },
+    {
+      "path": "src/components/bike-buyer/RegistrationPlate.tsx",
+      "status": "line-endings-only",
+      "bytes": 403,
+      "source_sha256": "9d105b7c002caec911ed1bc56657abb76c352ff7c1eaae2b4c24106c2117c1e4",
+      "copy_sha256": "c0e20222a0e39d58986f3e11ebba86b62739c442447bbf30af765f847538fbeb"
+    },
+    {
+      "path": "src/components/bike-buyer/ReviewCarousel.tsx",
+      "status": "line-endings-only",
+      "bytes": 3500,
+      "source_sha256": "8a387f89e95312b1130e1aca2f48c8e4d3d7c0ed67f7a45d010bd26147d8a5e7",
+      "copy_sha256": "ab9bf9c2a1579d37c47b0251bb1a9e6bf08fd3f260e8dcafef080bc2644040b6"
+    },
+    {
+      "path": "src/components/bike-buyer/staged-page.module.css",
+      "status": "line-endings-only",
+      "bytes": 4847,
+      "source_sha256": "44ca97d899695cca5e5cbbc857fa77646298566ae40c76892522deed2c9e84f1",
+      "copy_sha256": "64f495484fd273389207ba408d4b6d1677e75c15e3d1102d322bd9851b3275f6"
+    },
+    {
+      "path": "src/components/bike-buyer/StagedPageTemplate.tsx",
+      "status": "line-endings-only",
+      "bytes": 10451,
+      "source_sha256": "cd140902ffeed9462eafd7825ca147cb53652b862b544b98adf0b6f3c300d7c4",
+      "copy_sha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
+    },
+    {
+      "path": "src/content/bike-buyer-archive.ts",
+      "status": "line-endings-only",
+      "bytes": 2988,
+      "source_sha256": "39ca30dcebf6bd552b3dcab4c41831c5db1114ab0d955c89ce5dd67033a900ee",
+      "copy_sha256": "dedbe6acbaa2e73d241a78589f0e4c02ab9b322c0171a65965839b3cdb9b6d2f"
+    },
+    {
+      "path": "src/content/bike-buyer-breadcrumbs.ts",
+      "status": "line-endings-only",
+      "bytes": 1457,
+      "source_sha256": "60a2258b29087112e72605bf3f0c8853f8663d0143bd30ac057cd768c941d275",
+      "copy_sha256": "b4fbf07e10156b59fc0290dcb2c97769ed2e4bba9064ed5993e9daf8f2f92152"
+    },
+    {
+      "path": "src/content/bike-buyer-contact.ts",
+      "status": "line-endings-only",
+      "bytes": 572,
+      "source_sha256": "b8d194d77a89a8f625e0959fe1feb91d4b264ca26a568e8dd6a9911f8d98e5d4",
+      "copy_sha256": "25d4e23e5813dba7c8c42e6fa1d4582f0b352f18d61370f6a6e6fd65d3a81b3e"
+    },
+    {
+      "path": "src/content/bike-buyer-design-links.ts",
+      "status": "line-endings-only",
+      "bytes": 1309,
+      "source_sha256": "b9222530fa5e617a8d7d890ca6b61ca253d18eb3c88b89d54eefef75815a4c86",
+      "copy_sha256": "cb12acb622a317d2e99f234a23a2951babcf4158b3f122e6e642c03b4ffddaf1"
+    },
+    {
+      "path": "src/content/bike-buyer-help.ts",
+      "status": "line-endings-only",
+      "bytes": 1759,
+      "source_sha256": "2326b9f41ae789c093ef53ffafd8d09eb765fa230876de605d0df87baf88b4e6",
+      "copy_sha256": "f2fafbeab5e48d7bc1417893d706b3d129377fedbaf71d20b9a55c613f804775"
+    },
+    {
+      "path": "src/content/bike-buyer-home.ts",
+      "status": "line-endings-only",
+      "bytes": 5188,
+      "source_sha256": "a4380115a50a53401ffaa4b78ccb13bd7e48b62e838bdce2d522aaf8b5fae588",
+      "copy_sha256": "0b54a42c42b307e92f1055e2d8e61177bd2d2d1f6757dc6dc502ec16f15924fd"
+    },
+    {
+      "path": "src/content/bike-buyer-preservation.ts",
+      "status": "line-endings-only",
+      "bytes": 1046,
+      "source_sha256": "4fa5c81e28b7500b2691613192836a8e5061b78cfe0639e5cd38e1743537c06b",
+      "copy_sha256": "330d9c0e94870b36d72517347d6abc1446073969ec25a498097140257371e41c"
+    },
+    {
+      "path": "src/content/bike-buyer-redirects.ts",
+      "status": "line-endings-only",
+      "bytes": 532,
+      "source_sha256": "af3df72a03939f8409a2c3b731d1827f7a1fdeb46c8da2a9a647a2698f90cbb1",
+      "copy_sha256": "04526696e81cae77fb9a7a9de3a28ba3f90b7f3eda30cf990e3d6ddc4ef512b8"
+    },
+    {
+      "path": "src/content/bike-buyer-staging.ts",
+      "status": "line-endings-only",
+      "bytes": 660,
+      "source_sha256": "5c1bd52554f1b921a5dd2d08def5c102fe129efeac8000b47a284a56f059de25",
+      "copy_sha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
+    },
+    {
+      "path": "src/content/brand-links.ts",
+      "status": "line-endings-only",
+      "bytes": 1155,
+      "source_sha256": "465562821d2bdf9d8348d0816aefceee7ed31128c978793eae9feba55d193bd2",
+      "copy_sha256": "22379b51e95ebbafea6fb42d874226e2a4eff92c81f524b93374c57dfb1d950b"
+    },
+    {
+      "path": "src/content/cms-page-renderer.ts",
+      "status": "line-endings-only",
+      "bytes": 5975,
+      "source_sha256": "e185a6edf0de1d038d226168d547ba1953c5bf972d71c152fe06c61581ce6c7b",
+      "copy_sha256": "0a63dea83e4c652997a3d60042701876d2689422e48d10bc3ae19897560db04e"
+    },
+    {
+      "path": "src/content/lead-store-diagnostic.ts",
+      "status": "line-endings-only",
+      "bytes": 736,
+      "source_sha256": "2af9a9e671216f2cd7f0eee5545a8dea1fdcadd0a64f547fe1dcd5ff234a5ce0",
+      "copy_sha256": "74e43bc89b40c1ca1302211a290e12f33d99f960e53860b944787da204753981"
+    },
+    {
+      "path": "src/content/site-deployment.ts",
+      "status": "added-adapter",
+      "bytes": 872,
+      "source_sha256": null,
+      "copy_sha256": "00cd5bb452dbf951958289b718ee622bc6d3fb088b94de91b53747086bbd2961"
+    },
+    {
+      "path": "src/content/site-snapshot.ts",
+      "status": "added-adapter",
+      "bytes": 1317,
+      "source_sha256": null,
+      "copy_sha256": "078353c5c327f32c7310d2c34c2c244f9f53276fb8d44b4acd7b3f621d614d63"
+    },
+    {
+      "path": "src/content/valuation-entry.ts",
+      "status": "line-endings-only",
+      "bytes": 930,
+      "source_sha256": "820dd1cfa2b5711c9484031d2426e2b080d67912c0be868a57343cc1bf5a6282",
+      "copy_sha256": "f9cc8a3ab73a222430b6479fd4ad8aee1ce9a5429976e919da346e8d5445472f"
+    },
+    {
+      "path": "src/content/valuation-notice.ts",
+      "status": "line-endings-only",
+      "bytes": 768,
+      "source_sha256": "efdcf27bbdcc27d0bbee303eecd973f5ef06dd1c14fb51f1e48c4af38e1d3c05",
+      "copy_sha256": "3d43be4da46e70536e7b7ae5d77f7412cdf4128a434aaf63483a6924d974e09d"
+    },
+    {
+      "path": "src/content/valuation-prefill.ts",
+      "status": "line-endings-only",
+      "bytes": 498,
+      "source_sha256": "f31d0e6fd6a2adac03a731bd4e909ad148ab5b47be1d06dae5d84a3b9c2246cb",
+      "copy_sha256": "7748341df20176ba2cfbeb15de5a175ccf7ed5c0d38e91d9623d9a6f3b1a454e"
+    },
+    {
+      "path": "src/content/valuation-save-retry.ts",
+      "status": "line-endings-only",
+      "bytes": 552,
+      "source_sha256": "ddbd2c34322ee11a3288f77185fa43e108f3bf6c734d3713ccccdb8a711b49cc",
+      "copy_sha256": "85ff826d7292d959d3a469a6e7d0a5d9a708cd0f35eeaa87257225f3e4ddc00c"
+    },
+    {
+      "path": "src/content/valuation-submission.ts",
+      "status": "line-endings-only",
+      "bytes": 531,
+      "source_sha256": "af1d494cc80ed05f54090379924b8e8733fe8868373e552826bdcda7fea81678",
+      "copy_sha256": "0465b412a68934882d2468e04b610fb762c4f592ad27817970529f1c3f5b2a91"
+    },
+    {
+      "path": "src/content/verified-database-url.ts",
+      "status": "line-endings-only",
+      "bytes": 338,
+      "source_sha256": "8107ba5f4167db7fb6bec6ffff4a422cdc02fe70938a767c894c780dfc78ed27",
+      "copy_sha256": "b53c28a1b98e68d745024dc875d4dddcf9feea18231c16da9d760e3300085888"
+    }
+  ]
+}

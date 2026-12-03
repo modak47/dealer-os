@@ -1,0 +1,387 @@
+{
+  "source": "User-supplied Google review export",
+  "importFile": "google-reviews-import.json",
+  "retrieved": "2026-10-16",
+  "rating": {
+    "value": 4.9,
+    "source": "Whole-profile score supplied in export, not calculated from the selected reviews",
+    "count": 43
+  },
+  "businessUrl": "https://share.google/3ayXVspVqd4cAN0R8",
+  "exportBusinessUrl": "https://share.google/je5wfHk85EwEffrMY",
+  "mode": "CMS import; carousel rotates locally, no live synchronization",
+  "importedCount": 42,
+  "displayedCount": 41,
+  "heldCount": 1,
+  "reviews": [
+    {
+      "importKey": "google-bikebuyeruk-102631970353332763512",
+      "name": "Jose Luis Romero Jimenez",
+      "rating": 5,
+      "body": "Really nice and easy experience. Communication was clear throughout, collection was arranged quickly, payment was made promptly, and the DVLA transfer was completed straight away. Sean and Lewis were professional and helpful from start to finish, would definitely recommend.",
+      "sourceUrl": "https://www.google.com/maps/contrib/102631970353332763512/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-105060841164691799365",
+      "name": "Maya Thompson",
+      "rating": 5,
+      "body": "Sold my motorcycles to these guys and they paid a very fair price and collected quick.\nWould highly recommend, very quick and easy transaction.",
+      "sourceUrl": "https://www.google.com/maps/contrib/105060841164691799365/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-114320201263525174749",
+      "name": "Colin Forrester",
+      "rating": 5,
+      "body": "Great company to deal with , Sean was very good. Totally professional, great communication, fast service and payment. Highly recommended 👍👍👍👍",
+      "sourceUrl": "https://www.google.com/maps/contrib/114320201263525174749/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-103971148483227144096",
+      "name": "Andy Lewis",
+      "rating": 5,
+      "body": "I seriously cannot recommend this company enough. I have just sold 2 motorcycles to them and the whole process was seamless and hassle free and their prices were very fair too.\nThank you Shaun for arranging everything and thank you Lewis for collecting the bikes, very friendly people as you would expect in the biking community and an easy 5 star review.",
+      "sourceUrl": "https://www.google.com/maps/contrib/103971148483227144096/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-112948113863047379338",
+      "name": "Suham Zaki",
+      "rating": 5,
+      "body": "great product easy to deal with genuine guy 👍",
+      "sourceUrl": "https://www.google.com/maps/contrib/112948113863047379338/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-110761803206836016477",
+      "name": "john mclouhlin",
+      "rating": 5,
+      "body": "I sold my bike to bike buyer uk..excellent and friendly service got a good price for the bike sold definitely recommend this company if your selling a bike",
+      "sourceUrl": "https://www.google.com/maps/contrib/110761803206836016477/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-118401685145912612506",
+      "name": "Simon Brownjohn",
+      "rating": 5,
+      "body": "Great service, great value, money paid straight in my bank 💷",
+      "sourceUrl": "https://www.google.com/maps/contrib/118401685145912612506/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-116742402874343882907",
+      "name": "Karen MacPhee",
+      "rating": 5,
+      "body": "Excellent service. Easy to do business with and very straightforward.",
+      "sourceUrl": "https://www.google.com/maps/contrib/116742402874343882907/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-114644663842762757825",
+      "name": "Carl Oakley",
+      "rating": 5,
+      "body": "Sold my motorcycle after speaking with Sean, he offered a fair price and the whole process was super simple and efficient.",
+      "sourceUrl": "https://www.google.com/maps/contrib/114644663842762757825/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-105351452999911087542",
+      "name": "Pei ling Wee",
+      "rating": 5,
+      "body": "",
+      "sourceUrl": "https://www.google.com/maps/contrib/105351452999911087542/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-102954798456815079641",
+      "name": "Gavin Greathead (Forest9993)",
+      "rating": 5,
+      "body": "Filled in the form online and was contacted very quickly. Sean offered me a good price which was a bit more than everyone else offered. He arrived on time and a quick look around the bike, checked my paperwork and the money was in my account in minutes, a confirmation email from the DVLA assured me the bike was no longer my responsibility.\nAn easy and pleasant transaction that I’d have no problem doing again.",
+      "sourceUrl": "https://www.google.com/maps/contrib/102954798456815079641/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-101070053095303866558",
+      "name": "Matt H",
+      "rating": 5,
+      "body": "Selling my Honda CBX500 was so easy with these guys. They got back to my initial enquiry to sell super quick with a good offer. After accepting the deal my bike was picked up by Sean and he dealt with all the paperwork making everything easy.",
+      "sourceUrl": "https://www.google.com/maps/contrib/101070053095303866558/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-112107743296661541446",
+      "name": "Leon Langridge",
+      "rating": 5,
+      "body": "Amazing service contacted them this afternoon at 13:00pm ish and was sold by 15:30 such a easy process and the service was 10/10 so polite would 1 million percent recommend",
+      "sourceUrl": "https://www.google.com/maps/contrib/112107743296661541446/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-107886878933715398251",
+      "name": "Pete",
+      "rating": 5,
+      "body": "Very easy to deal with when selling my moped to them and a very good price a lot more than I had been offered elsewhere so very happy with the service",
+      "sourceUrl": "https://www.google.com/maps/contrib/107886878933715398251/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-106887747922709849903",
+      "name": "Leo Byrne",
+      "rating": 5,
+      "body": "Good company to deal with, gave me a fair price for my old bike.",
+      "sourceUrl": "https://www.google.com/maps/contrib/106887747922709849903/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-111041612670771870518",
+      "name": "Mark Henley",
+      "rating": 5,
+      "body": "Sold my Harley 48 to these guys & the price offered was fair. Easy to do business with them, payment & collection was prompt & certainly will use them again.",
+      "sourceUrl": "https://www.google.com/maps/contrib/111041612670771870518/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-112354322528238096081",
+      "name": "Jay Walder",
+      "rating": 5,
+      "body": "Sold my bike to these guys, was offered a fair price, collection was quick and hassle free.",
+      "sourceUrl": "https://www.google.com/maps/contrib/112354322528238096081/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-108650952573292395124",
+      "name": "lenny partridge",
+      "rating": 5,
+      "body": "Sold my bike to these guys. Gave a surprisingly good price and came to collect really fast as well",
+      "sourceUrl": "https://www.google.com/maps/contrib/108650952573292395124/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-107205867192706844028",
+      "name": "Matt Harlow",
+      "rating": 5,
+      "body": "Recently dealt with these guys and very professional. Offered a fair price for mine and were no hassle at all. Would definitely recommend.",
+      "sourceUrl": "https://www.google.com/maps/contrib/107205867192706844028/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-105434553297040085335",
+      "name": "Pip Terry",
+      "rating": 5,
+      "body": "I recently sold my bike to Bike Buyer UK and honestly couldn’t have asked for an easier experience. From the initial valuation through to collection and payment, everything was quick, straightforward, and professional. Communication was excellent throughout and they offered a very fair price with no hassle or pressure. Payment was instant and the whole process was handled smoothly. If you’re looking to sell your motorbike without wasting time, I’d definitely recommend Bike Buyer UK.",
+      "sourceUrl": "https://www.google.com/maps/contrib/105434553297040085335/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-115650157155318096567",
+      "name": "Matt Reed",
+      "rating": 5,
+      "body": "I sold my bike to these guys recently. I was worried they were gonna rip me off but they gave me a good price and made the whole thing really easy.",
+      "sourceUrl": "https://www.google.com/maps/contrib/115650157155318096567/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-114493035394591367528",
+      "name": "Motomagic_detailing",
+      "rating": 5,
+      "body": "I recently sold my motorcycle through Bike Buyer Uk and the whole process was smooth from start to finish. Communication was excellent throughout, Sean gave me a fair and competitive offer for the bike. The collection process was quick, professional, and hassle-free, with payment arriving exactly when promised.\n\nBike buyer were straightforward and honest with no hidden fees, no last-minute price changes, and no wasted time. They made selling the bike far easier than dealing with private buyers or other local dealers! Which we all know is hassel.\n\nI’d 100% recommend Bike Buyer UK to anyone looking to sell their motorcycle quickly and safely with honest people. Great service all around.",
+      "sourceUrl": "https://www.google.com/maps/contrib/114493035394591367528/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-117813632554730976534",
+      "name": "Zak",
+      "rating": 5,
+      "body": "Offered me a great price for my bike, top lad",
+      "sourceUrl": "https://www.google.com/maps/contrib/117813632554730976534/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-101595920181543608260",
+      "name": "Mohammad ALali Osman",
+      "rating": 5,
+      "body": "“I sold my bike to these guys and they paid a fair price. Smooth process, friendly service, and quick payment. Highly recommended.”",
+      "sourceUrl": "https://www.google.com/maps/contrib/101595920181543608260/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-103455530585106923751",
+      "name": "Terry Billings",
+      "rating": 5,
+      "body": "Sold my bike recently. Would definitely use again. From valuation to collection was hassle free and put my mind at ease. Responds very quickly and gave me a fair price. Was glad i was reccomended by a friend and will be reccomending in the future",
+      "sourceUrl": "https://www.google.com/maps/contrib/103455530585106923751/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-104429584133999798857",
+      "name": "DG MOTORCYCLE",
+      "rating": 5,
+      "body": "Highly recommended!\nWe recently sold several part exchange motorcycles to these guys, and the whole experience was smooth and professional from start to finish.\nGreat communication, quick service, and very easy to deal with. A genuine company that does exactly what they say they will do.\nWe look forward to doing more business together in the future.\nThank you from all of us at DG Motorcycle Centre Ltd.",
+      "sourceUrl": "https://www.google.com/maps/contrib/104429584133999798857/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-114186542535147943204",
+      "name": "Charlie",
+      "rating": 5,
+      "body": "Sold my bike to these guys, really easy smooth and fast transaction. No stress highly recommend",
+      "sourceUrl": "https://www.google.com/maps/contrib/114186542535147943204/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-116184894584295815052",
+      "name": "Dan Mear",
+      "rating": 5,
+      "body": "Sold my Triumph to these guys, finance was coming up for renewal and I needed it gone and they gave me a solid price. Quality. Collected it the next day and I got my finance paid off the day after. Well happy.",
+      "sourceUrl": "https://www.google.com/maps/contrib/116184894584295815052/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-104262728656153040777",
+      "name": "Gemma Rhodes",
+      "rating": 5,
+      "body": "My Husband sold his bike to these guys & they paid a fair price . Would definitely recommend them .The customer service was excellent.",
+      "sourceUrl": "https://www.google.com/maps/contrib/104262728656153040777/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-112768786145363140710",
+      "name": "Jennifer Jones",
+      "rating": 5,
+      "body": "Highly recommend these guys. I recently sold my bike to them and had a great price. The whole process was so easy and quick!\nThank you again !",
+      "sourceUrl": "https://www.google.com/maps/contrib/112768786145363140710/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-111967424563659157080",
+      "name": "Julian Botting",
+      "rating": 5,
+      "body": "Sold these guys my bike , they were enthusiastic and helpful and paid a fair price , I have no hesitation recommending this company",
+      "sourceUrl": "https://www.google.com/maps/contrib/111967424563659157080/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-110904946348269413682",
+      "name": "Simon Hall",
+      "rating": 5,
+      "body": "Really easy and pleasant to deal with, I got a valuation that met my expectations and was happy to accept. Recommend.",
+      "sourceUrl": "https://www.google.com/maps/contrib/110904946348269413682/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-117853668558369011282",
+      "name": "Rachel Rees",
+      "rating": 5,
+      "body": "Sold my bike to Bike Buyer UK, gave me a fair price and very easy to deal with. Efficient and transaction was smooth, Sean kept me informed throughout. Would recommend.",
+      "sourceUrl": "https://www.google.com/maps/contrib/117853668558369011282/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-113974476740696143644",
+      "name": "Graham North",
+      "rating": 5,
+      "body": "I got a great price for my scooter the guys were very helpful.",
+      "sourceUrl": "https://www.google.com/maps/contrib/113974476740696143644/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-100673163041444048275",
+      "name": "Roger Rawlins",
+      "rating": 5,
+      "body": "We have used Bike Buyer UK a few times now for our over stocked bike.. fast and easy, no hassle with trying to bid us down on price either, would definitely recommend these guys",
+      "sourceUrl": "https://www.google.com/maps/contrib/100673163041444048275/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-104834913611771184517",
+      "name": "Sev Lewkowicz",
+      "rating": 5,
+      "body": "I sold my motorbike to these guys, and they gave me a fair price for it. A pleasure to do business with. Highly recommended.",
+      "sourceUrl": "https://www.google.com/maps/contrib/104834913611771184517/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-107597866954433297673",
+      "name": "leeroy thompson",
+      "rating": 5,
+      "body": "Sold my bike to these guys . Paid a great price and collected quickly 👌",
+      "sourceUrl": "https://www.google.com/maps/contrib/107597866954433297673/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-100659528503736513910",
+      "name": "Leo A",
+      "rating": 5,
+      "body": "Sold my bike to these guys. They were very helpful and clear with what I had to do and as luck would have it they managed to pick my bike up an hour after they bought it. Great service all round.",
+      "sourceUrl": "https://www.google.com/maps/contrib/100659528503736513910/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-112570727922694659699",
+      "name": "Chris Caley",
+      "rating": 5,
+      "body": "Sean contacted me within 20 minutes of my completion of the online form.\nHe offered me a better price than one of the major players in the used bike market.\nOn collection day there was no quibbles about money as I was honest with the description and condition of the bike\nI was expecting a bit of haggling but he made the whole transaction smooth and easy.\nThanks Sean and all the best for the future",
+      "sourceUrl": "https://www.google.com/maps/contrib/112570727922694659699/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-105508280688792056191",
+      "name": "Jamie Collins",
+      "rating": 5,
+      "body": "Sean bought our Piaggio 125 and made it really simple. Honest and very professional. Great service.",
+      "sourceUrl": "https://www.google.com/maps/contrib/105508280688792056191/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    },
+    {
+      "importKey": "google-bikebuyeruk-100946790521323598715",
+      "name": "dan",
+      "rating": 5,
+      "body": "This is a very efficient no messing company that is exactly what it says on the tin. I filled in the details of my bike on their website and they came back with a quote to buy it very quickly. arrived exactly on time to inspect the bike and pick it up a couple of days later. After a check over he phoned head office to ok the payment to my bank account. The credit hit up in my account immediately. I helped load the bike on the van and he filled in the V5 document. It could not have been simpler. Thoroughly recommend!",
+      "sourceUrl": "https://www.google.com/maps/contrib/100946790521323598715/reviews?hl=en-US",
+      "sourceBusiness": "BIKE BUYER UK",
+      "publishedAt": null
+    }
+  ]
+}

@@ -1,0 +1,4328 @@
+[
+  {
+    "id": "/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/about-us/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/about-us/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/about-us/areas-we-serve/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/about-us/areas-we-serve/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/about-us/company-information/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/about-us/company-information/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/about-us/contact-us/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/about-us/contact-us/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/about-us/our-unique-approach/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/about-us/our-unique-approach/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/best-instant-free-motorbike-valuation-online/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/best-instant-free-motorbike-valuation-online/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/best-ways-to-sell-my-motorbike-in-kent-quick-and-easy-tips/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/best-ways-to-sell-my-motorbike-in-kent-quick-and-easy-tips/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/best-website-to-sell-motorcycle-for-cash-online/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/best-website-to-sell-motorcycle-for-cash-online/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ajs-cadwell-125-motorcycle-purchased-in-pagham-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ajs-cadwell-125-motorcycle-purchased-in-pagham-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/aprilia-sr-125-gt-scooter-purchased-in-barnet-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/aprilia-sr-125-gt-scooter-purchased-in-barnet-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/aprilia-sr-50-scooter-purchased-in-croydon-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/aprilia-sr-50-scooter-purchased-in-croydon-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/aprilia-sx-125-motorcycle-purchased-in-richmond-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/aprilia-sx-125-motorcycle-purchased-in-richmond-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/benelli-bn125-motorcycle-purchased-in-herne-bay-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/benelli-bn125-motorcycle-purchased-in-herne-bay-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bmw-c400gt-motorcycle-purchased-in-farnham-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bmw-c400gt-motorcycle-purchased-in-farnham-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bmw-r1200gs-motorcycle-purchased-in-brighton-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bmw-r1200gs-motorcycle-purchased-in-brighton-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bmw-r1200rt-motorcycle-purchased-in-dartford-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bmw-r1200rt-motorcycle-purchased-in-dartford-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bmw-r1200rt-motorcycle-purchased-in-horley-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bmw-r1200rt-motorcycle-purchased-in-horley-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bmw-r1200rt-motorcycle-purchased-in-petersfield-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bmw-r1200rt-motorcycle-purchased-in-petersfield-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bmw-s1000r-motorcycle-purchased-in-virginia-water-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bmw-s1000r-motorcycle-purchased-in-virginia-water-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ccm-r30-motorcycle-purchased-in-camden-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ccm-r30-motorcycle-purchased-in-camden-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ducati-monster-s2r-1000-motorcycle-purchased-in-brighton-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ducati-monster-s2r-1000-motorcycle-purchased-in-brighton-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ducati-scrambler-800-icon-motorcycle-purchased-in-waterlooville-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ducati-scrambler-800-icon-motorcycle-purchased-in-waterlooville-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ducati-scrambler-800-motorcycle-purchased-in-whiteley-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ducati-scrambler-800-motorcycle-purchased-in-whiteley-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ducati-supersport-950-motorcycle-purchased-in-hastings-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ducati-supersport-950-motorcycle-purchased-in-hastings-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/fantic-caballero-scrambler-125-motorcycle-purchased-in-maidstone-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/fantic-caballero-scrambler-125-motorcycle-purchased-in-maidstone-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/harley-davidson-883-sportster-iron-motorcycle-purchased-in-harrow-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/harley-davidson-883-sportster-iron-motorcycle-purchased-in-harrow-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/harley-davidson-dyna-fat-bob-motorcycle-purchased-in-gosport-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/harley-davidson-dyna-fat-bob-motorcycle-purchased-in-gosport-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/harley-davidson-street-750-motorcycle-purchased-in-crawley-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/harley-davidson-street-750-motorcycle-purchased-in-crawley-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-adv-350-scooter-purchased-in-fleet-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-adv-350-scooter-purchased-in-fleet-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb125f-motorcycle-purchased-in-egham-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb125f-motorcycle-purchased-in-egham-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb125f-motorcycle-purchased-in-romford-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb125f-motorcycle-purchased-in-romford-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb125f-motorcycle-purchased-in-totton-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb125f-motorcycle-purchased-in-totton-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb125f-motorcycle-purchased-in-walthamstow-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb125f-motorcycle-purchased-in-walthamstow-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb125r-motorcycle-purchased-in-feltham-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb125r-motorcycle-purchased-in-feltham-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb125r-motorcycle-purchased-in-havant-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb125r-motorcycle-purchased-in-havant-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb125r-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb125r-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb125r-motorcycle-purchased-in-woking-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb125r-motorcycle-purchased-in-woking-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500f-motorcycle-purchased-in-andover-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500f-motorcycle-purchased-in-andover-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500f-motorcycle-purchased-in-cobham-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500f-motorcycle-purchased-in-cobham-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500f-motorcycle-purchased-in-rustington-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500f-motorcycle-purchased-in-rustington-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500x-motorcycle-purchased-in-ealing-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500x-motorcycle-purchased-in-ealing-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500x-motorcycle-purchased-in-eastleigh-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500x-motorcycle-purchased-in-eastleigh-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500x-motorcycle-purchased-in-folkestone-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500x-motorcycle-purchased-in-folkestone-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500x-motorcycle-purchased-in-harrow-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500x-motorcycle-purchased-in-harrow-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500x-motorcycle-purchased-in-herne-bay-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500x-motorcycle-purchased-in-herne-bay-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb500x-motorcycle-purchased-in-uckfield-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb500x-motorcycle-purchased-in-uckfield-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb600-motorcycle-purchased-in-reigate-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb600-motorcycle-purchased-in-reigate-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb650r-motorcycle-purchased-in-bognor-regis-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb650r-motorcycle-purchased-in-bognor-regis-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbf-125-motorcycle-purchased-in-canterbury-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbf-125-motorcycle-purchased-in-canterbury-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbf-125-motorcycle-purchased-in-woking-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbf-125-motorcycle-purchased-in-woking-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbf125-motorcycle-purchased-in-bognor-regis-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbf125-motorcycle-purchased-in-bognor-regis-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbr-125-motorcycle-purchased-in-ringwood-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbr-125-motorcycle-purchased-in-ringwood-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbr-125-motorcycle-purchased-in-southampton-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbr-125-motorcycle-purchased-in-southampton-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbr1000rr-motorcycle-purchased-in-folkestone-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbr1000rr-motorcycle-purchased-in-folkestone-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbr1000rr-motorcycle-purchased-in-ilford-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbr1000rr-motorcycle-purchased-in-ilford-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbr1100-blackbird-motorcycle-purchased-in-eastbourne-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbr1100-blackbird-motorcycle-purchased-in-eastbourne-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbr600rr-motorcycle-purchased-in-havant-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbr600rr-motorcycle-purchased-in-havant-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbr600rr-motorcycle-purchased-in-islington-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbr600rr-motorcycle-purchased-in-islington-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cbr600rr-motorcycle-purchased-in-southall-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cbr600rr-motorcycle-purchased-in-southall-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cmx-500-rebel-motorcycle-purchased-in-dartford-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cmx-500-rebel-motorcycle-purchased-in-dartford-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-cmx-500-rebel-motorcycle-purchased-in-haslemere-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-cmx-500-rebel-motorcycle-purchased-in-haslemere-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-crf-300l-motorcycle-purchased-in-waterlooville-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-crf-300l-motorcycle-purchased-in-waterlooville-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-crf1000-africa-twin-motorcycle-purchased-in-littlehampton-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-crf1000-africa-twin-motorcycle-purchased-in-littlehampton-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-crf1100-africa-twin-motorcycle-purchased-in-lancing-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-crf1100-africa-twin-motorcycle-purchased-in-lancing-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-forza-750-scooter-purchased-in-croydon-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-forza-750-scooter-purchased-in-croydon-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-gl1800-goldwing-motorcycle-purchased-in-alton-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-gl1800-goldwing-motorcycle-purchased-in-alton-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-glr-125-motorcycle-purchased-in-aylesford-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-glr-125-motorcycle-purchased-in-aylesford-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-glr-125-motorcycle-purchased-in-tonbridge-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-glr-125-motorcycle-purchased-in-tonbridge-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-msx-125-grom-motorcycle-purchased-in-romford-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-msx-125-grom-motorcycle-purchased-in-romford-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-msx-125-motorcycle-purchased-in-cobham-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-msx-125-motorcycle-purchased-in-cobham-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-msx-125-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-msx-125-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-nc750s-motorcycle-purchased-in-horsham-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-nc750s-motorcycle-purchased-in-horsham-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-nc750x-dct-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-nc750x-dct-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-nc750x-dct-motorcycle-purchased-in-worthing-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-nc750x-dct-motorcycle-purchased-in-worthing-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-nss125-forza-scooter-purchased-in-banstead-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-nss125-forza-scooter-purchased-in-banstead-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-pcx-125-scooter-purchased-in-snodland-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-pcx-125-scooter-purchased-in-snodland-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-rvf-400-motorcycle-purchased-in-rye-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-rvf-400-motorcycle-purchased-in-rye-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-sh-125-scooter-purchased-in-eastbourne-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-sh-125-scooter-purchased-in-eastbourne-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-sh300-scooter-purchased-in-herne-bay-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-sh300-scooter-purchased-in-herne-bay-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-vfr-800-motorcycle-purchased-in-haslemere-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-vfr-800-motorcycle-purchased-in-haslemere-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-vfr800-motorcycle-purchased-in-farnham-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-vfr800-motorcycle-purchased-in-farnham-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-vtx-1800-motorcycle-purchased-in-bromley-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-vtx-1800-motorcycle-purchased-in-bromley-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-x-adv-750-scooter-purchased-in-peacehaven-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-x-adv-750-scooter-purchased-in-peacehaven-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-x-adv-750-scooter-purchased-in-wood-green-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-x-adv-750-scooter-purchased-in-wood-green-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/honda-z-125-monkey-motorcycle-purchased-in-fareham-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/honda-z-125-monkey-motorcycle-purchased-in-fareham-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-guildford-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-guildford-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-islington-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-islington-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/husqvarna-vitpilen-401-motorcycle-purchased-in-walthamstow-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/husqvarna-vitpilen-401-motorcycle-purchased-in-walthamstow-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/hyosung-gv125-aquila-motorcycle-purchased-in-farnborough-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/hyosung-gv125-aquila-motorcycle-purchased-in-farnborough-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-er6-f-motorcycle-purchased-in-portsmouth-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-er6-f-motorcycle-purchased-in-portsmouth-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-er6-n-motorcycle-purchased-in-brighton-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-er6-n-motorcycle-purchased-in-brighton-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-er6-n-motorcycle-purchased-in-chichester-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-er6-n-motorcycle-purchased-in-chichester-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-klx-250-motorcycle-purchased-in-ilford-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-klx-250-motorcycle-purchased-in-ilford-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-vulcan-650-motorcycle-purchased-in-chichester-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-vulcan-650-motorcycle-purchased-in-chichester-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-vulcan-650-motorcycle-purchased-in-greenwich-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-vulcan-650-motorcycle-purchased-in-greenwich-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-w800-motorcycle-purchased-in-tunbridge-wells-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-w800-motorcycle-purchased-in-tunbridge-wells-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-z1000sx-motorcycle-purchased-in-richmond-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-z1000sx-motorcycle-purchased-in-richmond-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ktm-duke-125-motorcycle-purchased-in-basingstoke-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ktm-duke-125-motorcycle-purchased-in-basingstoke-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ktm-duke-125-motorcycle-purchased-in-camberley-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ktm-duke-125-motorcycle-purchased-in-camberley-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ktm-duke-125-motorcycle-purchased-in-rustington-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ktm-duke-125-motorcycle-purchased-in-rustington-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ktm-duke-690-motorcycle-purchased-in-southampton-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ktm-duke-690-motorcycle-purchased-in-southampton-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ktm-rc-125-motorcycle-purchased-in-godalming-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ktm-rc-125-motorcycle-purchased-in-godalming-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ktm-rc-125-motorcycle-purchased-in-whitstable-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ktm-rc-125-motorcycle-purchased-in-whitstable-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/ktm-rc125-motorcycle-purchased-in-brighton-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/ktm-rc125-motorcycle-purchased-in-brighton-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/moto-guzzi-v11-lemans-motorcycle-purchased-in-faversham-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/moto-guzzi-v11-lemans-motorcycle-purchased-in-faversham-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/moto-guzzi-v7-racer-motorcycle-purchased-in-burgess-hill-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/moto-guzzi-v7-racer-motorcycle-purchased-in-burgess-hill-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/mutt-fat-sabbeth-125-motorcycle-purchased-in-canterbury-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/mutt-fat-sabbeth-125-motorcycle-purchased-in-canterbury-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/mutt-mastif-125-motorcycle-purchased-in-gillingham-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/mutt-mastif-125-motorcycle-purchased-in-gillingham-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/peugeot-django-125-scooter-purchased-in-hove-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/peugeot-django-125-scooter-purchased-in-hove-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/peugeot-pm-01-motorcycle-purchased-in-chiswick-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/peugeot-pm-01-motorcycle-purchased-in-chiswick-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/peugeot-speedfight-125-scooter-purchased-in-virginia-water-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/peugeot-speedfight-125-scooter-purchased-in-virginia-water-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/peugeot-tweet-125-motorcycle-purchased-in-totton-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/peugeot-tweet-125-motorcycle-purchased-in-totton-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/piaggio-mp3-300-scooter-purchased-in-camberley-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/piaggio-mp3-300-scooter-purchased-in-camberley-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/piaggio-mp3-300-scooter-purchased-in-haslemere-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/piaggio-mp3-300-scooter-purchased-in-haslemere-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/piaggio-mp3-500-scooter-purchased-in-whiteley-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/piaggio-mp3-500-scooter-purchased-in-whiteley-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-gt-continetal-535-motorcycle-purchased-in-ashford-surrey-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-gt-continetal-535-motorcycle-purchased-in-ashford-surrey-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-guerella-450-motorcycle-purchased-in-newhaven-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-guerella-450-motorcycle-purchased-in-newhaven-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-himalayan-motorcycle-purchased-in-ashford-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-himalayan-motorcycle-purchased-in-ashford-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-himalayan-motorcycle-purchased-in-shoreham-by-sea-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-himalayan-motorcycle-purchased-in-shoreham-by-sea-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-hunter-350-motorcycle-purchased-in-bishops-waltham-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-hunter-350-motorcycle-purchased-in-bishops-waltham-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-hunter-350-motorcycle-purchased-in-caterham-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-hunter-350-motorcycle-purchased-in-caterham-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-hunter-350-motorcycle-purchased-in-southall-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-hunter-350-motorcycle-purchased-in-southall-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-interceptor-650-motorcycle-purchased-in-maidstone-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-interceptor-650-motorcycle-purchased-in-maidstone-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-interceptor-650-motorcycle-purchased-in-petworth-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-interceptor-650-motorcycle-purchased-in-petworth-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-meteor-350-motorcycle-purchased-in-eastbourne-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-meteor-350-motorcycle-purchased-in-eastbourne-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/royal-enfield-shotgun-650-motorcycle-purchased-in-reigate-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/royal-enfield-shotgun-650-motorcycle-purchased-in-reigate-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/sinnis-akuma-125-motorcycle-purchased-in-crawley-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/sinnis-akuma-125-motorcycle-purchased-in-crawley-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/sinnis-apache-125-motorcycle-purchased-in-haywards-heath-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/sinnis-apache-125-motorcycle-purchased-in-haywards-heath-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/sinnis-apache-125-motorcycle-purchased-in-locks-heath-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/sinnis-apache-125-motorcycle-purchased-in-locks-heath-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/sinnis-gpx-125-motorcycle-purchased-in-aldershot-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/sinnis-gpx-125-motorcycle-purchased-in-aldershot-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/sinnis-hoodlum-125-motorcycle-purchased-in-stratford-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/sinnis-hoodlum-125-motorcycle-purchased-in-stratford-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/sinnis-terrain-125-motorcycle-purchased-in-alton-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/sinnis-terrain-125-motorcycle-purchased-in-alton-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/sinnis-terrain-125-motorcycle-purchased-in-bishops-waltham-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/sinnis-terrain-125-motorcycle-purchased-in-bishops-waltham-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/sinnis-terrain-125-motorcycle-purchased-in-staines-upon-thames-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/sinnis-terrain-125-motorcycle-purchased-in-staines-upon-thames-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/suzuki-bandit-650-motorcycle-purchased-in-ringwood-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/suzuki-bandit-650-motorcycle-purchased-in-ringwood-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/suzuki-gsxr-125-motorcycle-purchased-in-ramsgate-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/suzuki-gsxr-125-motorcycle-purchased-in-ramsgate-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/suzuki-uk110-address-scooter-purchased-in-whitstable-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/suzuki-uk110-address-scooter-purchased-in-whitstable-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-bobber-motorcycle-purchased-in-littlehampton-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-bobber-motorcycle-purchased-in-littlehampton-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-bonniville-865-motorcycle-purchased-in-hedge-end-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-bonniville-865-motorcycle-purchased-in-hedge-end-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-explorer-motorcycle-purchased-in-maidstone-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-explorer-motorcycle-purchased-in-maidstone-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-explorer-motorcycle-purchased-in-tenterden-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-explorer-motorcycle-purchased-in-tenterden-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-explorer-motorcycle-purchased-in-tunbridge-wells-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-explorer-motorcycle-purchased-in-tunbridge-wells-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-speed-triple-motorcycle-purchased-in-broadstairs-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-speed-triple-motorcycle-purchased-in-broadstairs-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-street-triple-motorcycle-purchased-in-lancing-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-street-triple-motorcycle-purchased-in-lancing-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-street-twin-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-street-twin-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-street-twin-motorcycle-purchased-in-islington-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-street-twin-motorcycle-purchased-in-islington-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-street-twin-motorcycle-purchased-in-sevenoaks-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-street-twin-motorcycle-purchased-in-sevenoaks-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-street-twin-motorcycle-purchased-in-tunbridge-wells-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-street-twin-motorcycle-purchased-in-tunbridge-wells-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/vepsa-gts-300-scooter-purchased-in-hackney-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/vepsa-gts-300-scooter-purchased-in-hackney-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/vespa-gts-125-scooter-purchased-in-camberley-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/vespa-gts-125-scooter-purchased-in-camberley-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/wk-bikes-scrambler-125-motorcycle-purchased-in-wandsworth-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/wk-bikes-scrambler-125-motorcycle-purchased-in-wandsworth-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-fz1n-motorcycle-purchased-in-frimley-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-fz1n-motorcycle-purchased-in-frimley-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-majesty-250-scooter-purchased-in-rochester-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-majesty-250-scooter-purchased-in-rochester-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-mt-07-motorcycle-purchased-in-worthing-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-mt-07-motorcycle-purchased-in-worthing-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-mt-09-motorcycle-purchased-in-petersfield-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-mt-09-motorcycle-purchased-in-petersfield-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-mt-09-motorcycle-purchased-in-portsmouth-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-mt-09-motorcycle-purchased-in-portsmouth-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-mt-125-motorcycle-purchased-in-feltham-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-mt-125-motorcycle-purchased-in-feltham-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-nmax-125-scooter-purchased-in-haywards-heath-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-nmax-125-scooter-purchased-in-haywards-heath-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-nmax-125-scooter-purchased-in-portsmouth-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-nmax-125-scooter-purchased-in-portsmouth-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-tmax-560-scooter-purchased-in-new-milton-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-tmax-560-scooter-purchased-in-new-milton-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-tracer-700-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-tracer-700-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-tracer-700-motorcycle-purchased-in-kingston-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-tracer-700-motorcycle-purchased-in-kingston-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-tricity-125-scooter-purchased-in-brighton-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-tricity-125-scooter-purchased-in-brighton-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-tricity-125-scooter-purchased-in-cobham-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-tricity-125-scooter-purchased-in-cobham-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-tricity-125-scooter-purchased-in-rochester-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-tricity-125-scooter-purchased-in-rochester-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-tricity-300-scooter-purchased-in-aylesford-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-tricity-300-scooter-purchased-in-aylesford-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-xmax-125-scooter-purchased-in-locks-heath-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-xmax-125-scooter-purchased-in-locks-heath-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-xmax-250-scooter-purchased-in-feltham-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-xmax-250-scooter-purchased-in-feltham-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-xsr-125-motorcycle-purchased-in-gravesend-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-xsr-125-motorcycle-purchased-in-gravesend-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-xsr-700-kenny-roberts-motorcycle-purchased-in-gravesend-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-xsr-700-kenny-roberts-motorcycle-purchased-in-gravesend-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-xsr-700-motorcycle-purchased-in-feltham-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-xsr-700-motorcycle-purchased-in-feltham-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-walton-on-thames-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-walton-on-thames-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-winchester-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-winchester-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-ybr-125-motorcycle-purchased-in-canterbury-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-ybr-125-motorcycle-purchased-in-canterbury-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-ybr-125-motorcycle-purchased-in-redhill-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-ybr-125-motorcycle-purchased-in-redhill-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-ys-125-motorcycle-purchased-in-basingstoke-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-ys-125-motorcycle-purchased-in-basingstoke-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-ys-125-motorcycle-purchased-in-cowplain-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-ys-125-motorcycle-purchased-in-cowplain-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-ys-125-motorcycle-purchased-in-farnborough-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-ys-125-motorcycle-purchased-in-farnborough-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-ys-125-motorcycle-purchased-in-feltham-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-ys-125-motorcycle-purchased-in-feltham-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-yzf-r125-motorcycle-purchased-in-broadstairs-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-yzf-r125-motorcycle-purchased-in-broadstairs-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-yzf-r125-motorcycle-purchased-in-chiswick-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-yzf-r125-motorcycle-purchased-in-chiswick-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-yzf-r125-motorcycle-purchased-in-worthing-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-yzf-r125-motorcycle-purchased-in-worthing-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-yzf-r6-motorcycle-purchased-in-swanley-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-yzf-r6-motorcycle-purchased-in-swanley-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike/yamaha-yzf-r6-motorcycle-purchased-in-woking-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike/yamaha-yzf-r6-motorcycle-purchased-in-woking-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/blog/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/blog/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/explore-bikes/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/explore-bikes/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/after-the-sale/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/after-the-sale/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/dealer-options/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/dealer-options/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/dvla-and-paperwork/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/dvla-and-paperwork/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/fees-and-costs/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/fees-and-costs/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/nationwide-motorcycle-scooter-collection/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/nationwide-motorcycle-scooter-collection/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/payment-and-collection/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/payment-and-collection/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/preparing-your-bike/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/preparing-your-bike/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/problem-bikes/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/problem-bikes/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/safety-and-trust/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/safety-and-trust/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/same-day-sales/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/same-day-sales/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/selling-process/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/selling-process/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/valuations-and-pricing/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/valuations-and-pricing/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/faqs/what-bikes-we-buy/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/faqs/what-bikes-we-buy/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/get-a-valuation/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/get-a-valuation/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/get-the-best-autotrader-bike-valuation-online-today/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/get-the-best-autotrader-bike-valuation-online-today/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/get-the-best-deal-sell-my-motorbike-for-cash-today/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/get-the-best-deal-sell-my-motorbike-for-cash-today/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/get-the-best-free-valuation-for-your-bike-value-my-bike-online/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/get-the-best-free-valuation-for-your-bike-value-my-bike-online/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/get-the-best-price-sell-my-motorbike-instant-valuation/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/get-the-best-price-sell-my-motorbike-instant-valuation/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/get-top-offers-to-sell-my-bike-worthing-free-valuation-cash/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/get-top-offers-to-sell-my-bike-worthing-free-valuation-cash/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/instant-free-motorbike-valuation-value-my-motorbike-free/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/instant-free-motorbike-valuation-value-my-motorbike-free/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/manufacturer/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/manufacturer/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/motorbike-valuation/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/motorbike-valuation/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/privacy-policy/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/privacy-policy/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/read-this-before-selling-we-want-your-motorbike-review/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/read-this-before-selling-we-want-your-motorbike-review/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-bognor-regis-easy-top-paying-solutions/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-bognor-regis-easy-top-paying-solutions/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-brighton/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-brighton/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-crawley-best-value-quick-cash-options/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-crawley-best-value-quick-cash-options/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-eastbourne/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-eastbourne/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-berkshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-berkshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-bexhill-the-best-places-to-get-quick-cash/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-bexhill-the-best-places-to-get-quick-cash/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-bexhill/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-bexhill/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-bognor-regis/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-bognor-regis/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-brighton/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-brighton/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-buckinghamshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-buckinghamshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-chichester/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-chichester/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-crawley/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-crawley/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-east-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-east-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-eastbourne/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-eastbourne/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-hastings/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-hastings/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-haywards-heath/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-haywards-heath/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-horsham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-horsham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-isle-of-wight/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-isle-of-wight/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-oxfordshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-oxfordshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-west-sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-west-sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-bike-in-worthing/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-bike-in-worthing/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-motor-scooter-fast-easy-cash-today/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-motor-scooter-fast-easy-cash-today/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-motorbike-berkshire-fast-easy-bike-selling/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-motorbike-berkshire-fast-easy-bike-selling/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-motorbike-london-fast-cash-free-valuation-today/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-motorbike-london-fast-cash-free-valuation-today/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-motorbike-west-sussex-fast-free-valuation/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-motorbike-west-sussex-fast-free-valuation/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-my-scooter-for-cash-today-quick-easy-service/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-my-scooter-for-cash-today-quick-easy-service/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-aprilia-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-aprilia-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-aprilia-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-aprilia-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-bmw-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-bmw-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-bmw-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-bmw-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-bsa-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-bsa-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-ducati-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-ducati-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-harley-davidson-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-harley-davidson-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-honda-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-honda-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-honda-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-honda-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-husqvarna-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-husqvarna-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-indian-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-indian-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-kawasaki-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-kawasaki-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-kawasaki-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-kawasaki-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-ktm-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-ktm-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-lambretta-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-lambretta-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-moto-guzzi-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-moto-guzzi-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-mutt-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-mutt-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-peugeot-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-peugeot-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-peugeot-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-peugeot-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-piaggio-mp3/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-piaggio-mp3/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-piaggio-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-piaggio-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-royal-enfield-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-royal-enfield-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-scooter-online-best-tips-for-selling-scooters-quickly/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-scooter-online-best-tips-for-selling-scooters-quickly/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-suzuki-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-suzuki-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-suzuki-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-suzuki-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-triumph-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-triumph-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-vespa-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-vespa-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-yamaha-motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-yamaha-motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/sell-your-yamaha-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/sell-your-yamaha-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/terms-and-conditions/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/terms-and-conditions/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/test/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/test/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/the-best-place-to-sell-a-motorcycle-online-top-recommendations/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/the-best-place-to-sell-a-motorcycle-online-top-recommendations/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/the-best-tips-for-trading-in-a-motorcycle-maximize-your-trade-in-value/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/the-best-tips-for-trading-in-a-motorcycle-maximize-your-trade-in-value/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-places-to-sell-my-motorbike-in-hampshire-get-the-best-deal-now/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-places-to-sell-my-motorbike-in-hampshire-get-the-best-deal-now/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-places-to-sell-my-motorbike-in-the-isle-of-wight-a-complete-guide/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-places-to-sell-my-motorbike-in-the-isle-of-wight-a-complete-guide/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-places-to-sell-my-motorbike-surrey-quick-and-easy-deals/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-places-to-sell-my-motorbike-surrey-quick-and-easy-deals/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-services-to-sell-my-motorbike-east-sussex-get-instant-quotes-today/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-services-to-sell-my-motorbike-east-sussex-get-instant-quotes-today/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-tips-for-buying-a-scooter-online-best-deals-advice/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-tips-for-buying-a-scooter-online-best-deals-advice/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-tips-for-sell-my-bike-chichester-get-the-best-deal-today/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-tips-for-sell-my-bike-chichester-get-the-best-deal-today/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-tips-for-using-autobike-trader-maximize-your-sales-and-buys/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-tips-for-using-autobike-trader-maximize-your-sales-and-buys/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-tips-to-help-you-sell-my-bike-in-haywards-heath/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-tips-to-help-you-sell-my-bike-in-haywards-heath/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-tips-to-sell-my-bike-buckinghamshire-get-the-best-deal/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-tips-to-sell-my-bike-buckinghamshire-get-the-best-deal/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-tips-to-sell-my-bike-hastings-hassle-free-valuation-cash-offers/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-tips-to-sell-my-bike-hastings-hassle-free-valuation-cash-offers/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-tips-to-sell-my-motorbike-in-oxfordshire-quick-easy-steps/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-tips-to-sell-my-motorbike-in-oxfordshire-quick-easy-steps/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/top-tips-to-successfully-sell-my-bike-horsham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/top-tips-to-successfully-sell-my-bike-horsham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/we-buy-bikes-fast-cash-offers-easy-selling/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/we-buy-bikes-fast-cash-offers-easy-selling/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/ajs/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/ajs/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cadwell-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cadwell-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/aprilia/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/aprilia/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/sr-125-gt/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/sr-125-gt/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/sr-50/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/sr-50/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/sx-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/sx-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/benelli/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/benelli/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/bn-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/bn-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/bn125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/bn125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/bmw/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/bmw/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/c-400-gt/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/c-400-gt/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/g-310-r/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/g-310-r/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/g310r/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/g310r/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/r1200gs/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/r1200gs/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/r1200rt/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/r1200rt/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/s1000r/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/s1000r/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/bsa/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/bsa/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gold-star-650/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gold-star-650/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/goldstar-650/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/goldstar-650/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/ccm/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/ccm/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/r30/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/r30/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/ducati/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/ducati/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/monster-s2r-1000/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/monster-s2r-1000/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/scrambler-800/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/scrambler-800/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/scrambler-800-icon/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/scrambler-800-icon/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/supersport-950/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/supersport-950/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/fantic/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/fantic/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/caballero-scrambler-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/caballero-scrambler-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/harley-davidson/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/harley-davidson/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/883-sportster-iron/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/883-sportster-iron/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/dyna-fat-bob/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/dyna-fat-bob/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/street-750/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/street-750/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/honda/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/honda/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/adv-350/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/adv-350/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cb1000r/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cb1000r/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cb125f/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cb125f/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cb125r/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cb125r/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cb500f/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cb500f/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cb500x/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cb500x/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cb600/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cb600/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cb650r/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cb650r/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cb750-hornet/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cb750-hornet/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cbf-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cbf-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cbr-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cbr-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cbr1000rr/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cbr1000rr/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cbr1100-blackbird/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cbr1100-blackbird/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cbr600rr/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cbr600rr/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/cmx-500-rebel/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/cmx-500-rebel/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/crf-300l/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/crf-300l/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/crf1000-africa-twin/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/crf1000-africa-twin/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/crf1100-africa-twin/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/crf1100-africa-twin/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/forza-750/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/forza-750/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gl1800-goldwing/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gl1800-goldwing/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/glr-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/glr-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/msx-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/msx-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/msx-125-grom/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/msx-125-grom/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/nc750s/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/nc750s/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/nc750x/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/nc750x/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/nc750x-dct/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/nc750x-dct/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/nss125-forza/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/nss125-forza/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/pcx-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/pcx-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/rvf-400/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/rvf-400/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/sh-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/sh-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/sh300/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/sh300/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/vfr-800/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/vfr-800/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/vtx-1800/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/vtx-1800/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/x-adv-750/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/x-adv-750/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/z-125-monkey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/z-125-monkey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/z125-monkey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/z125-monkey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/husqvarna/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/husqvarna/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/svartpilen-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/svartpilen-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/vitpilen-401/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/vitpilen-401/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/hyosung/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/hyosung/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gv125-aquila/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gv125-aquila/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/kawasaki/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/kawasaki/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/er-6f/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/er-6f/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/er-6n/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/er-6n/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/er6-f/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/er6-f/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/er6-n/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/er6-n/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/klx-250/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/klx-250/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/ninja-650/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/ninja-650/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/vulcan-650/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/vulcan-650/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/w800/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/w800/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/z1000sx/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/z1000sx/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/z125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/z125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/ktm/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/ktm/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/duke-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/duke-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/duke-690/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/duke-690/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/rc-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/rc-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/moto-guzzi/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/moto-guzzi/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/v11-le-mans/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/v11-le-mans/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/v7-racer/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/v7-racer/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mutt/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mutt/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/fat-sabbath-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/fat-sabbath-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/fat-sabbeth-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/fat-sabbeth-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mastif-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mastif-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mastiff-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mastiff-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mongrel-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mongrel-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/peugeot/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/peugeot/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/django-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/django-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/pm-01/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/pm-01/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/speedfight-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/speedfight-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/tweet-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/tweet-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/piaggio/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/piaggio/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mp3-300/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mp3-300/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mp3-500/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mp3-500/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/royal-enfield/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/royal-enfield/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gt-continental-535/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gt-continental-535/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gt-continetal-535/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gt-continetal-535/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/guerella-450/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/guerella-450/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/guerrilla-450/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/guerrilla-450/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/himalayan/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/himalayan/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/hunter-350/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/hunter-350/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/interceptor-650/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/interceptor-650/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/meteor-350/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/meteor-350/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/shotgun-650/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/shotgun-650/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/sinnis/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/sinnis/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/akuma-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/akuma-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/apache-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/apache-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gpx-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gpx-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/hoodlum-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/hoodlum-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/terrain-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/terrain-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/suzuki/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/suzuki/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/bandit-650/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/bandit-650/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gsx-r125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gsx-r125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gsx-r600/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gsx-r600/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gsx-s125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gsx-s125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gsxr-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gsxr-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gsxr-600/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gsxr-600/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gsxs-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gsxs-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/uk110-address/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/uk110-address/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/triumph/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/triumph/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/bobber/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/bobber/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/bonneville-865/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/bonneville-865/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/explorer/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/explorer/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/speed-triple/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/speed-triple/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/street-triple/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/street-triple/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/street-twin/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/street-twin/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/tiger-sport-660/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/tiger-sport-660/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/v11-lemans/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/v11-lemans/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/vespa/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/vespa/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gts-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gts-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/gts-300/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/gts-300/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/sprint-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/sprint-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/wk-bikes/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/wk-bikes/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/scrambler-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/scrambler-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/yamaha/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/yamaha/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/fz1n/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/fz1n/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/majesty-250/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/majesty-250/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mt-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mt-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mt-07/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mt-07/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mt-09/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mt-09/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/mt-125-2/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/mt-125-2/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/nmax-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/nmax-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/tmax-560/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/tmax-560/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/tracer-700/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/tracer-700/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/tricity-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/tricity-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/tricity-300/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/tricity-300/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/xmax-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/xmax-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/xmax-250/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/xmax-250/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/xsr-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/xsr-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/xsr-700/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/xsr-700/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/xsr-700-kenny-roberts/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/xsr-700-kenny-roberts/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/xt-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/xt-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/xv950r/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/xv950r/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/ybr-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/ybr-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/ybr-125-custom/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/ybr-125-custom/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/ys-125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/ys-125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/yzf-r125/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/yzf-r125/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/yzf-r6-2/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/yzf-r6-2/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/yzf-r125-2/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/yzf-r125-2/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-model/yzf-r6/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-model/yzf-r6/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/aldershot/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/aldershot/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/alton/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/alton/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/andover/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/andover/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/basingstoke/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/basingstoke/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/bishops-waltham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/bishops-waltham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/cowplain/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/cowplain/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/eastleigh/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/eastleigh/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/fareham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/fareham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/farnborough/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/farnborough/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/fleet/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/fleet/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/gosport/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/gosport/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/havant/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/havant/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/hedge-end/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/hedge-end/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/hythe-hampshire/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/hythe-hampshire/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/lee-on-the-solent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/lee-on-the-solent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/locks-heath/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/locks-heath/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/lymington/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/lymington/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/new-milton/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/new-milton/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/pagham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/pagham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/petersfield/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/petersfield/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/portsmouth/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/portsmouth/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/ringwood/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/ringwood/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/southampton/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/southampton/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/totton/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/totton/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/waterlooville/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/waterlooville/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/whiteley/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/whiteley/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/winchester/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/winchester/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/kent/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/kent/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/ashford/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/ashford/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/aylesford/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/aylesford/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/broadstairs/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/broadstairs/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/canterbury/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/canterbury/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/dartford/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/dartford/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/dover/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/dover/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/faversham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/faversham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/folkestone/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/folkestone/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/gillingham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/gillingham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/gravesend/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/gravesend/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/herne-bay/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/herne-bay/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/kings-hill/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/kings-hill/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/maidstone/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/maidstone/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/orpington/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/orpington/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/ramsgate/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/ramsgate/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/rochester/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/rochester/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/sevenoaks/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/sevenoaks/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/sittingbourne/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/sittingbourne/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/snodland/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/snodland/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/swanley/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/swanley/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/tenterden/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/tenterden/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/tonbridge/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/tonbridge/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/tunbridge-wells/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/tunbridge-wells/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/whitstable/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/whitstable/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/london/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/london/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/barnet/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/barnet/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/bromley/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/bromley/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/camden/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/camden/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/chelsea/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/chelsea/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/chiswick/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/chiswick/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/croydon/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/croydon/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/ealing/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/ealing/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/feltham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/feltham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/greenwich/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/greenwich/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/hackney/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/hackney/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/harrow/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/harrow/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/ilford/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/ilford/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/islington/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/islington/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/kingston/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/kingston/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/richmond/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/richmond/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/romford/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/romford/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/southall/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/southall/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/stratford/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/stratford/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/walthamstow/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/walthamstow/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/wandsworth/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/wandsworth/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/wood-green/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/wood-green/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/ashford-surrey/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/ashford-surrey/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/banstead/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/banstead/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/camberley/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/camberley/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/caterham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/caterham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/cobham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/cobham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/egham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/egham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/farnham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/farnham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/frimley/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/frimley/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/godalming/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/godalming/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/guildford/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/guildford/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/haslemere/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/haslemere/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/horley/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/horley/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/redhill/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/redhill/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/reigate/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/reigate/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/staines-upon-thames/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/staines-upon-thames/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/sunbury-on-thames/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/sunbury-on-thames/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/virginia-water/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/virginia-water/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/walton-on-thames/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/walton-on-thames/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/woking/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/woking/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/sussex/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/sussex/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/battle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/battle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/bognor-regis/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/bognor-regis/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/brighton/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/brighton/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/burgess-hill/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/burgess-hill/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/chichester/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/chichester/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/crawley/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/crawley/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/eastbourne/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/eastbourne/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/hastings/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/hastings/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/haywards-heath/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/haywards-heath/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/horsham/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/horsham/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/hove/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/hove/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/lancing/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/lancing/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/lewes/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/lewes/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/littlehampton/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/littlehampton/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/newhaven/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/newhaven/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/peacehaven/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/peacehaven/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/petworth/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/petworth/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/rustington/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/rustington/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/rye/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/rye/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/shoreham-by-sea/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/shoreham-by-sea/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/uckfield/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/uckfield/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-place/worthing/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-place/worthing/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/adventure/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/adventure/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/cruiser/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/cruiser/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/learner-commuter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/learner-commuter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/learner-sportsbike/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/learner-sportsbike/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/maxi-scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/maxi-scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/modern-classic/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/modern-classic/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/naked/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/naked/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/naked-performance/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/naked-performance/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/scooter/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/scrambler/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/scrambler/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/sportsbike/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/sportsbike/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-category/touring/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-category/touring/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-type/motorcycle/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-type/motorcycle/",
+    "state": "published",
+    "indexable": true
+  },
+  {
+    "id": "/bike-type/scooter/",
+    "brandId": "bike-buyer-uk",
+    "url": "https://www.bikebuyeruk.co.uk/bike-type/scooter/",
+    "state": "published",
+    "indexable": true
+  }
+]

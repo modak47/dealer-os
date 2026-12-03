@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Independently installed/deployed app; lint from its own package directory.
+    "apps/bikebuyer-uk/**",
   ]),
 ]);
 
