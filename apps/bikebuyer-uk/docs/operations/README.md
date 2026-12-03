@@ -34,7 +34,7 @@ Private app bindings:
 | `BBUK_PHOTO_DELIVERY` | `dealeros-storage` (required) |
 | `BBUK_PHOTOS_ENABLED` | `true` after photo readiness succeeds |
 | `BBUK_PHOTO_RETENTION_DAYS` | Preserve the approved explicit period; receiver completion retention is 30 days |
-| `BBUK_PHOTO_STORAGE_BUDGET_MB` | Preserve the approved explicit staging allowance; previous setup was 50 MiB |
+| `BBUK_PHOTO_STORAGE_BUDGET_MB` | `200` MiB, matching the bounded receiver capacity installed by operation 005 |
 | `BBUK_LEAD_RETENTION_DAYS` | Explicit approved delivered-enquiry period, 30–730 days; do not enable retention cron before setting it |
 | `BBUK_VRM_LOOKUP_ENABLED`, `BBUK_VRM_ORIGIN` | `true`, and the current new website origin |
 
@@ -42,7 +42,7 @@ The runtime accepts only verified TLS connections to `db.ejtbbpiqwytcyvromalw.su
 
 Drafts retain versioned token ownership and seven-day expiry. Photos are bounded, decoded, metadata-stripped JPEGs stored privately with hashed read/owner capabilities; unsubmitted photographs expire and unresolved submitted photographs remain available for retries. Saving an enquiry commits the frozen payload, receipt hash, reference and claimed photos in one transaction before background delivery. The backend uses current standalone-origin privacy/terms URLs with the copied notice version; receipt-owned retries retain the originally accepted URLs/version after domain changes. Delivered redaction keeps only the submission ID and that public notice metadata, receipt/payload hashes and operational bookkeeping. A crash or failed transfer retains the original identity. The worker claims a two-minute lease, uses one shared 80-second transport budget and marks delivery only after the complete private DealerOS photo batch is acknowledged. A lost lease cannot report success.
 
-The existing DealerOS receiver limits each batch to ten photos and its BikeBuyer storage prefix to 50 MiB total. Its completed-photo retention is 30 days. That receiver budget is independent of this app's staging allowance; do not silently widen either. Incomplete receiver batches require operational review if they consume its allowance. The app returns `email: "not_configured"` for compatibility and creates no email jobs.
+The existing DealerOS receiver limits each batch to ten photos. Its original BikeBuyer storage prefix allowance was 50 MiB; guarded operation `005-receiver-photo-capacity.sql` installed a bounded owner-controlled configuration at 200 MiB for this release. The production app's explicit staging allowance also remains 200 MiB. Completed-photo retention is 30 days; incomplete receiver batches remain for retries and require operational review if they consume the allowance. Do not silently widen either budget. The app returns `email: "not_configured"` for compatibility and creates no email jobs.
 
 For later DNS cutover, update current origin bindings together while keeping `BBUK_DEPLOYMENT_ORIGIN` and the database marker unchanged. Frozen queue/photo references may use only the current origin or that permanent Vercel origin. The worker transfers stored bytes to DealerOS directly, so those old capability URLs remain deliverable without requiring the old CMS. The new cron always calls the permanent Vercel address with canonical trailing-slash API URLs; keep that API audience serving directly rather than redirecting it to a custom domain. A changed audience fails authentication. Existing public-site DNS and old preview queues are unaffected by this setup.
 

@@ -76,6 +76,12 @@ passed from the clean publishing checkout based directly on GitHub main.
 `npm run typecheck`, `npm run lint` and `npm run build` passed. Production-only
 dependency audit reported zero vulnerabilities.
 
+Staged whitespace checking found only two inherited trailing spaces in the
+original font licence files; these byte-identical licensed assets were preserved.
+Development-only audit findings are separate from the production graph. The
+Windows `cross-spawn` advisory was addressed by a targeted compatible lockfile
+update; remaining moderate findings are in development lint tooling.
+
 ## DealerOS database and schedules
 
 Owner-guarded additive operations 001 through 005 were applied only to DealerOS
