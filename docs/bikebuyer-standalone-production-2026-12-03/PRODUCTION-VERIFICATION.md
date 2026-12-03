@@ -2,6 +2,9 @@
 
 Recorded 3 December 2026, Europe/London (UTC).
 
+Historical initial release. The latest deployment and audit corrections are
+recorded in [published release verification](AUDIT-RELEASE-VERIFICATION.md).
+
 ## Production deployment
 
 - Project: `bikebuyer-uk-production` / `prj_qRDlc3J0WV0PAkiospOs64TgTa3y`.

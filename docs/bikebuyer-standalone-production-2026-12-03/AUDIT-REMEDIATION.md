@@ -3,6 +3,8 @@
 3 December 2026. This follows the initial site audit and the owner's instruction
 to address its findings, including clearly clickable phone, WhatsApp and email.
 The status below supersedes the initial audit's outstanding content list.
+See [published release verification](AUDIT-RELEASE-VERIFICATION.md) for the final
+deployment, hosted checks and unchanged production boundaries.
 
 ## Changes
 
