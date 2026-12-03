@@ -54,7 +54,11 @@ async function formStep(page:Page,step:number){
 }
 async function captureAndCompare(page:Page,testInfo:TestInfo,name:string,route:string,step?:number){
  await settle(page);
- const actual=await page.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:screenshotStyle});
+ // The owner requested an additional floating contact control. Compare the
+ // unchanged original template independently; contact.e2e.ts checks the real
+ // new controls and their footer clearance without masking them.
+ const comparisonStyle=screenshotStyle+(baselineOrigin?'nav[aria-label="Quick contact"]{visibility:hidden!important}body footer::after{display:none!important}':'');
+ const actual=await page.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:comparisonStyle});
  await fs.writeFile(testInfo.outputPath(name+'-actual.png'),actual);
  await testInfo.attach(name,{body:actual,contentType:'image/png'});
  if(!baselineOrigin)return;
@@ -64,7 +68,7 @@ async function captureAndCompare(page:Page,testInfo:TestInfo,name:string,route:s
   await baseline.goto(baselineOrigin+baselinePrefix+(route==='/'?'':route));
   if(step!==undefined)await formStep(baseline,step);
   await settle(baseline);
-  const reference=await baseline.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:screenshotStyle});
+  const reference=await baseline.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:comparisonStyle});
   await testInfo.attach(name+'-RC701d1b4',{body:reference,contentType:'image/png'});
   // Fresh captures of the preserved RC server are comparison inputs, never
   // replacements for an approved static reference. They live in ignored output.

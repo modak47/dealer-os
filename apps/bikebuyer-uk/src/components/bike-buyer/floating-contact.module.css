@@ -1,0 +1,18 @@
+.contact{position:fixed;z-index:25;right:22px;bottom:max(22px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;font-family:BBInter,Arial,sans-serif}
+.contact[hidden]{display:none}
+.button{position:relative;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;box-shadow:0 4px 18px #0003;text-decoration:none;border:1px solid #ffffff55}
+.whatsapp{background:#168b4b;color:#fff}
+.phone{background:#93d7ae;color:#112418;border-color:#285342}
+.button svg{display:block;width:28px;height:28px;fill:currentColor;stroke:none}
+.button:hover{filter:brightness(1.06)}
+.button:focus-visible{outline:3px solid #08171b;outline-offset:4px;box-shadow:0 0 0 4px white}
+.label{position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);padding:6px 10px;border-radius:6px;background:#20382a;color:#fff;white-space:nowrap;font-size:12px;line-height:1.5;opacity:0;visibility:hidden;pointer-events:none}
+.button:hover .label,.button:focus-visible .label{opacity:1;visibility:visible}
+.page :global(footer)::after{content:'';display:block;height:126px}
+:global(html){scroll-padding-bottom:130px}
+@media(max-width:700px){
+ .contact{right:12px;bottom:calc(max(14px,env(safe-area-inset-bottom)) + var(--cookie-controls-height,0px));gap:8px}
+ .page:has(:global(.bbuk-mobile-cta)) .contact{bottom:calc(76px + env(safe-area-inset-bottom) + var(--cookie-controls-height,0px))}
+ .button{width:48px;height:48px}
+ .button svg{width:25px;height:25px}
+}
