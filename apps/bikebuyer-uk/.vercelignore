@@ -1,0 +1,12 @@
+# This independent app overrides the DealerOS root upload exclusions.
+# Keep source, package manifests, lockfile and original-source checksums.
+.git
+.next
+node_modules
+.vercel
+test-results
+playwright-report
+.env*
+!.env.example
+*.log
+*.tsbuildinfo

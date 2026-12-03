@@ -19,6 +19,8 @@ The Vercel project is connected to `modak47/dealer-os` and tracks
 that branch. Vercel builds `apps/bikebuyer-uk` with its existing production
 configuration and automatically assigns the separate Vercel address after a
 successful build. A failed build leaves the last successful version serving.
+The app-level `.vercelignore` keeps this site included in Git builds while the
+repository-root ignore file continues to exclude it from DealerOS CLI uploads.
 
 The repository's `main` branch and the original CMS have their own deployment
 workflows. This connection does not attach the existing public BikeBuyer domain
