@@ -1,0 +1,11 @@
+.controls{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px;min-height:44px}
+.controls>span{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.buttons{display:flex;gap:8px;flex-shrink:0}
+.buttons button{font:inherit;font-size:14px;min-width:44px;min-height:44px;border:1px solid #c6ccc6;border-radius:6px;background:#fff;color:var(--ink);padding:8px 12px;cursor:pointer}
+.buttons button:hover{background:#f0f2f0}
+.card{display:flex;flex-direction:column;min-width:0}
+/* Reserve the tallest of all 199 source-card bodies at the checked breakpoints. */
+.card .body{display:flex;flex:1;flex-direction:column;align-items:flex-start;min-height:321px;overflow-wrap:anywhere}
+.card .related{width:100%;margin-top:auto;padding-top:20px}
+@media(min-width:701px) and (max-width:1000px){.card .body{min-height:362px}}
+@media(max-width:700px){.controls{align-items:flex-start;flex-wrap:wrap;gap:10px}.controls>span{flex:1;min-width:100px;align-self:center}.buttons{gap:6px}.buttons button{font-size:13px;padding-inline:10px}.track>.card:nth-child(n+2){display:none}.card .body{min-height:315px}}

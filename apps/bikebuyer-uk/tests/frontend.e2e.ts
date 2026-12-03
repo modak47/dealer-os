@@ -42,7 +42,11 @@ async function captureAndCompare(page:Page,testInfo:TestInfo,name:string,route:s
  // The owner requested an additional floating contact control. Compare the
  // unchanged original template independently; contact.e2e.ts checks the real
  // new controls and their footer clearance without masking them.
- const comparisonStyle=screenshotStyle+(baselineOrigin?'nav[aria-label="Quick contact"]{visibility:hidden!important}body footer::after{display:none!important}':'');
+ // The owner also requested replacing the three static purchase cards with an
+ // all-purchase carousel. Exclude that deliberately changed section on BOTH
+ // copies for the optional original-template comparison; purchase-carousel.e2e.ts
+ // captures and checks the actual section, unmasked, at every viewport.
+ const comparisonStyle=screenshotStyle+(baselineOrigin?'nav[aria-label="Quick contact"]{visibility:hidden!important}body footer::after{display:none!important}'+(route==='/'?'section[class*="purchases"]{display:none!important}':''):'');
  const actual=await page.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:comparisonStyle});
  await fs.writeFile(testInfo.outputPath(name+'-actual.png'),actual);
  await testInfo.attach(name,{body:actual,contentType:'image/png'});

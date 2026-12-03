@@ -5,11 +5,14 @@ import type { PreviewModule, PreviewSnapshot } from '@/content/cms-page-renderer
 import type { BrandPage } from '@/content/brand-links';
 import { resolveBrandLink } from '@/content/brand-links';
 import { archiveRecords, selectArchiveRecords } from '@/content/bike-buyer-archive';
+import { homepagePurchaseCards } from '@/content/homepage-purchase-cards';
+import { stagedPages } from '@/content/bike-buyer-staging';
 import media from '../../../data/bike-buyer/media-provenance.json';
 import { footerGroups } from '@/content/bike-buyer-home';
 import { ContactDetails } from './ContactDetails';
 import { MobileValuationLink, ValuationAction } from './MobileValuationLink';
 import { ReviewCarousel } from './ReviewCarousel';
+import { PurchaseCarousel, type PurchaseSlide } from './PurchaseCarousel';
 import { HomepageValuation } from './HomepageValuation';
 import { PreviewSeo } from './PreviewSeo';
 import s from './homepage-template.module.css';
@@ -50,7 +53,12 @@ function Module({module,page,c}:{module:PreviewModule;page:PreviewSnapshot;c:Hom
   if(module.type==='bb-process')return <section className={`${s.section} ${s.process}`} id="how-it-works"><h2>{heading}</h2><ol className={s.processGrid}>{items.map((r,i)=><li key={i}><figure className={s.editorialPhoto}><Photo id={text(r.imageId)} alt={text(r.alt)} editorial className={s.processPhoto}/><IllustrationCaption id={text(r.imageId)}/></figure><div className={s.processCaption}><span className={s.number}>{String(i+1).padStart(2,'0')}</span><div><h3>{text(r.title)}</h3><p>{text(r.body)}</p><PageLink c={c} id={text(r.pageId)} className={s.underlined}>{text(r.linkLabel)} <Arrow/></PageLink></div></div></li>)}</ol></section>;
   if(module.type==='bb-purchases') {
     const allowed=new Set(strings(f.recordIds));const records=selectArchiveRecords(archiveRecords.filter(r=>allowed.has(r.id)),{brandId:c.brandId,count:3});
-    return records.length?<section className={`${s.section} ${s.purchases}`}><div className={s.sectionHeading}><div><h2>{heading}</h2><p>{body}</p></div><PageLink c={c} id={text(f.pageId)} className={s.underlined}>{text(f.linkLabel)} <Arrow/></PageLink></div><div className={s.threeGrid}>{records.map(r=><article className={s.purchase} key={r.id}><PageLink c={c} id={r.pageId}><Photo id={r.image} alt={`${r.title} photographed for the ${r.locationLabel} purchase page`}/></PageLink><div className={s.purchaseBody}><p className={s.eyebrow}>PURCHASE ARCHIVE</p><h3><PageLink c={c} id={r.pageId}>{r.title}</PageLink></h3><p>Purchased in {r.locationLabel}</p><PageLink c={c} id={r.pageId} className={s.underlined}>{text(f.purchaseLinkLabel)} <Arrow/></PageLink><div className={s.purchaseLinks}><PageLink c={c} id={r.makePageId}>{text(f.manufacturerLinkLabel).replace('{make}',r.makeLabel)} <Arrow/></PageLink><PageLink c={c} id={r.locationPageId}>{text(f.locationLinkLabel).replace('{location}',r.locationPageLabel)} <Arrow/></PageLink></div></div></article>)}</div><div className={s.inlineCta}><div><h3>{text(f.ctaHeading)}</h3><p>{text(f.ctaBody)}</p></div><a href="#valuation" className={`${s.button} bbuk-primary`}>{text(f.ctaLinkLabel)} <Arrow/></a></div></section>:null;
+    const cards=c.brandId==='bike-buyer-uk'?homepagePurchaseCards(c.contentPages??stagedPages,media,records).flatMap((record):PurchaseSlide[]=>{
+      const href=hrefFor(record.pageId,c);if(!href)return [];
+      const {id,title,image,locationLabel,makeLabel,locationPageLabel}=record;const card={id,title,image,locationLabel,makeLabel,locationPageLabel};
+      return [{...card,href,makeHref:record.makePageId?hrefFor(record.makePageId,c)??null:null,locationHref:record.locationPageId?hrefFor(record.locationPageId,c)??null:null}];
+    }):[];
+    return cards.length?<section className={`${s.section} ${s.purchases}`}><div className={s.sectionHeading}><div><h2>{heading}</h2><p>{body}</p></div><PageLink c={c} id={text(f.pageId)} className={s.underlined}>{text(f.linkLabel)} <Arrow/></PageLink></div><PurchaseCarousel cards={cards} purchaseLabel={text(f.purchaseLinkLabel)} manufacturerLabel={text(f.manufacturerLinkLabel)} locationLabel={text(f.locationLinkLabel)}/><div className={s.inlineCta}><div><h3>{text(f.ctaHeading)}</h3><p>{text(f.ctaBody)}</p></div><a href="#valuation" className={`${s.button} bbuk-primary`}>{text(f.ctaLinkLabel)} <Arrow/></a></div></section>:null;
   }
   if(module.type==='bb-manufacturers')return <section className={s.soft}><div className={s.section} id="manufacturers"><h2>{heading}</h2><p className={s.sectionIntro}>{body}</p><div className={s.makeGrid}>{items.map(r=><PageLink c={c} key={text(r.pageId)} id={text(r.pageId)} className={s.make}><Photo id={text(r.imageId)} alt="" sizes="52px"/><span><strong>{text(r.title)}</strong><small>{text(r.linkLabel)} <Arrow/></small></span></PageLink>)}</div><div className={s.hubLinks}>{rows(f.moreLinks).map(r=><PageLink key={text(r.pageId)} c={c} id={text(r.pageId)}>{text(r.label)} <Arrow/></PageLink>)}</div></div></section>;
   if(module.type==='bb-practical')return <section className={s.section}><p className={s.eyebrow}>THE PRACTICAL DETAILS</p><h2>{heading}</h2><p className={s.sectionIntro}>{body}</p><div className={s.practicalGrid}>{items.map(r=><article key={text(r.title)}><span className={s.icon}><Icon type={text(r.icon)}/></span><h3>{text(r.title)}</h3><p>{text(r.body)}</p><PageLink c={c} id={text(r.pageId)} className={s.underlined}>{text(r.linkLabel)} <Arrow/></PageLink></article>)}</div><div className={s.paperwork}><strong>{text(f.documentHeading)}</strong><PageLink c={c} id={text(f.documentPageId)} className={s.underlined}>{text(f.documentLinkLabel)} <Arrow/></PageLink></div></section>;

@@ -18,16 +18,10 @@ test('confirmed RC701d1b4 originals remain pinned with explicit owner-approved U
   'data/bike-buyer/staged-pages.json':'3b16070aaed2ebc0be4476fd70a97d504821c5c9a152d0fde3c8a75c2d1fc1f3',
  };
  const manifest=JSON.parse(fs.readFileSync(new URL('data/bike-buyer/frontend-source-integrity.json',root),'utf8'));
- const changed=new Set(['src/components/valuation/ValuationJourney.tsx','src/components/valuation/PhotoUploader.tsx','src/components/bike-buyer/StagedPageTemplate.tsx']);
+ const changed=new Set(['src/components/valuation/ValuationJourney.tsx','src/components/valuation/PhotoUploader.tsx','src/components/bike-buyer/StagedPageTemplate.tsx','src/components/bike-buyer/HomepageTemplate.tsx']);
  for(const [file,hash] of Object.entries(files)){
   if(changed.has(file)){const entry=manifest.files.find(item=>item.path===file);assert.equal(entry.sha256,hash,'the original approved source hash must not be rewritten');assert.match(entry.approvedException.reason,/Explicit owner request/);const actual=fs.readFileSync(new URL(file,root),'utf8').replaceAll('\r\n','\n');assert.equal(createHash('sha256').update(actual).digest('hex'),entry.approvedException.sha256,file);continue;}
   let text=fs.readFileSync(new URL(file,root),'utf8').replaceAll('\r\n','\n');
-  if(file==='src/components/bike-buyer/HomepageTemplate.tsx'){
-   const marker="className={`${s.googleReviewBadge} ${compact?s.headerReviewBadge:''}`}";
-   const removed=' aria-label={`${rating} out of 5 on Google — read customer reviews`}';
-   assert.ok(text.includes(marker+'>'),'approved aria-label removal is present');
-   text=text.replace(marker+'>',marker+removed+'>');
-  }
   assert.equal(createHash('sha256').update(text).digest('hex'),hash,file);
  }
 });

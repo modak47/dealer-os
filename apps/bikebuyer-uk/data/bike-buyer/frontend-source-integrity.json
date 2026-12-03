@@ -1493,11 +1493,19 @@
       "normalization": "lf",
       "sha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb",
       "approvedException": {
-        "sha256": "5880eaab3ce5c524b792d3b64462057227a08f240deac41a75f179acdb68a09a",
-        "kind": "nonvisual-accessibility-annotation",
-        "reason": "Explicitly authorized 3 December 2026: remove only GoogleReviewBadge overriding aria-label so its visible rating/link text supplies the accessible name; resolves axe label-content-name-mismatch. Visible text, CSS, layout and assets remain unchanged.",
+        "sha256": "73d267dc047a778eb0e4a719c98bdb4816a30c13f1d2191c7eabad621abc65e3",
+        "kind": "owner-requested-purchase-carousel",
+        "reason": "Explicit owner request 3 December 2026: rotate the bought-bike homepage cards through all 199 genuine purchase records, preserving the initial featured cards, card design, source images and page links; add accessible manual and pause controls. Retains the previously approved accessible Google rating name.",
         "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
-      }
+      },
+      "previousApprovedExceptions": [
+        {
+          "sha256": "5880eaab3ce5c524b792d3b64462057227a08f240deac41a75f179acdb68a09a",
+          "kind": "nonvisual-accessibility-annotation",
+          "reason": "Explicitly authorized 3 December 2026: remove only GoogleReviewBadge overriding aria-label so its visible rating/link text supplies the accessible name; resolves axe label-content-name-mismatch. Visible text, CSS, layout and assets remain unchanged.",
+          "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
+        }
+      ]
     },
     {
       "path": "src/components/bike-buyer/HomepageValuation.tsx",
