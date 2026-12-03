@@ -20,6 +20,23 @@ Validation commands: `npm test` (63passed); `npm run test:visual` (52passed,1opt
 
 Affected routes/states visually inspected: `/` hero manual panel and `/get-a-valuation/` selected dropdowns at1440×900,1280×800,768×1024,390×844; `/` footer manual panel at1440×900 and390×844; photo-technical-help atallfour widths. Regression covers normal home, allfour form stages, validation/Back/drafts, lookup prefill/case, late response races, catalogue pending/error/empty/retry, source pages, legal/contact/404, receipt retry and floating contact clearance. Axe on relevant new fields/panels found no WCAG2/2.1A/AA violations. Physical camera/iOS/Android checks and a live paid VRM lookup were not part of these local checks.
 
-Evidence: ignored app `test-results` plus workspace `bikebuyer-audit-20261203/make-model/footer` and `bikebuyer-audit-20261203/trouble-status-reset`. Hosted acceptance awaits the parent release GO and will create atmostone genuine synthetic lead with two fixtures; all private payloads/tokens stay outside Git.
+Evidence: ignored app `test-results` plus workspace `bikebuyer-audit-20261203/make-model/footer` and `bikebuyer-audit-20261203/trouble-status-reset`.
+
+Hosted acceptance passed on the permanent production address after deployment
+`dpl_BtaRdBgNrQPcAzyWgvztjU1g9NjG` from runtime commit
+`b35f49e5073334daf016b697d3339c9aee8f3815`. Actual catalogue requests confirmed
+98 makes, 171 Yamaha models, 15 Royal Alloy models and 24 Royal Enfield models,
+with no Royal cross-over. The first enquiry request was deliberately answered
+with HTTP 503 inside the test browser before reaching the backend. All four
+viewport checks confirmed the help links, retained answers/photos and unchanged
+page. One explicit retry sent the identical frozen payload and capabilities to
+the real backend once. **BBUK-100003** delivered automatically within 11 seconds.
+DealerOS lead **1751** contains Yamaha/FJR1300, one matching lead, a completed
+two-photo batch and two private Storage objects. Both downloaded JPEG hashes
+and sizes match staging. No manual worker, live paid VRM lookup, phone call or
+message was performed. Axe found zero violations on the four hosted failure
+states; no unexpected browser/network errors were observed. Private payloads,
+tokens and detailed screenshots remain outside Git in
+`bikebuyer-audit-20261203/hosted-catalogue-failure`.
 
 A final narrow clear/new-enquiry regression verified that confirming an unlisted saved pair, choosing Start again, and looking up the same pair requires a fresh unchecked review. The clear handler resets only that review state; Back navigation keeps the current confirmation. Targeted browser check passed in2.2seconds; no unrelated UI changes.

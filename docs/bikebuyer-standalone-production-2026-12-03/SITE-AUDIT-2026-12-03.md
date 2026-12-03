@@ -93,6 +93,14 @@ browser checks, build/TypeScript, lint and source verification. See
 `apps/bikebuyer-uk/docs/MAKE-MODEL-FAILURE-ACCEPTANCE.md` for exact checked states
 and the original hashes retained for the five newly authorized UI exceptions.
 
+The follow-up production test also passed: a browser-only simulated HTTP 503
+displayed help without sending the initial request to the server, then one
+identical retry created **BBUK-100003 / DealerOS lead 1751**, Yamaha FJR1300.
+Delivery completed automatically within 11 seconds, with two private photos
+verified by byte count and SHA256 and exactly one matching lead. This release
+is current on the permanent Vercel address; the content corrections in the
+table above remain open.
+
 - The separate production address intentionally remains noindex until domain
   cutover. Origin settings, indexing, domain/HTTPS and DNS need coordinated
   changes then; no indexing setting was changed during this audit.

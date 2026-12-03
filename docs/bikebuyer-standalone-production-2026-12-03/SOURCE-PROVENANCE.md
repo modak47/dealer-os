@@ -66,6 +66,15 @@ checks are recorded separately by the deployment task.
 
 ## DealerOS build and deployment isolation
 
+The initial-copy counts above describe the source-preserving launch. Subsequent
+explicit owner requests on 3 December authorize matching make/model dropdowns
+and customer-facing technical-failure help in five inherited files. The original
+hashes remain pinned; the manifest now records six exceptions including the
+earlier accessibility fix. Exact current hashes, source provenance and rendered
+verification are in `apps/bikebuyer-uk/docs/MAKE-MODEL-FAILURE-ACCEPTANCE.md`.
+The original archive, static page JSON, media assets and Sean's CMS repository
+remain preserved.
+
 The root TypeScript exclusion and ESLint global ignore apply only to
 `apps/bikebuyer-uk/**`. Parsed TypeScript file selection confirmed that no new app
 files are included and every pre-existing app file remains included. ESLint's
