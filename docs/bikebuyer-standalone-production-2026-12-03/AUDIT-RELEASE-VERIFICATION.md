@@ -3,6 +3,10 @@
 3 December 2026, verified at 16:49 UTC. This is the current release record;
 earlier production-verification documents are historical.
 
+Subsequent update: [automatic Git publishing](AUTOMATIC-PUBLISHING.md) is now
+connected and verified on the dedicated BikeBuyer production branch. The
+manual-publishing status below records the earlier audit-release setup.
+
 - Address: <https://bikebuyer-uk-production.vercel.app/>.
 - Project: `prj_qRDlc3J0WV0PAkiospOs64TgTa3y`.
 - Current deployment: `dpl_J1tb9vnacVfgXZREsfrxVdWU7CWJ`, READY, production target.
