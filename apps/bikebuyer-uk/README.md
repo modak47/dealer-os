@@ -12,6 +12,19 @@ Node 24, Next 16.4.6, London server runtime. This project is separate from the
 existing DealerOS, MotorGeeks and CMS deployments. No current public domain is
 attached or transferred.
 
+## Automatic Git publishing
+
+The Vercel project is connected to `modak47/dealer-os` and tracks
+`codex/bikebuyer-production` as its production branch. Push website updates to
+that branch. Vercel builds `apps/bikebuyer-uk` with its existing production
+configuration and automatically assigns the separate Vercel address after a
+successful build. A failed build leaves the last successful version serving.
+
+The repository's `main` branch and the original CMS have their own deployment
+workflows. This connection does not attach the existing public BikeBuyer domain
+or change the hosting plan. Production preflight remains part of every build;
+application startup does not run database provisioning or schema migrations.
+
 ## Development and verification
 
 Run these commands from this directory, using the app's own lockfile:
