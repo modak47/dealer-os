@@ -1493,9 +1493,9 @@
       "normalization": "lf",
       "sha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb",
       "approvedException": {
-        "sha256": "73d267dc047a778eb0e4a719c98bdb4816a30c13f1d2191c7eabad621abc65e3",
-        "kind": "owner-requested-purchase-carousel",
-        "reason": "Explicit owner request 3 December 2026: rotate the bought-bike homepage cards through all 199 genuine purchase records, preserving the initial featured cards, card design, source images and page links; add accessible manual and pause controls. Retains the previously approved accessible Google rating name.",
+        "sha256": "6f22ec60b242e2f2a56935f0e89a3f21e54443ac49d8b4d27a18f3abb30ef7f5",
+        "kind": "owner-selected-licensed-photographs",
+        "reason": "Explicit owner request 3 December 2026: Show the six owner-selected, licensed real stock bike photographs in the homepage editorial slots and five wide photographs in an accessible rotating hero, retaining the previous purchase carousel and accessibility changes.",
         "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
       },
       "previousApprovedExceptions": [
@@ -1503,6 +1503,12 @@
           "sha256": "5880eaab3ce5c524b792d3b64462057227a08f240deac41a75f179acdb68a09a",
           "kind": "nonvisual-accessibility-annotation",
           "reason": "Explicitly authorized 3 December 2026: remove only GoogleReviewBadge overriding aria-label so its visible rating/link text supplies the accessible name; resolves axe label-content-name-mismatch. Visible text, CSS, layout and assets remain unchanged.",
+          "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
+        },
+        {
+          "sha256": "73d267dc047a778eb0e4a719c98bdb4816a30c13f1d2191c7eabad621abc65e3",
+          "kind": "owner-requested-purchase-carousel",
+          "reason": "Explicit owner request 3 December 2026: rotate the bought-bike homepage cards through all 199 genuine purchase records, preserving the initial featured cards, card design, source images and page links; add accessible manual and pause controls. Retains the previously approved accessible Google rating name.",
           "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
         }
       ]
@@ -1552,14 +1558,20 @@
       "normalization": "lf",
       "sha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801",
       "approvedException": {
-        "sha256": "f16b3602e6b48786fb502bf8a6f76069228728a5c8b871f1e86e24bd4a2900f0",
-        "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks. Additional audited repair: whitespace-equivalent article labels use an explicit normalized-to-original UTF-16 position map, restoring924 actual links across230 pages with every displayed body character unchanged.",
-        "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+        "sha256": "0e4aa3f07caf727e2e7126f807a6d2caf919d2d4dfbd165668ff3706510443c8",
+        "kind": "owner-selected-licensed-photographs",
+        "reason": "Explicit owner request 3 December 2026: Display truthful stock photograph captions for the newly approved editorial image overlays and guide thumbnails, retaining purchase-card markup and previous audited content/link repairs.",
+        "originalSha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
       },
       "priorApprovedExceptions": [
         {
           "sha256": "2918ff60a740efafab37a6500aaee15688b8ce4237675b8db62bbf5b5e1b27bb",
           "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
+          "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+        },
+        {
+          "sha256": "f16b3602e6b48786fb502bf8a6f76069228728a5c8b871f1e86e24bd4a2900f0",
+          "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks. Additional audited repair: whitespace-equivalent article labels use an explicit normalized-to-original UTF-16 position map, restoring924 actual links across230 pages with every displayed body character unchanged.",
           "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
         }
       ]
@@ -1691,10 +1703,18 @@
       "normalization": "lf",
       "sha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e",
       "approvedException": {
-        "sha256": "828f936bd763aedcf01d38f908caf591265ab1177e7634009820431955740a69",
-        "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
-        "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
-      }
+        "sha256": "642803c54cb39147edf7ecabb4cbc1031abed9049c03dee57dd908981c8dc333",
+        "kind": "owner-selected-licensed-photographs",
+        "reason": "Explicit owner request 3 December 2026: Apply the approved licensed stock photograph presentation overlays after existing reviewed content/legal overlays, preserving all frozen original source JSON and purchase records.",
+        "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
+      },
+      "previousApprovedExceptions": [
+        {
+          "sha256": "828f936bd763aedcf01d38f908caf591265ab1177e7634009820431955740a69",
+          "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
+          "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+        }
+      ]
     },
     {
       "path": "src/content/brand-links.ts",

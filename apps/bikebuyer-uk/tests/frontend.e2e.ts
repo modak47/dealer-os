@@ -46,7 +46,14 @@ async function captureAndCompare(page:Page,testInfo:TestInfo,name:string,route:s
  // all-purchase carousel. Exclude that deliberately changed section on BOTH
  // copies for the optional original-template comparison; purchase-carousel.e2e.ts
  // captures and checks the actual section, unmasked, at every viewport.
- const comparisonStyle=screenshotStyle+(baselineOrigin?'nav[aria-label="Quick contact"]{visibility:hidden!important}body footer::after{display:none!important}'+(route==='/'?'section[class*="purchases"]{display:none!important}':''):'');
+ // The approved real-photo selection deliberately replaces editorial images,
+ // adds truthful stock captions and adds primary images to articles. Keep the
+ // original references intact and compare the surrounding original template;
+ // editorial-photos.e2e.ts captures the changed regions unmasked at every size.
+ const photoComparisonStyle=route==='/'
+  ?'[class*="heroArt"],#how-it-works img,#guides img,#about img{visibility:hidden!important}#how-it-works figcaption,#guides figcaption,#about figcaption{display:none!important}'
+  :'article[aria-label="Motorcycle buying information"]>figure:has(img[src*="selected-2026-12-03"]),main article figure:has(img[src*="selected-2026-12-03"]){display:none!important}';
+ const comparisonStyle=screenshotStyle+(baselineOrigin?'nav[aria-label="Quick contact"]{visibility:hidden!important}body footer::after{display:none!important}'+(route==='/'?'section[class*="purchases"]{display:none!important}':'')+photoComparisonStyle:'');
  const actual=await page.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:comparisonStyle});
  await fs.writeFile(testInfo.outputPath(name+'-actual.png'),actual);
  await testInfo.attach(name,{body:actual,contentType:'image/png'});

@@ -1,0 +1,15 @@
+.root.root{pointer-events:auto}
+.frame{margin:0}
+.pending.pending{opacity:0}
+.root .caption{font-size:12px;line-height:1.35;max-width:430px}
+.controls{position:absolute;left:max(var(--gutter),calc((100vw - 1280px)/2));bottom:42px;display:flex;align-items:center;gap:6px;color:#fff;pointer-events:auto;z-index:3}
+.controls>span{font-size:12px;font-variant-numeric:tabular-nums;background:#07140ed9;padding:4px 7px;border-radius:4px;min-width:42px;text-align:center}
+.controls button{display:grid;place-items:center;min-width:44px;min-height:44px;padding:8px;border:1px solid #ffffffa6;border-radius:6px;background:#07140ee8;color:#fff;cursor:pointer}
+.controls button:hover{background:#193b2b}
+.controls button:disabled{opacity:.55;cursor:wait}
+.controls button:focus-visible{outline:3px solid #03ff02;outline-offset:3px}
+.unavailable{position:absolute;left:max(var(--gutter),calc((100vw - 1280px)/2));bottom:42px;z-index:3;max-width:300px;background:#07140ef2;color:#fff;padding:12px;border-radius:6px;pointer-events:auto}
+.unavailable .unavailableMessage{color:#fff;font-size:14px;line-height:1.5}
+.retryButton{font:inherit;font-size:14px;min-height:44px;padding:8px 14px;border:1px solid #fff;border-radius:5px;background:#fff;color:#07140e;cursor:pointer;margin-top:8px}
+.retryButton:disabled{opacity:.65;cursor:wait}
+@media(max-width:700px){.controls{left:auto;right:24px;bottom:12px}.root .caption{max-width:calc(100% - 256px);font-size:10px;bottom:12px}}
