@@ -5,6 +5,7 @@ import {StagedPageTemplate} from '@/components/bike-buyer/StagedPageTemplate';
 import {designMetadata} from '@/components/bike-buyer/PreviewSeo';
 import {bikeBuyerSourceRedirect} from '@/content/bike-buyer-redirects';
 import {sourceContext,sourcePage} from '@/content/site-snapshot';
+import {archivePageNumber} from '@/content/bike-buyer-source-archive';
 export const dynamic='force-dynamic';
 type Props={params:Promise<{slug?:string[]}>;searchParams:Promise<{page?:string}>};
 function routePath(slug:string[]=[]){return slug.length?`/${slug.join('/')}/`:'/';}
@@ -15,5 +16,5 @@ export default async function Page({params,searchParams}:Props){
  if(alias&&sourcePage(alias))permanentRedirect(alias);
  const page=sourcePage(path);if(!page)notFound();
  const context=sourceContext();
- return path==='/'?<BikeBuyerHomepageTemplate page={page} context={context}/>:<StagedPageTemplate page={page} context={context} pageNumber={Number((await searchParams).page)||1}/>;
+ return path==='/'?<BikeBuyerHomepageTemplate page={page} context={context}/>:<StagedPageTemplate page={page} context={context} pageNumber={archivePageNumber((await searchParams).page)}/>;
 }

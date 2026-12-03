@@ -2,6 +2,11 @@
 
 3 December 2026. Site: <https://bikebuyer-uk-production.vercel.app/>.
 
+Follow-up: the owner subsequently authorized these corrections. See
+[audit remediation](AUDIT-REMEDIATION.md) for the current implementation,
+verification and outstanding commercial-hosting decision. The findings below
+remain the historical audit, rather than the latest release status.
+
 The enquiry and photo delivery path works. The website needs the content and
 archive corrections below before the existing public domain is switched over.
 These content findings remain unchanged for the owner's review. Follow-up owner

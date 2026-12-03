@@ -1480,7 +1480,13 @@
     {
       "path": "src/components/bike-buyer/ContactDetails.tsx",
       "normalization": "lf",
-      "sha256": "ea6501ced5269622eb3b0bd0d6e97e1f744c6bd01a0a1ab802c0daaebbb4f05c"
+      "sha256": "ea6501ced5269622eb3b0bd0d6e97e1f744c6bd01a0a1ab802c0daaebbb4f05c",
+      "approvedException": {
+        "sha256": "1e4a609d1af31f51b9e5c3aadde8521687101f5be9d3100b033069c812cf380a",
+        "reason": "Explicit owner request on 3 December 2026 to make phone, WhatsApp and email clickable; WhatsApp opens separately to preserve form progress.",
+        "date": "2026-12-03",
+        "originalSourcePreserved": "Original sha256 above and original source archive 701d1b4 remain unchanged."
+      }
     },
     {
       "path": "src/components/bike-buyer/HomepageTemplate.tsx",
@@ -1516,7 +1522,12 @@
     {
       "path": "src/components/bike-buyer/NotFoundPage.tsx",
       "normalization": "lf",
-      "sha256": "5f13439400b62e8b6d6dfe978b50b267fc1065b8a22617041b96b4fd4d1d3cb5"
+      "sha256": "5f13439400b62e8b6d6dfe978b50b267fc1065b8a22617041b96b4fd4d1d3cb5",
+      "approvedException": {
+        "sha256": "923de1d32d435ec17f6e09446bbbbb5d1f69bbf6a5f99290f9ee19da3ce075af",
+        "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
+        "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+      }
     },
     {
       "path": "src/components/bike-buyer/RegistrationPlate.tsx",
@@ -1531,12 +1542,30 @@
     {
       "path": "src/components/bike-buyer/StagedPageTemplate.tsx",
       "normalization": "lf",
-      "sha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
+      "sha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801",
+      "approvedException": {
+        "sha256": "f16b3602e6b48786fb502bf8a6f76069228728a5c8b871f1e86e24bd4a2900f0",
+        "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks. Additional audited repair: whitespace-equivalent article labels use an explicit normalized-to-original UTF-16 position map, restoring924 actual links across230 pages with every displayed body character unchanged.",
+        "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+      },
+      "priorApprovedExceptions": [
+        {
+          "sha256": "2918ff60a740efafab37a6500aaee15688b8ce4237675b8db62bbf5b5e1b27bb",
+          "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
+          "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+        }
+      ]
     },
     {
       "path": "src/components/bike-buyer/contact-details.module.css",
       "normalization": "lf",
-      "sha256": "6a2c2cc04389b6f7860601174a23d1daf46b2786a2b8e5ec19b7ca6a54ec00e8"
+      "sha256": "6a2c2cc04389b6f7860601174a23d1daf46b2786a2b8e5ec19b7ca6a54ec00e8",
+      "approvedException": {
+        "sha256": "ed7fa27f58d5afcdda24c09d733b25377e30feee22cd9841e3b382253cf351a7",
+        "reason": "Explicit owner request on 3 December 2026 for clear clickable contact links; underline, keyboard focus and minimum 44px mobile targets.",
+        "date": "2026-12-03",
+        "originalSourcePreserved": "Original sha256 above and original source archive 701d1b4 remain unchanged."
+      }
     },
     {
       "path": "src/components/bike-buyer/home.module.css",
@@ -1626,12 +1655,23 @@
     {
       "path": "src/content/bike-buyer-home.ts",
       "normalization": "lf",
-      "sha256": "0b54a42c42b307e92f1055e2d8e61177bd2d2d1f6757dc6dc502ec16f15924fd"
+      "sha256": "0b54a42c42b307e92f1055e2d8e61177bd2d2d1f6757dc6dc502ec16f15924fd",
+      "approvedException": {
+        "sha256": "f21e92891cf8b369d03bdbfdd167af9c12d2e21421d1e2dffcfd097d579b14b4",
+        "reason": "Explicit owner request on 3 December 2026 to address all audit findings; make verified company information discoverable from the shared footer.",
+        "date": "2026-12-03",
+        "originalSourcePreserved": "Original sha256 above and original source archive 701d1b4 remain unchanged."
+      }
     },
     {
       "path": "src/content/bike-buyer-preservation.ts",
       "normalization": "lf",
-      "sha256": "330d9c0e94870b36d72517347d6abc1446073969ec25a498097140257371e41c"
+      "sha256": "330d9c0e94870b36d72517347d6abc1446073969ec25a498097140257371e41c",
+      "approvedException": {
+        "sha256": "ba085f7cd2f45f9e33575aea20171c3cd07dcc658b0c549b4bd8d593ebd1dea2",
+        "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
+        "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+      }
     },
     {
       "path": "src/content/bike-buyer-redirects.ts",
@@ -1641,12 +1681,22 @@
     {
       "path": "src/content/bike-buyer-staging.ts",
       "normalization": "lf",
-      "sha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
+      "sha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e",
+      "approvedException": {
+        "sha256": "828f936bd763aedcf01d38f908caf591265ab1177e7634009820431955740a69",
+        "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
+        "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+      }
     },
     {
       "path": "src/content/brand-links.ts",
       "normalization": "lf",
-      "sha256": "22379b51e95ebbafea6fb42d874226e2a4eff92c81f524b93374c57dfb1d950b"
+      "sha256": "22379b51e95ebbafea6fb42d874226e2a4eff92c81f524b93374c57dfb1d950b",
+      "approvedException": {
+        "sha256": "ee157129a1351b0999fc52fb06b8d78ecb242e449dae89c81d04c056cc8cafa4",
+        "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
+        "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+      }
     },
     {
       "path": "src/content/cms-page-renderer.ts",
@@ -1666,7 +1716,13 @@
     {
       "path": "src/content/valuation-notice.ts",
       "normalization": "lf",
-      "sha256": "3d43be4da46e70536e7b7ae5d77f7412cdf4128a434aaf63483a6924d974e09d"
+      "sha256": "3d43be4da46e70536e7b7ae5d77f7412cdf4128a434aaf63483a6924d974e09d",
+      "approvedException": {
+        "sha256": "31a85dc25ebc4d673b7d17ce5644fa0571de4c703f397ccf310eb09022a52313",
+        "reason": "Explicit owner request on 3 December 2026 to correct unfinished privacy policy; new submissions record current notice version while all historical versions remain accepted for frozen retries.",
+        "date": "2026-12-03",
+        "originalSourcePreserved": "Original sha256 above and original source archive 701d1b4 remain unchanged."
+      }
     },
     {
       "path": "src/content/valuation-prefill.ts",

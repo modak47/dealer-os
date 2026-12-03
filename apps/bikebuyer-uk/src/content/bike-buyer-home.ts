@@ -49,5 +49,5 @@ export const footerGroups = [
   { title: 'Buying', links: [{ label: 'How it works', id: '/faqs/selling-process/' }, { label: 'Manufacturers', id: '/sell-your-motorcycle/' }, { label: 'Bike archive', id: '/bike/' }] },
   { title: 'Locations', links: [{ label: 'Brighton', id: '/sell-my-bike-in-brighton/' }, { label: 'East Sussex', id: '/sell-my-bike-in-east-sussex/' }, { label: 'Surrey', id: '/sell-my-bike-in-surrey/' }, { label: 'All areas', id: '/about-us/areas-we-serve/' }] },
   { title: 'Guides & FAQs', links: [{ label: 'All selling FAQs', id: '/faqs/' }, { label: 'Valuation', id: '/faqs/valuations-and-pricing/' }, { label: 'Collection & payment', id: '/faqs/payment-and-collection/' }, { label: 'Paperwork', id: '/faqs/dvla-and-paperwork/' }] },
-  { title: 'Company', links: [{ label: 'About us', id: '/about-us/' }, { label: 'Contact', id: '/about-us/contact-us/' }, { label: 'Privacy', id: '/privacy-policy/' }, { label: 'Terms', id: '/terms-and-conditions/' }] },
+  { title: 'Company', links: [{ label: 'About us', id: '/about-us/' }, { label: 'Company information', id: '/about-us/company-information/' }, { label: 'Contact', id: '/about-us/contact-us/' }, { label: 'Privacy', id: '/privacy-policy/' }, { label: 'Terms', id: '/terms-and-conditions/' }] },
 ];

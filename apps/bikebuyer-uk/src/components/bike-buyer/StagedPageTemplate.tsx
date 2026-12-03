@@ -11,6 +11,8 @@ import {createElement,type ReactNode} from 'react';
 import type {PreviewSnapshot} from '@/content/cms-page-renderer';
 import {resolveBrandLink} from '@/content/brand-links';
 import {stagedPages,relatedPurchases,explicitRelations} from '@/content/bike-buyer-staging';
+import {sourceArchivePurchases} from '@/content/bike-buyer-source-archive';
+import {articleLinkMatches} from '@/content/bike-buyer-article-links';
 import type {HomepageContext} from './HomepageTemplate';
 import {PreviewHeader,PreviewFooter} from './BrandFrame';
 import {PreviewSeo} from './PreviewSeo';
@@ -22,9 +24,9 @@ type Picture={src:string;width:number;height:number;alt:string;title?:string;cap
 function target(path:string,c:HomepageContext){const canonical=c.brandId==='bike-buyer-uk'?bikeBuyerSourceRedirect(path):null;return resolveBrandLink(c.pages,c.brandId,canonical??path,c.previewBase!==undefined?{basePath:c.previewBase||'/',availablePaths:c.availablePaths,allowNoindexPaths:c.allowNoindexPaths}:undefined);}
 function linkedText(block:Block,c:HomepageContext){
  const result:ReactNode[]=[];let cursor=0;
- for(const link of block.links??[]){const label=link.text.trim(),at=block.text.indexOf(label,cursor);if(!label||at<0)continue;result.push(block.text.slice(cursor,at));let href:string|null=null;
+ for(const link of articleLinkMatches(block)){const at=link.start;result.push(block.text.slice(cursor,at));let href:string|null=null;
   try{const u=new URL(link.href,'https://www.bikebuyeruk.co.uk');if(['www.bikebuyeruk.co.uk','bikebuyeruk.co.uk'].includes(u.hostname))href=target(u.pathname,c);else if(['https:','mailto:','tel:'].includes(u.protocol))href=u.href;}catch{/* Keep unresolved source labels readable. */}
-  result.push(href?<a key={`${at}-${result.length}`} href={href}>{label}</a>:label);cursor=at+label.length;
+  result.push(href?<a key={`${at}-${result.length}`} href={href}>{link.text}</a>:link.text);cursor=link.end;
  }
  result.push(block.text.slice(cursor));return result;
 }
@@ -36,7 +38,7 @@ export function StagedPageTemplate({page,context:c,pageNumber=1}:{page:PreviewSn
  const crumbs=bikeBuyerBreadcrumbs(page,catalog,path=>!!target(path,c));
  const base=c.previewBase??'',valuation=target('/get-a-valuation/',c),privacy=target('/privacy-policy/',c),terms=target('/terms-and-conditions/',c);
  let listings:PreviewSnapshot[]=[];
- if(page.sourceArchive){const paths=explicitRelations(page).filter(l=>l.relationship==='source-archive-purchase').map(l=>l.pageId);listings=catalog.filter(p=>paths.includes(p.path));}
+ if(page.sourceArchive){listings=sourceArchivePurchases(page,catalog);}
  else if(isArchive){
   listings=catalog.filter(p=>page.path==='/bike/'||page.path==='/explore-bikes/'?p.type==='purchase':page.path==='/blog/'?p.type==='guide':page.path==='/about-us/areas-we-serve/'?p.type==='location':p.type==='manufacturer'&&(page.path!=='/sell-your-scooter/'||p.path.includes('scooter')));
  }else listings=c.contentPages?catalog.filter(p=>p.type==='purchase'&&p.path!==page.path&&explicitRelations(p).some(l=>l.pageId===page.path)):relatedPurchases(page);

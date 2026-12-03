@@ -5,13 +5,27 @@
   font-style: normal;
 }
 
-.details a {
+.details.details a {
   display: flex;
   align-items: center;
   min-height: 44px;
   width: fit-content;
   max-width: 100%;
   overflow-wrap: anywhere;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.details.details a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.details.details a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 2px;
 }
 
 .details p {
