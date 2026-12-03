@@ -78,6 +78,11 @@ test('verified lookup casing and unlisted model are preserved until a deliberate
  await page.getByText('Saved securely',{exact:true}).waitFor();expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('bbuk-valuation-autosave-v2')!).payload.answers.make)).toBe('YAMAHA');await page.getByLabel('Model *',{exact:true}).selectOption('MT-07');await page.getByText('Saved securely',{exact:true}).waitFor();expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('bbuk-valuation-autosave-v2')!).payload.answers.make)).toBe('Yamaha');await expect(page.getByRole('checkbox',{name:'I have checked that these make and model details are correct.'})).toHaveCount(0);
 });
 
+test('starting again resets review before the same unlisted lookup details are reused',async({page})=>{
+ test.setTimeout(20000);
+ await mockFormApi(page);await seedDraft(page,{make:'Legacy rare make',model:'Legacy rare model',year:'2020',mileage:'0'});await page.route('**/api/bike-buyer/vrm-lookup',route=>route.fulfill({json:route.request().method()==='GET'?{available:true}:{ok:true,vehicle:{reg:'AB12CDE',make:'Legacy rare make',model:'Legacy rare model',year:2020}}}));await page.goto('/get-a-valuation/');const review=page.getByRole('checkbox',{name:'I have checked that these make and model details are correct.'});await review.check();await expect(review).toBeChecked();page.once('dialog',dialog=>dialog.accept());await page.getByRole('button',{name:'Start again',exact:true}).click();await expect(page.getByLabel('Make *',{exact:true})).toHaveValue('');await page.getByLabel('Registration (optional)',{exact:true}).fill('AB12CDE');await page.getByRole('button',{name:'Look up registration',exact:true}).click();await page.getByRole('button',{name:'Use these bike details',exact:true}).click();await expect(review).toBeVisible();await expect(review).not.toBeChecked();
+});
+
 test('unknown receipt reload retains the same frozen enquiry and explicit retry identity',async({page})=>{
  await mockFormApi(page);let accepted=false;const bodies:unknown[]=[];
  await page.route('**/api/bike-buyer/enquiries',async route=>{bodies.push(route.request().postDataJSON());return accepted?route.fulfill({status:202,json:{reference:'BBUK-SYNTHETIC',state:'pending'}}):route.abort('connectionfailed');});

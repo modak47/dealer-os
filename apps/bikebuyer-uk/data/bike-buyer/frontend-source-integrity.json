@@ -1573,7 +1573,7 @@
       "normalization": "lf",
       "sha256": "e96a42051d1b4b25614c52f4ae81483aef9e3b9ed3dbf9b2e1a413c0f3c87a90",
       "approvedException": {
-        "sha256": "8c1154c036edecdaf5eddb00ec13a0678f308adc7ddb5f1e4277ee5ed4752083",
+        "sha256": "02418dc3e2b2e151c225c176b04a6a849f9887a8f10b1e96a1cf6573fb17ae97",
         "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
         "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
       }

@@ -91,7 +91,7 @@ export function ValuationJourney({privacyUrl,termsUrl,contactUrl,faqUrl,heading:
   }catch{if(!responseError)setTechnicalTrouble(true);setNotice(responseError??'We could not confirm receipt. Keep this tab open and retry using the same enquiry reference. Your answers are retained.');}
   finally{setBusy(false);sending.current=false;}
  }
- function clear(){if(busy||photoBusy)return;if(!window.confirm('Clear these saved answers and start a new enquiry? This does not cancel an enquiry already sent or whose receipt is uncertain.'))return;setStatusTrouble(false);setTechnicalTrouble(false);cancelLookup();setLookupMessage('');try{sessionStorage.removeItem(storageKey);}catch{/* In-memory state is still cleared. */}setSaved(null);setAnswers({});setPhotos([]);setPhotoToken('');move(0);draft.clear();}
+ function clear(){if(busy||photoBusy)return;if(!window.confirm('Clear these saved answers and start a new enquiry? This does not cancel an enquiry already sent or whose receipt is uncertain.'))return;catalogue.review(false);setStatusTrouble(false);setTechnicalTrouble(false);cancelLookup();setLookupMessage('');try{sessionStorage.removeItem(storageKey);}catch{/* In-memory state is still cleared. */}setSaved(null);setAnswers({});setPhotos([]);setPhotoToken('');move(0);draft.clear();}
  const received=saved?.state==='pending'||saved?.state==='delivered'||saved?.state==='failed';
  return <section className={s.journey} aria-busy={busy}>
   <p className={s.eyebrow}>PERSONAL MOTORBIKE VALUATION</p><h1>{pageHeading}</h1><p>{intro}</p>
