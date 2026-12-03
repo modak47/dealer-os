@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {siteIndexable,siteOrigin} from '../src/content/site-deployment.ts';
 const root=new URL('../',import.meta.url);
 
-test('confirmed RC701d1b4 UI stays unchanged except the explicitly approved nonvisual review-label fix',()=>{
+test('confirmed RC701d1b4 originals remain pinned with explicit owner-approved UI exceptions',()=>{
  const files={
   'src/components/bike-buyer/HomepageTemplate.tsx':'3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb',
   'src/components/bike-buyer/StagedPageTemplate.tsx':'35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801',
@@ -17,7 +17,10 @@ test('confirmed RC701d1b4 UI stays unchanged except the explicitly approved nonv
   'data/bike-buyer/homepage-draft.json':'9030c0b7332193bf25d49166aa77b05a16dde66512e763971144b1b98d14885a',
   'data/bike-buyer/staged-pages.json':'3b16070aaed2ebc0be4476fd70a97d504821c5c9a152d0fde3c8a75c2d1fc1f3',
  };
+ const manifest=JSON.parse(fs.readFileSync(new URL('data/bike-buyer/frontend-source-integrity.json',root),'utf8'));
+ const changed=new Set(['src/components/valuation/ValuationJourney.tsx','src/components/valuation/PhotoUploader.tsx']);
  for(const [file,hash] of Object.entries(files)){
+  if(changed.has(file)){const entry=manifest.files.find(item=>item.path===file);assert.equal(entry.sha256,hash,'the original approved source hash must not be rewritten');assert.match(entry.approvedException.reason,/Explicit owner request/);const actual=fs.readFileSync(new URL(file,root),'utf8').replaceAll('\r\n','\n');assert.equal(createHash('sha256').update(actual).digest('hex'),entry.approvedException.sha256,file);continue;}
   let text=fs.readFileSync(new URL(file,root),'utf8').replaceAll('\r\n','\n');
   if(file==='src/components/bike-buyer/HomepageTemplate.tsx'){
    const marker="className={`${s.googleReviewBadge} ${compact?s.headerReviewBadge:''}`}";

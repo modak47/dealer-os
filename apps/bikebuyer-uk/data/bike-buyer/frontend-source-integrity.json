@@ -1496,7 +1496,12 @@
     {
       "path": "src/components/bike-buyer/HomepageValuation.tsx",
       "normalization": "lf",
-      "sha256": "181cb102157d01a7bf02de75bc8ae17b2b8846aa6350c734115d2ca56e29daa9"
+      "sha256": "181cb102157d01a7bf02de75bc8ae17b2b8846aa6350c734115d2ca56e29daa9",
+      "approvedException": {
+        "sha256": "b76d2fec7fff6e3049a0f6e7d8707a6190c1036f2be85af1ff33dbea5af90d26",
+        "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
+        "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+      }
     },
     {
       "path": "src/components/bike-buyer/MobileValuationLink.tsx",
@@ -1541,7 +1546,12 @@
     {
       "path": "src/components/bike-buyer/homepage-template.module.css",
       "normalization": "lf",
-      "sha256": "3d8beba3ab446b167e20b393ffc452c38c77c06d66629b04dfc80368eb3aef9e"
+      "sha256": "3d8beba3ab446b167e20b393ffc452c38c77c06d66629b04dfc80368eb3aef9e",
+      "approvedException": {
+        "sha256": "4b69bb112b439e7f7d955ba469308cdcefb7652959426b21d73451b5c2f56ae0",
+        "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
+        "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+      }
     },
     {
       "path": "src/components/bike-buyer/staged-page.module.css",
@@ -1551,12 +1561,22 @@
     {
       "path": "src/components/valuation/PhotoUploader.tsx",
       "normalization": "lf",
-      "sha256": "c2f3220135fb07e8e2ac6d51e0cbbf05bb338f9a9ba6897c812730fa32da4ac5"
+      "sha256": "c2f3220135fb07e8e2ac6d51e0cbbf05bb338f9a9ba6897c812730fa32da4ac5",
+      "approvedException": {
+        "sha256": "bffba88e8d230080ea0f722a7dbfe383748bbfe6843c3e44fd07fc364929cec2",
+        "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
+        "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+      }
     },
     {
       "path": "src/components/valuation/ValuationJourney.tsx",
       "normalization": "lf",
-      "sha256": "e96a42051d1b4b25614c52f4ae81483aef9e3b9ed3dbf9b2e1a413c0f3c87a90"
+      "sha256": "e96a42051d1b4b25614c52f4ae81483aef9e3b9ed3dbf9b2e1a413c0f3c87a90",
+      "approvedException": {
+        "sha256": "8c1154c036edecdaf5eddb00ec13a0678f308adc7ddb5f1e4277ee5ed4752083",
+        "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
+        "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+      }
     },
     {
       "path": "src/components/valuation/phonePhoto.ts",
@@ -1571,7 +1591,12 @@
     {
       "path": "src/components/valuation/valuation.module.css",
       "normalization": "lf",
-      "sha256": "6817398bd863241650d1fa1d5c02a7a0fa5f729bd1554e8653cc788069ef0981"
+      "sha256": "6817398bd863241650d1fa1d5c02a7a0fa5f729bd1554e8653cc788069ef0981",
+      "approvedException": {
+        "sha256": "1df8ea9bd549dbef2ebdcb4dbd0096e64645bead0266b81a4719853c5c3bf0dd",
+        "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
+        "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+      }
     },
     {
       "path": "src/content/bike-buyer-archive.ts",

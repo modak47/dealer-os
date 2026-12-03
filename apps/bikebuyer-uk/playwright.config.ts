@@ -5,7 +5,7 @@ const executablePath=process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE??(process.platfo
 const outputDir=process.env.BIKEBUYER_VISUAL_OUTPUT||'test-results';
 if(!['127.0.0.1','localhost'].includes(new URL(baseURL).hostname))throw new Error('Visual tests require a local BikeBuyer server.');
 export default defineConfig({
- testDir:'tests',testMatch:['frontend.e2e.ts','contact.e2e.ts'],workers:1,fullyParallel:false,timeout:90000,reporter:'line',
+ testDir:'tests',testMatch:['frontend.e2e.ts','contact.e2e.ts','make-model.e2e.ts','technical-trouble.e2e.ts'],workers:1,fullyParallel:false,timeout:90000,reporter:'line',
  outputDir,snapshotPathTemplate:process.env.BIKEBUYER_VISUAL_OUTPUT?`${outputDir.replaceAll('\\','/')}/live-rc-reference/{testFilePath}/{arg}{ext}`:'{testDir}/../test-results/live-rc-reference/{testFilePath}/{arg}{ext}',
  use:{baseURL,contextOptions:{reducedMotion:'reduce'},trace:'retain-on-failure',launchOptions:executablePath?{executablePath}:{}},
  webServer:process.env.BIKEBUYER_VISUAL_MANAGED==='1'?undefined:{command:'npm run dev:visual',url:baseURL,reuseExistingServer:true,timeout:120000},

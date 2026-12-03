@@ -1,5 +1,6 @@
 import {test,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import {motorcycleCatalogue} from '../src/content/motorcycle-catalogue';
 const viewports=[{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844}];
 const routes=['/','/get-a-valuation/','/bike/','/bike/bmw-r1200gs-motorcycle-purchased-in-brighton-sussex/','/privacy-policy/','/about-us/contact-us/','/contact-audit-missing-page/'];
 
@@ -7,6 +8,7 @@ test.beforeEach(async({page})=>{
  await page.route('**/api/bike-buyer/**',route=>{
   const request=route.request(),url=new URL(request.url());
   if(url.pathname.includes('/drafts/')){if(request.method()==='GET')return route.fulfill({status:404,json:{error:'not_found'}});if(request.method()==='PUT'){const body=request.postDataJSON();return route.fulfill({json:{version:body.version+1,payload:body.payload,expires_at:new Date(Date.now()+604800000).toISOString()}});}return route.fulfill({json:{removed:true}});}
+  if(url.pathname.includes('/catalogue'))return route.fulfill({json:motorcycleCatalogue(url.searchParams.get('make'))});
   if(url.pathname.includes('/photos'))return route.fulfill({json:{available:true,max_files:10,retention_days:30}});
   if(url.pathname.includes('/vrm-lookup'))return route.fulfill({json:{available:false,manual_entry_available:true}});
   return route.fulfill({status:503,json:{available:false,makes:[],models:[]}});
@@ -25,7 +27,7 @@ for(const viewport of viewports)test(`floating contacts across page types at ${v
   if(await contact.isVisible()){
    const boxes=await contact.getByRole('link').evaluateAll(links=>links.map(link=>{const r=link.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,right:r.right,bottom:r.bottom};}));
    expect(boxes.every(b=>b.width>=44&&b.height>=44&&b.x>=0&&b.y>=0&&b.right<=viewport.width&&b.bottom<=viewport.height)).toBe(true);
-   expect(await contact.evaluate(nav=>{const a=nav.getBoundingClientRect();return [...document.querySelectorAll('form')].every(form=>{const b=form.getBoundingClientRect();return !(a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top);});})).toBe(true);
+   expect(await contact.evaluate(nav=>{const a=nav.getBoundingClientRect();return [...document.querySelectorAll('form,section[aria-busy]')].every(form=>{const b=form.getBoundingClientRect();return !(a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top);});})).toBe(true);
    await phone.focus();await expect(phone).toBeFocused();await expect(phone.locator('span')).toBeVisible();await page.locator('h1').click();
   }else expect(index).toBe(1);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

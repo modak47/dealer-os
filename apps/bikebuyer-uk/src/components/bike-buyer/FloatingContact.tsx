@@ -25,13 +25,13 @@ export function FloatingContact(){
    const dialog=document.querySelector('dialog[open],[aria-modal="true"]');
    const action=document.querySelector('.bbuk-mobile-cta');
    setAboveValuation(mobile.matches&&!!action&&action.getBoundingClientRect().height>0);
-   // A tablet form can reach the right screen edge. Do not place shortcuts on
-   // top of its fields; the footer's normal contact links remain available.
+   // A tablet valuation section can reach the right screen edge. Clear its
+   // fields, saved-status copy and recovery actions as well as the form itself.
    const nav=ref.current,button=nav?.querySelector('a');let coversForm=false;
    if(nav&&button){
     const style=getComputedStyle(nav),size=parseFloat(getComputedStyle(button).width);
     const left=innerWidth-parseFloat(style.right)-size,bottom=innerHeight-parseFloat(style.bottom),top=bottom-size*2-parseFloat(style.gap);
-    coversForm=[...document.querySelectorAll('form')].some(form=>{const r=form.getBoundingClientRect();return r.width>0&&r.height>0&&r.left<left+size&&r.right>left&&r.top<bottom&&r.bottom>top;});
+    coversForm=[...document.querySelectorAll('form,section[aria-busy]')].some(form=>{const r=form.getBoundingClientRect();return r.width>0&&r.height>0&&r.left<left+size&&r.right>left&&r.top<bottom&&r.bottom>top;});
    }
    setHidden(!!dialog||coversForm||(mobile.matches&&(editing||keyboard||!!menu)));
   };

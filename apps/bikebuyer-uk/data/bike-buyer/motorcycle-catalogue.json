@@ -1,0 +1,4352 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "kind": "user-provided-tsv",
+    "name": "Pasted text.txt",
+    "sha256": "fa532219a86c9243b836a4b9a01fbbe73687aff643f7d2defbbc640194c00834",
+    "bytes": 32844,
+    "rows": 1776
+  },
+  "policy": {
+    "version": 1,
+    "description": "Only user-provided pairs; reviewed split-brand repairs, conservative ambiguity quarantine and case-insensitive pair deduplication. No external catalogue, invented manufacturer assignment or model enrichment.",
+    "splitMakes": [
+      {
+        "fromMake": "Benda",
+        "modelPrefix": "Moto",
+        "toMake": "Benda Moto"
+      },
+      {
+        "fromMake": "Bluroc",
+        "modelPrefix": "Motorcycles",
+        "toMake": "Bluroc Motorcycles"
+      },
+      {
+        "fromMake": "Fantic",
+        "modelPrefix": "Motor",
+        "toMake": "Fantic Motor"
+      },
+      {
+        "fromMake": "FB",
+        "modelPrefix": "Mondial",
+        "toMake": "FB Mondial"
+      },
+      {
+        "fromMake": "Firefly",
+        "modelPrefix": "Motorcycles",
+        "toMake": "Firefly Motorcycles"
+      },
+      {
+        "fromMake": "Gas",
+        "modelPrefix": "Gas",
+        "toMake": "Gas Gas"
+      },
+      {
+        "fromMake": "Herald",
+        "modelPrefix": "Motor Co",
+        "toMake": "Herald Motor Co"
+      },
+      {
+        "fromMake": "Mash",
+        "modelPrefix": "Motorcycles",
+        "toMake": "Mash Motorcycles"
+      },
+      {
+        "fromMake": "MV",
+        "modelPrefix": "Agusta",
+        "toMake": "MV Agusta"
+      },
+      {
+        "fromMake": "Moto",
+        "modelPrefix": "Guzzi",
+        "toMake": "Moto Guzzi"
+      },
+      {
+        "fromMake": "Moto",
+        "modelPrefix": "Morini",
+        "toMake": "Moto Morini"
+      },
+      {
+        "fromMake": "Royal",
+        "modelPrefix": "Alloy",
+        "toMake": "Royal Alloy"
+      },
+      {
+        "fromMake": "Royal",
+        "modelPrefix": "Enfield",
+        "toMake": "Royal Enfield"
+      },
+      {
+        "fromMake": "Super",
+        "modelPrefix": "Soco",
+        "toMake": "Super Soco"
+      },
+      {
+        "fromMake": "Taiwan",
+        "modelPrefix": "Golden Bee",
+        "toMake": "Taiwan Golden Bee"
+      },
+      {
+        "fromMake": "WK",
+        "modelPrefix": "Bikes",
+        "toMake": "WK Bikes"
+      }
+    ]
+  },
+  "totals": {
+    "inputRows": 1776,
+    "acceptedRows": 1769,
+    "makes": 98,
+    "models": 1768,
+    "correctedRows": 161,
+    "excludedRows": 7,
+    "duplicateRows": 1
+  },
+  "normalizations": [
+    {
+      "line": 1,
+      "original": {
+        "make": "19",
+        "model": "Royal Enfield Interceptor 650"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Interceptor 650"
+      },
+      "reason": "Recover the fully named Royal Enfield pair from the stray numeric first-column row."
+    },
+    {
+      "line": 157,
+      "original": {
+        "make": "Benda",
+        "model": "Moto CHINCHILLA 500"
+      },
+      "normalized": {
+        "make": "Benda Moto",
+        "model": "CHINCHILLA 500"
+      },
+      "reason": "Move the explicit Moto manufacturer prefix from the model column."
+    },
+    {
+      "line": 158,
+      "original": {
+        "make": "Benda",
+        "model": "Moto LFC 700"
+      },
+      "normalized": {
+        "make": "Benda Moto",
+        "model": "LFC 700"
+      },
+      "reason": "Move the explicit Moto manufacturer prefix from the model column."
+    },
+    {
+      "line": 159,
+      "original": {
+        "make": "Benda",
+        "model": "Moto NAPOLEONBOB 500"
+      },
+      "normalized": {
+        "make": "Benda Moto",
+        "model": "NAPOLEONBOB 500"
+      },
+      "reason": "Move the explicit Moto manufacturer prefix from the model column."
+    },
+    {
+      "line": 160,
+      "original": {
+        "make": "Benda",
+        "model": "Moto RKV 125"
+      },
+      "normalized": {
+        "make": "Benda Moto",
+        "model": "RKV 125"
+      },
+      "reason": "Move the explicit Moto manufacturer prefix from the model column."
+    },
+    {
+      "line": 181,
+      "original": {
+        "make": "Bluroc",
+        "model": "Motorcycles Heritage 125"
+      },
+      "normalized": {
+        "make": "Bluroc Motorcycles",
+        "model": "Heritage 125"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 182,
+      "original": {
+        "make": "Bluroc",
+        "model": "Motorcycles Hero 125"
+      },
+      "normalized": {
+        "make": "Bluroc Motorcycles",
+        "model": "Hero 125"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 183,
+      "original": {
+        "make": "Bluroc",
+        "model": "Motorcycles Hero 50"
+      },
+      "normalized": {
+        "make": "Bluroc Motorcycles",
+        "model": "Hero 50"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 184,
+      "original": {
+        "make": "Bluroc",
+        "model": "Motorcycles Legend 125"
+      },
+      "normalized": {
+        "make": "Bluroc Motorcycles",
+        "model": "Legend 125"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 185,
+      "original": {
+        "make": "Bluroc",
+        "model": "Motorcycles Spirit 125"
+      },
+      "normalized": {
+        "make": "Bluroc Motorcycles",
+        "model": "Spirit 125"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 324,
+      "original": {
+        "make": "FB",
+        "model": "Mondial Flat Track 125"
+      },
+      "normalized": {
+        "make": "FB Mondial",
+        "model": "Flat Track 125"
+      },
+      "reason": "Move the explicit Mondial manufacturer prefix from the model column."
+    },
+    {
+      "line": 325,
+      "original": {
+        "make": "FB",
+        "model": "Mondial Hipster 125"
+      },
+      "normalized": {
+        "make": "FB Mondial",
+        "model": "Hipster 125"
+      },
+      "reason": "Move the explicit Mondial manufacturer prefix from the model column."
+    },
+    {
+      "line": 326,
+      "original": {
+        "make": "FB",
+        "model": "Mondial Hipster 300"
+      },
+      "normalized": {
+        "make": "FB Mondial",
+        "model": "Hipster 300"
+      },
+      "reason": "Move the explicit Mondial manufacturer prefix from the model column."
+    },
+    {
+      "line": 327,
+      "original": {
+        "make": "FB",
+        "model": "Mondial Imola 125"
+      },
+      "normalized": {
+        "make": "FB Mondial",
+        "model": "Imola 125"
+      },
+      "reason": "Move the explicit Mondial manufacturer prefix from the model column."
+    },
+    {
+      "line": 328,
+      "original": {
+        "make": "FB",
+        "model": "Mondial Pagani 1948"
+      },
+      "normalized": {
+        "make": "FB Mondial",
+        "model": "Pagani 1948"
+      },
+      "reason": "Move the explicit Mondial manufacturer prefix from the model column."
+    },
+    {
+      "line": 329,
+      "original": {
+        "make": "FB",
+        "model": "Mondial Piega 125"
+      },
+      "normalized": {
+        "make": "FB Mondial",
+        "model": "Piega 125"
+      },
+      "reason": "Move the explicit Mondial manufacturer prefix from the model column."
+    },
+    {
+      "line": 330,
+      "original": {
+        "make": "FB",
+        "model": "Mondial SMX Enduro"
+      },
+      "normalized": {
+        "make": "FB Mondial",
+        "model": "SMX Enduro"
+      },
+      "reason": "Move the explicit Mondial manufacturer prefix from the model column."
+    },
+    {
+      "line": 331,
+      "original": {
+        "make": "FB",
+        "model": "Mondial SMX Motard"
+      },
+      "normalized": {
+        "make": "FB Mondial",
+        "model": "SMX Motard"
+      },
+      "reason": "Move the explicit Mondial manufacturer prefix from the model column."
+    },
+    {
+      "line": 332,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor 125 M Performance"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "125 M Performance"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 333,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor 200 Series"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "200 Series"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 334,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor 250"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "250"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 335,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Deluxe 125"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Deluxe 125"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 336,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Deluxe 500"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Deluxe 500"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 337,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Explorer"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Explorer"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 338,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Flat Track 125"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Flat Track 125"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 339,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Flat Track 500"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Flat Track 500"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 340,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Rally 125"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Rally 125"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 341,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Rally 500"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Rally 500"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 342,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Scrambler 125"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Scrambler 125"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 343,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Scrambler 500"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Scrambler 500"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 344,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Caballero Scrambler 700"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Caballero Scrambler 700"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 345,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Enduro Casa"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Enduro Casa"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 346,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Motard"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Motard"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 347,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Stealth 125"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Stealth 125"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 348,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor Stealth 500"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "Stealth 500"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 349,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor TL 250 E"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "TL 250 E"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 350,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor XE 300"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "XE 300"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 351,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor XEF 125 Performance"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "XEF 125 Performance"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 352,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor XEF 250 Enduro Trail"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "XEF 250 Enduro Trail"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 353,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor XM 50 Competition"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "XM 50 Competition"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 354,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor XM 50 Performance"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "XM 50 Performance"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 355,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor XMF 125 Performance"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "XMF 125 Performance"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 356,
+      "original": {
+        "make": "Fantic",
+        "model": "Motor XX 250"
+      },
+      "normalized": {
+        "make": "Fantic Motor",
+        "model": "XX 250"
+      },
+      "reason": "Move the explicit Motor manufacturer prefix from the model column."
+    },
+    {
+      "line": 357,
+      "original": {
+        "make": "Firefly",
+        "model": "Motorcycles Bonita"
+      },
+      "normalized": {
+        "make": "Firefly Motorcycles",
+        "model": "Bonita"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 359,
+      "original": {
+        "make": "Gas",
+        "model": "Gas EC 250"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "EC 250"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 360,
+      "original": {
+        "make": "Gas",
+        "model": "Gas EC 250F"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "EC 250F"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 361,
+      "original": {
+        "make": "Gas",
+        "model": "Gas EC 300"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "EC 300"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 362,
+      "original": {
+        "make": "Gas",
+        "model": "Gas EC 350F"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "EC 350F"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 363,
+      "original": {
+        "make": "Gas",
+        "model": "Gas ES 700"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "ES 700"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 364,
+      "original": {
+        "make": "Gas",
+        "model": "Gas MC 125"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "MC 125"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 365,
+      "original": {
+        "make": "Gas",
+        "model": "Gas MC 250"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "MC 250"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 366,
+      "original": {
+        "make": "Gas",
+        "model": "Gas MC 50"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "MC 50"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 367,
+      "original": {
+        "make": "Gas",
+        "model": "Gas MC 85"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "MC 85"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 368,
+      "original": {
+        "make": "Gas",
+        "model": "Gas MC-E 2"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "MC-E 2"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 369,
+      "original": {
+        "make": "Gas",
+        "model": "Gas MC-E 3"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "MC-E 3"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 370,
+      "original": {
+        "make": "Gas",
+        "model": "Gas SM 700"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "SM 700"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 371,
+      "original": {
+        "make": "Gas",
+        "model": "Gas TX 125"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "TX 125"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 372,
+      "original": {
+        "make": "Gas",
+        "model": "Gas TXT 250"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "TXT 250"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 373,
+      "original": {
+        "make": "Gas",
+        "model": "Gas TXT 300"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "TXT 300"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 374,
+      "original": {
+        "make": "Gas",
+        "model": "Gas TXT GP 300"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "TXT GP 300"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 375,
+      "original": {
+        "make": "Gas",
+        "model": "Gas TXT Racing 250"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "TXT Racing 250"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 376,
+      "original": {
+        "make": "Gas",
+        "model": "Gas TXT Racing 300"
+      },
+      "normalized": {
+        "make": "Gas Gas",
+        "model": "TXT Racing 300"
+      },
+      "reason": "Move the explicit Gas manufacturer prefix from the model column."
+    },
+    {
+      "line": 397,
+      "original": {
+        "make": "Herald",
+        "model": "Motor Co Brat 125"
+      },
+      "normalized": {
+        "make": "Herald Motor Co",
+        "model": "Brat 125"
+      },
+      "reason": "Move the explicit Motor Co manufacturer prefix from the model column."
+    },
+    {
+      "line": 398,
+      "original": {
+        "make": "Herald",
+        "model": "Motor Co Brat 250"
+      },
+      "normalized": {
+        "make": "Herald Motor Co",
+        "model": "Brat 250"
+      },
+      "reason": "Move the explicit Motor Co manufacturer prefix from the model column."
+    },
+    {
+      "line": 399,
+      "original": {
+        "make": "Herald",
+        "model": "Motor Co Classic 250"
+      },
+      "normalized": {
+        "make": "Herald Motor Co",
+        "model": "Classic 250"
+      },
+      "reason": "Move the explicit Motor Co manufacturer prefix from the model column."
+    },
+    {
+      "line": 400,
+      "original": {
+        "make": "Herald",
+        "model": "Motor Co Classic 400"
+      },
+      "normalized": {
+        "make": "Herald Motor Co",
+        "model": "Classic 400"
+      },
+      "reason": "Move the explicit Motor Co manufacturer prefix from the model column."
+    },
+    {
+      "line": 401,
+      "original": {
+        "make": "Herald",
+        "model": "Motor Co Scrambler 125"
+      },
+      "normalized": {
+        "make": "Herald Motor Co",
+        "model": "Scrambler 125"
+      },
+      "reason": "Move the explicit Motor Co manufacturer prefix from the model column."
+    },
+    {
+      "line": 402,
+      "original": {
+        "make": "Herald",
+        "model": "Motor Co Street Classic"
+      },
+      "normalized": {
+        "make": "Herald Motor Co",
+        "model": "Street Classic"
+      },
+      "reason": "Move the explicit Motor Co manufacturer prefix from the model column."
+    },
+    {
+      "line": 403,
+      "original": {
+        "make": "Herald",
+        "model": "Motor Co XF 125"
+      },
+      "normalized": {
+        "make": "Herald Motor Co",
+        "model": "XF 125"
+      },
+      "reason": "Move the explicit Motor Co manufacturer prefix from the model column."
+    },
+    {
+      "line": 996,
+      "original": {
+        "make": "MV",
+        "model": "Agusta 350 GT"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "350 GT"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 997,
+      "original": {
+        "make": "MV",
+        "model": "Agusta 750"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "750"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 998,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Brutale 1000"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Brutale 1000"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 999,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Brutale 1090"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Brutale 1090"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1000,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Brutale 800"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Brutale 800"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1001,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Brutale 920"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Brutale 920"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1002,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Brutale 990R"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Brutale 990R"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1003,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Dragster"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Dragster"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1004,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Enduro Veloce"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Enduro Veloce"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1005,
+      "original": {
+        "make": "MV",
+        "model": "Agusta F3 675"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "F3 675"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1006,
+      "original": {
+        "make": "MV",
+        "model": "Agusta F3 Competizione"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "F3 Competizione"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1007,
+      "original": {
+        "make": "MV",
+        "model": "Agusta F3 R"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "F3 R"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1008,
+      "original": {
+        "make": "MV",
+        "model": "Agusta F3 RR"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "F3 RR"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1009,
+      "original": {
+        "make": "MV",
+        "model": "Agusta F4 1000"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "F4 1000"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1010,
+      "original": {
+        "make": "MV",
+        "model": "Agusta F4 750"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "F4 750"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1011,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Rivale 800"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Rivale 800"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1012,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Rush 1000"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Rush 1000"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1013,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Superveloce 800"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Superveloce 800"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1014,
+      "original": {
+        "make": "MV",
+        "model": "Agusta Turismo Veloce"
+      },
+      "normalized": {
+        "make": "MV Agusta",
+        "model": "Turismo Veloce"
+      },
+      "reason": "Move the explicit Agusta manufacturer prefix from the model column."
+    },
+    {
+      "line": 1017,
+      "original": {
+        "make": "Mash",
+        "model": "Motorcycles Black Seven 125"
+      },
+      "normalized": {
+        "make": "Mash Motorcycles",
+        "model": "Black Seven 125"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 1018,
+      "original": {
+        "make": "Mash",
+        "model": "Motorcycles Cafe Racer 125"
+      },
+      "normalized": {
+        "make": "Mash Motorcycles",
+        "model": "Cafe Racer 125"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 1019,
+      "original": {
+        "make": "Mash",
+        "model": "Motorcycles Dirtstar Scrambler"
+      },
+      "normalized": {
+        "make": "Mash Motorcycles",
+        "model": "Dirtstar Scrambler"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 1020,
+      "original": {
+        "make": "Mash",
+        "model": "Motorcycles Fifty"
+      },
+      "normalized": {
+        "make": "Mash Motorcycles",
+        "model": "Fifty"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 1021,
+      "original": {
+        "make": "Mash",
+        "model": "Motorcycles Seventy 125"
+      },
+      "normalized": {
+        "make": "Mash Motorcycles",
+        "model": "Seventy 125"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 1022,
+      "original": {
+        "make": "Mash",
+        "model": "Motorcycles Two Fifty 250"
+      },
+      "normalized": {
+        "make": "Mash Motorcycles",
+        "model": "Two Fifty 250"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 1023,
+      "original": {
+        "make": "Mash",
+        "model": "Motorcycles X-Ride 50"
+      },
+      "normalized": {
+        "make": "Mash Motorcycles",
+        "model": "X-Ride 50"
+      },
+      "reason": "Move the explicit Motorcycles manufacturer prefix from the model column."
+    },
+    {
+      "line": 1027,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Breva"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Breva"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1028,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Breva 1200"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Breva 1200"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1029,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Breva 750"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Breva 750"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1030,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi California 1100"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "California 1100"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1031,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi California 1400"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "California 1400"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1032,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Daytona"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Daytona"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1033,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Griso 1200"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Griso 1200"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1034,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Le Mans"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Le Mans"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1035,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Norge 1200"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Norge 1200"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1036,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Stelvio"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Stelvio"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1037,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Stelvio 1200"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Stelvio 1200"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1038,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi Stelvio Duecento Tributo"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "Stelvio Duecento Tributo"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1039,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi V100 Mandello"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "V100 Mandello"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1040,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi V11"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "V11"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1041,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi V50"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "V50"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1042,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi V65"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "V65"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1043,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi V7"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "V7"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1044,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi V85"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "V85"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1045,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi V9 Bobber"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "V9 Bobber"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1046,
+      "original": {
+        "make": "Moto",
+        "model": "Guzzi V9 Roamer"
+      },
+      "normalized": {
+        "make": "Moto Guzzi",
+        "model": "V9 Roamer"
+      },
+      "reason": "Move the explicit Guzzi manufacturer prefix from the model column."
+    },
+    {
+      "line": 1047,
+      "original": {
+        "make": "Moto",
+        "model": "Morini Calibro 700"
+      },
+      "normalized": {
+        "make": "Moto Morini",
+        "model": "Calibro 700"
+      },
+      "reason": "Move the explicit Morini manufacturer prefix from the model column."
+    },
+    {
+      "line": 1048,
+      "original": {
+        "make": "Moto",
+        "model": "Morini X-Cape 1200"
+      },
+      "normalized": {
+        "make": "Moto Morini",
+        "model": "X-Cape 1200"
+      },
+      "reason": "Move the explicit Morini manufacturer prefix from the model column."
+    },
+    {
+      "line": 1049,
+      "original": {
+        "make": "Moto",
+        "model": "Morini X-Cape 650"
+      },
+      "normalized": {
+        "make": "Moto Morini",
+        "model": "X-Cape 650"
+      },
+      "reason": "Move the explicit Morini manufacturer prefix from the model column."
+    },
+    {
+      "line": 1050,
+      "original": {
+        "make": "Moto",
+        "model": "Morini X-Cape 700"
+      },
+      "normalized": {
+        "make": "Moto Morini",
+        "model": "X-Cape 700"
+      },
+      "reason": "Move the explicit Morini manufacturer prefix from the model column."
+    },
+    {
+      "line": 1198,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GP 125"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GP 125"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1199,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GP 200"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GP 200"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1200,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GP 300"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GP 300"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1201,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GP 350"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GP 350"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1202,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GP 350 Sidecar"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GP 350 Sidecar"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1203,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GT 125"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GT 125"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1204,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GT 200"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GT 200"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1205,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GT1 125 LC"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GT1 125 LC"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1206,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy GT2 125"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "GT2 125"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1207,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy JPS 125"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "JPS 125"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1208,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy JPS 350"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "JPS 350"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1209,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy TG 125"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "TG 125"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1210,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy TG 300"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "TG 300"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1211,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy TG 350"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "TG 350"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1212,
+      "original": {
+        "make": "Royal",
+        "model": "Alloy TG 350 Sidecar"
+      },
+      "normalized": {
+        "make": "Royal Alloy",
+        "model": "TG 350 Sidecar"
+      },
+      "reason": "Move the explicit Alloy manufacturer prefix from the model column."
+    },
+    {
+      "line": 1213,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Bear 650"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Bear 650"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1214,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Bullet"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Bullet"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1215,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Bullet 350"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Bullet 350"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1216,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Bullet 500"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Bullet 500"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1217,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Bullet 650"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Bullet 650"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1218,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Classic 350"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Classic 350"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1219,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Classic 500 EFI"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Classic 500 EFI"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1220,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Classic 650"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Classic 650"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1221,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Classic Chrome"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Classic Chrome"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1222,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Clipper 250"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Clipper 250"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1223,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Continental GT 535"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Continental GT 535"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1224,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Continental GT 650"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Continental GT 650"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1225,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Crusader"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Crusader"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1226,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Goan Classic 350"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Goan Classic 350"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1227,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Guerrilla 450"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Guerrilla 450"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1228,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield HNTR 350"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "HNTR 350"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1229,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Himalayan 411"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Himalayan 411"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1230,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Himalayan 450"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Himalayan 450"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1231,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Hunter 350"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Hunter 350"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1232,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Interceptor 650"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Interceptor 650"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1233,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Meteor 350"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Meteor 350"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1234,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Scram 411"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Scram 411"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1235,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Shotgun 650"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Shotgun 650"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1236,
+      "original": {
+        "make": "Royal",
+        "model": "Enfield Super Meteor 650"
+      },
+      "normalized": {
+        "make": "Royal Enfield",
+        "model": "Super Meteor 650"
+      },
+      "reason": "Move the explicit Enfield manufacturer prefix from the model column."
+    },
+    {
+      "line": 1309,
+      "original": {
+        "make": "Super",
+        "model": "Soco TC Max"
+      },
+      "normalized": {
+        "make": "Super Soco",
+        "model": "TC Max"
+      },
+      "reason": "Move the explicit Soco manufacturer prefix from the model column."
+    },
+    {
+      "line": 1421,
+      "original": {
+        "make": "Taiwan",
+        "model": "Golden Bee 303R"
+      },
+      "normalized": {
+        "make": "Taiwan Golden Bee",
+        "model": "303R"
+      },
+      "reason": "Move the explicit Golden Bee manufacturer prefix from the model column."
+    },
+    {
+      "line": 1560,
+      "original": {
+        "make": "WK",
+        "model": "Bikes GT-Max 50"
+      },
+      "normalized": {
+        "make": "WK Bikes",
+        "model": "GT-Max 50"
+      },
+      "reason": "Move the explicit Bikes manufacturer prefix from the model column."
+    }
+  ],
+  "exclusions": [
+    {
+      "line": 358,
+      "make": "GS",
+      "model": "Adventure",
+      "reason": "Manufacturer/model fragment: the supplied pair does not identify a make or complete model reliably."
+    },
+    {
+      "line": 380,
+      "make": "Gold",
+      "model": "Wing",
+      "reason": "Manufacturer/model fragment: do not infer Honda or a particular Gold Wing model."
+    },
+    {
+      "line": 381,
+      "make": "Golden",
+      "model": "Lion EV 3000",
+      "reason": "Ambiguous manufacturer split: retain for owner review rather than guessing Golden Lion."
+    },
+    {
+      "line": 1280,
+      "make": "Scutum",
+      "model": "SEAT MO eScooter 125",
+      "reason": "Unresolved cross-brand pair: do not reassign the supplied Scutum make to SEAT or Silence."
+    },
+    {
+      "line": 1306,
+      "make": "Super",
+      "model": "Adventure R",
+      "reason": "Manufacturer/model fragment: do not infer KTM or an engine/model variant."
+    },
+    {
+      "line": 1307,
+      "make": "Super",
+      "model": "Adventure S",
+      "reason": "Manufacturer/model fragment: do not infer KTM or an engine/model variant."
+    },
+    {
+      "line": 1308,
+      "make": "Super",
+      "model": "Duke R",
+      "reason": "Manufacturer/model fragment: do not infer KTM or an engine/model variant."
+    }
+  ],
+  "duplicates": [
+    {
+      "line": 1232,
+      "make": "Royal Enfield",
+      "model": "Interceptor 650",
+      "keptLine": 1,
+      "reason": "Duplicate normalized make/model pair; preserve one selectable option."
+    }
+  ],
+  "makes": [
+    {
+      "name": "AJS",
+      "models": [
+        "ADV-S 125",
+        "Barletta 50",
+        "Barletta 125",
+        "Bilston 125",
+        "Cadwell 125",
+        "Digita",
+        "Firefox 50",
+        "Firefox 125",
+        "Highway Star",
+        "JFT-125",
+        "JS 125-X",
+        "Modena 125",
+        "Sedona 250",
+        "Tempest Roadster",
+        "Tempest Scrambler"
+      ]
+    },
+    {
+      "name": "Aprilia",
+      "models": [
+        "Caponord 1000",
+        "Caponord 1200",
+        "Dorsoduro 750",
+        "Dorsoduro 900",
+        "Futura",
+        "Habana",
+        "Mana 850",
+        "Mojito 125",
+        "Pegaso 650",
+        "Pegaso Strada 660",
+        "RS 125",
+        "RS 250",
+        "RS 457",
+        "RS 660",
+        "RS4 125",
+        "RSV 1000",
+        "RSV4",
+        "RSV4 1100",
+        "RX 125",
+        "Scarabeo 125",
+        "Shiver 750",
+        "Shiver 900",
+        "SL1000 Falco",
+        "SR 50 R",
+        "SR 125",
+        "SR GT 125",
+        "SR GT 125 Replica",
+        "SR GT 125 Sport",
+        "SR GT 400",
+        "SX 125",
+        "SXR 50",
+        "SXR 125",
+        "Tuareg 660",
+        "Tuono 125",
+        "Tuono 457",
+        "Tuono 660",
+        "Tuono 1000",
+        "Tuono 1000 V4",
+        "Tuono 1100 V4"
+      ]
+    },
+    {
+      "name": "Ariel",
+      "models": [
+        "Square 4"
+      ]
+    },
+    {
+      "name": "Artisan",
+      "models": [
+        "EVC"
+      ]
+    },
+    {
+      "name": "Benda Moto",
+      "models": [
+        "CHINCHILLA 500",
+        "LFC 700",
+        "NAPOLEONBOB 500",
+        "RKV 125"
+      ]
+    },
+    {
+      "name": "Benelli",
+      "models": [
+        "49X",
+        "502C",
+        "752 S",
+        "BKX 125",
+        "BKX 125 S",
+        "BN 125",
+        "BN 302",
+        "Imperiale 400",
+        "Leoncino 125",
+        "Leoncino 500",
+        "Leoncino 500 Trail",
+        "Leoncino 800",
+        "Leoncino 800 Trail",
+        "TNT",
+        "Tornado Naked T 125",
+        "Tornado TRE 900",
+        "TRK 502",
+        "TRK 502 X",
+        "TRK 702",
+        "TRK 702 X"
+      ]
+    },
+    {
+      "name": "Bluroc Motorcycles",
+      "models": [
+        "Heritage 125",
+        "Hero 50",
+        "Hero 125",
+        "Legend 125",
+        "Spirit 125"
+      ]
+    },
+    {
+      "name": "BMW",
+      "models": [
+        "C 400 GT",
+        "C 400 X",
+        "C 650",
+        "C Evolution",
+        "C1",
+        "CE 02",
+        "CE 02 AM",
+        "CE 04",
+        "F 450 GS",
+        "F 650",
+        "F 700 GS",
+        "F 750 GS",
+        "F 800 GS",
+        "F 800 GS Adventure",
+        "F 800 GT",
+        "F 800 R",
+        "F 800 S",
+        "F 800 ST",
+        "F 850 GS",
+        "F 850 GS Adventure",
+        "F 900",
+        "F 900 GS",
+        "F 900 GS Adventure",
+        "F 900 R",
+        "F 900 XR",
+        "G 310 GS",
+        "G 310 R",
+        "G 450",
+        "G 650 GS",
+        "HP2 Megamoto",
+        "HP2 Sport",
+        "HP4",
+        "K 1",
+        "K 75",
+        "K 100",
+        "K 1100",
+        "K 1200",
+        "K 1200 GT",
+        "K 1200 LT",
+        "K 1200 R",
+        "K 1200 RS",
+        "K 1200 S",
+        "K 1300 GT",
+        "K 1300 R",
+        "K 1300 S",
+        "K 1600 B",
+        "K 1600 B Grand America",
+        "K 1600 GT",
+        "K 1600 GTL",
+        "M 1000 R",
+        "M 1000 XR",
+        "R 12",
+        "R 12 G/S",
+        "R 12 nineT",
+        "R 12 S",
+        "R 18",
+        "R 18 B",
+        "R 18 Classic",
+        "R 18 Roctane",
+        "R 18 Transcontinental",
+        "R 80",
+        "R 100",
+        "R 850",
+        "R 1100",
+        "R 1150",
+        "R 1150 GS",
+        "R 1200 GS",
+        "R 1200 GS Adventure",
+        "R 1200 R",
+        "R 1200 RS",
+        "R 1200 RT",
+        "R 1250 GS",
+        "R 1250 GS Adventure",
+        "R 1250 R",
+        "R 1250 RS",
+        "R 1250 RT",
+        "R 1300 GS",
+        "R 1300 GS Adventure",
+        "R 1300 R",
+        "R 1300 RS",
+        "R nineT",
+        "R nineT Pure",
+        "R nineT Racer",
+        "R nineT Scrambler",
+        "R nineT Sport",
+        "R nineT Urban G/S",
+        "R1200C",
+        "R1200CL",
+        "S 1000 R",
+        "S 1000 RR",
+        "S 1000 XR"
+      ]
+    },
+    {
+      "name": "BSA",
+      "models": [
+        "175",
+        "A7",
+        "A10",
+        "A50",
+        "Bantam 350",
+        "Gold Star",
+        "Lightening",
+        "Scrambler"
+      ]
+    },
+    {
+      "name": "Bullit",
+      "models": [
+        "Bluroc 125",
+        "Hero 250",
+        "Spirit 125"
+      ]
+    },
+    {
+      "name": "Can-Am",
+      "models": [
+        "Ryker 900 ACE",
+        "Spyder F3",
+        "Spyder RS",
+        "Spyder RT Limited"
+      ]
+    },
+    {
+      "name": "CCM",
+      "models": [
+        "604 E",
+        "644",
+        "Bobber",
+        "Classic Tracker",
+        "GP 450 Adventure",
+        "Infinite Maverick",
+        "Maverick",
+        "RAF 100",
+        "Scrambler",
+        "Spitfire",
+        "Spitfire Bobber",
+        "Spitfire Cafe Racer",
+        "Street Moto",
+        "Street Tracker",
+        "Tracker",
+        "Ultimate Roadster"
+      ]
+    },
+    {
+      "name": "CFMOTO",
+      "models": [
+        "125NK",
+        "250NK",
+        "300CL-X",
+        "300NK",
+        "300SR",
+        "450CL-C",
+        "450MT",
+        "450NK",
+        "450SR",
+        "450SR Sport",
+        "650MT",
+        "650NK",
+        "675NK",
+        "675SR-R",
+        "700CL-X Adventure",
+        "700CL-X Heritage",
+        "700CL-X Sport",
+        "700MT",
+        "800MT Explore Edition",
+        "800MT Sport",
+        "800MT Touring",
+        "800MT-X",
+        "800NK",
+        "800NK Advanced",
+        "800NK Sport",
+        "1000MT-X",
+        "CFORCE 520 EPS",
+        "CFORCE 1000 Overland"
+      ]
+    },
+    {
+      "name": "Ducati",
+      "models": [
+        "748",
+        "749",
+        "749S",
+        "848",
+        "851",
+        "888",
+        "899 Panigale",
+        "900",
+        "916",
+        "959 Panigale",
+        "996",
+        "998",
+        "999",
+        "1000",
+        "1098",
+        "1198",
+        "1198S",
+        "1198SP",
+        "1199 Panigale",
+        "1299 Panigale",
+        "1299 Superleggera",
+        "DesertX",
+        "DesertX V2",
+        "Desmo450 MX",
+        "Diavel",
+        "Diavel 1260",
+        "Diavel V4",
+        "GT1000",
+        "Hypermotard 698",
+        "Hypermotard 821",
+        "Hypermotard 939",
+        "Hypermotard 950",
+        "Hypermotard 1100",
+        "Hypermotard V2",
+        "Hyperstrada 821",
+        "Monster 600",
+        "Monster 620",
+        "Monster 695",
+        "Monster 696",
+        "Monster 796",
+        "Monster 797",
+        "Monster 800",
+        "Monster 821",
+        "Monster 900",
+        "Monster 937",
+        "Monster 1000",
+        "Monster 1100",
+        "Monster 1200",
+        "Monster V2",
+        "Multistrada 620",
+        "Multistrada 950",
+        "Multistrada 1000",
+        "Multistrada 1200",
+        "Multistrada 1260",
+        "Multistrada Unspecified",
+        "Multistrada V2",
+        "Multistrada V4",
+        "Panigale R",
+        "Panigale V2",
+        "Panigale V2S",
+        "Panigale V4",
+        "Panigale V4 Speciale",
+        "Panigale V4R",
+        "Panigale V4S",
+        "Scrambler 400",
+        "Scrambler 800",
+        "Scrambler 1100",
+        "Scrambler Desert Sled",
+        "Sport Classic",
+        "ST2",
+        "ST3",
+        "ST4",
+        "ST4S",
+        "Streetfighter 848",
+        "Streetfighter 1100",
+        "Streetfighter V2",
+        "Streetfighter V2S",
+        "Streetfighter V4",
+        "Streetfighter V4 SP",
+        "Streetfighter V4 SP2",
+        "Streetfighter V4S",
+        "Supersport",
+        "Supersport 950",
+        "Supersport 950 S",
+        "Supersport S",
+        "XDiavel"
+      ]
+    },
+    {
+      "name": "Energica",
+      "models": [
+        "Ego"
+      ]
+    },
+    {
+      "name": "Fantic Motor",
+      "models": [
+        "125 M Performance",
+        "200 Series",
+        "250",
+        "Caballero Deluxe 125",
+        "Caballero Deluxe 500",
+        "Caballero Explorer",
+        "Caballero Flat Track 125",
+        "Caballero Flat Track 500",
+        "Caballero Rally 125",
+        "Caballero Rally 500",
+        "Caballero Scrambler 125",
+        "Caballero Scrambler 500",
+        "Caballero Scrambler 700",
+        "Enduro Casa",
+        "Motard",
+        "Stealth 125",
+        "Stealth 500",
+        "TL 250 E",
+        "XE 300",
+        "XEF 125 Performance",
+        "XEF 250 Enduro Trail",
+        "XM 50 Competition",
+        "XM 50 Performance",
+        "XMF 125 Performance",
+        "XX 250"
+      ]
+    },
+    {
+      "name": "FB Mondial",
+      "models": [
+        "Flat Track 125",
+        "Hipster 125",
+        "Hipster 300",
+        "Imola 125",
+        "Pagani 1948",
+        "Piega 125",
+        "SMX Enduro",
+        "SMX Motard"
+      ]
+    },
+    {
+      "name": "Firefly Motorcycles",
+      "models": [
+        "Bonita"
+      ]
+    },
+    {
+      "name": "Gas Gas",
+      "models": [
+        "EC 250",
+        "EC 250F",
+        "EC 300",
+        "EC 350F",
+        "ES 700",
+        "MC 50",
+        "MC 85",
+        "MC 125",
+        "MC 250",
+        "MC-E 2",
+        "MC-E 3",
+        "SM 700",
+        "TX 125",
+        "TXT 250",
+        "TXT 300",
+        "TXT GP 300",
+        "TXT Racing 250",
+        "TXT Racing 300"
+      ]
+    },
+    {
+      "name": "Ghezzi-Brian",
+      "models": [
+        "Supertwin 1100"
+      ]
+    },
+    {
+      "name": "Gilera",
+      "models": [
+        "DNA",
+        "Nexus 500"
+      ]
+    },
+    {
+      "name": "Gowow",
+      "models": [
+        "ORI E-VOLT"
+      ]
+    },
+    {
+      "name": "Hanway",
+      "models": [
+        "NK 125 Furious"
+      ]
+    },
+    {
+      "name": "Harley-Davidson",
+      "models": [
+        "CVO",
+        "CVO Screamin Eagle Fat Boy",
+        "Dyna",
+        "LiveWire",
+        "Pan America",
+        "Shovelhead",
+        "Softail",
+        "Softail Heritage 1450",
+        "Sportster",
+        "Street",
+        "Touring",
+        "Trike",
+        "V-Rod"
+      ]
+    },
+    {
+      "name": "Herald Motor Co",
+      "models": [
+        "Brat 125",
+        "Brat 250",
+        "Classic 250",
+        "Classic 400",
+        "Scrambler 125",
+        "Street Classic",
+        "XF 125"
+      ]
+    },
+    {
+      "name": "Hero",
+      "models": [
+        "Hunk 440",
+        "Xpulse 200 4V",
+        "XPulse 200 PRO"
+      ]
+    },
+    {
+      "name": "Honda",
+      "models": [
+        "@125",
+        "ADV 350",
+        "ANC 125",
+        "ANF 125 Innova",
+        "Annova",
+        "Benly 50",
+        "C50",
+        "C70",
+        "C90",
+        "C110",
+        "CA125 Rebel",
+        "CB50",
+        "CB125",
+        "CB125F",
+        "CB125R",
+        "CB200",
+        "CB250",
+        "CB300R",
+        "CB350",
+        "CB400",
+        "CB500",
+        "CB500 Hornet",
+        "CB500F",
+        "CB500X",
+        "CB600F Hornet",
+        "CB650",
+        "CB650F",
+        "CB650R",
+        "CB750",
+        "CB750 F1 Sport",
+        "CB750 Hornet",
+        "CB900F Hornet",
+        "CB1000",
+        "CB1000 Hornet",
+        "CB1000F",
+        "CB1000GT",
+        "CB1000R",
+        "CB1100",
+        "CB1100 EX",
+        "CB1100RS",
+        "CB1300",
+        "CBF125M",
+        "CBF250",
+        "CBF300",
+        "CBF500",
+        "CBF600S",
+        "CBF1000",
+        "CBR125R",
+        "CBR250R",
+        "CBR300R",
+        "CBR500R",
+        "CBR600F",
+        "CBR600RR",
+        "CBR650F",
+        "CBR650R",
+        "CBR900RR Fireblade",
+        "CBR1000F",
+        "CBR1000RR Fireblade",
+        "CBR1000RR Fireblade SP",
+        "CBR1000RR-R Fireblade",
+        "CBR1000RR-R Fireblade SP",
+        "CBR1100XX Super Blackbird",
+        "CBX",
+        "CD50",
+        "CD90",
+        "CD200",
+        "CF70C",
+        "CG125",
+        "Chaly CF70",
+        "CL300",
+        "CL500",
+        "CM125",
+        "CMX250",
+        "CMX500 Rebel",
+        "CMX1100 Rebel",
+        "CMX1100T Rebel",
+        "CR250R",
+        "Crea Scoopy",
+        "CRF50",
+        "CRF50F",
+        "CRF110F",
+        "CRF125F",
+        "CRF150R",
+        "CRF150RB",
+        "CRF250 Rally",
+        "CRF250L",
+        "CRF250M",
+        "CRF250R",
+        "CRF250RX",
+        "CRF300 Rally",
+        "CRF300L",
+        "CRF450",
+        "CRF450R",
+        "CRF450RX",
+        "CRF450X",
+        "CRF1000L Africa Twin",
+        "CRF1100L Africa Twin",
+        "CRF1100L Africa Twin Adventure Sports",
+        "CRM250",
+        "CT125 Hunter Cub",
+        "CTX1300",
+        "CUV e",
+        "CX500",
+        "DAX 125",
+        "DN-01",
+        "Dream 50",
+        "EM1 e:",
+        "F6C",
+        "Fes 125 S-Wing",
+        "FES250",
+        "FJS 600 Silver Wing",
+        "FMX650",
+        "Forza 125",
+        "Forza 300",
+        "Forza 350",
+        "Forza 750",
+        "FTR",
+        "GB350S",
+        "GB500",
+        "GL1000 Goldwing",
+        "GL1200 Goldwing",
+        "GL1500 Goldwing",
+        "GL1800 Gold Wing",
+        "Gyro Canopy",
+        "Lead",
+        "Little Cub",
+        "MD50",
+        "Monkey",
+        "Monkey Z50",
+        "Montesa Cota 4RT 260",
+        "Montesa Cota 300",
+        "MSX125",
+        "MTX200",
+        "Navi Camo",
+        "NC50 Express",
+        "NC700D Integra",
+        "NC700S",
+        "NC700X",
+        "NC750D",
+        "NC750J",
+        "NC750S",
+        "NC750X",
+        "NSF250",
+        "NSR250",
+        "NT650V Deauville",
+        "NT700V Deauville",
+        "NT1100",
+        "NTV600 Revere",
+        "NX500",
+        "PCX125",
+        "Pes 125",
+        "PS250",
+        "Quad",
+        "RC30",
+        "RVF400",
+        "S90",
+        "SCV100",
+        "SFX",
+        "SGX",
+        "SH Mode 125",
+        "SH125i",
+        "SH300i",
+        "SH350i",
+        "Shadow VT1300",
+        "SLR650",
+        "Spacy 125",
+        "ST70",
+        "ST1100 Pan European",
+        "ST1300 Pan European",
+        "Super Cub C125",
+        "TLM260",
+        "Valkyrie",
+        "VF500",
+        "VF750",
+        "VF1000",
+        "VFR400",
+        "VFR750",
+        "VFR800",
+        "VFR800X Crossrunner",
+        "VFR1200F",
+        "VFR1200X Crosstourer",
+        "Vision 50",
+        "Vision 110",
+        "VT125 Shadow",
+        "VT250",
+        "VT400",
+        "VT600",
+        "VT700",
+        "VT750",
+        "VT1100",
+        "VT1300",
+        "VTR 250",
+        "VTR 1000",
+        "VTR 1000 Firestorm",
+        "VTX1300",
+        "VTX1300C",
+        "VTX1800",
+        "Wave",
+        "WN7",
+        "X-ADV",
+        "X4",
+        "X11",
+        "XE75",
+        "XL125 V Varadero",
+        "XL350",
+        "XL650 Transalp",
+        "XL700 V Transalp",
+        "XL750 Transalp",
+        "XL1000 V Varadero",
+        "XLR250",
+        "XR125L",
+        "XR650R",
+        "XRV750 Africa Twin",
+        "Zoomer 50"
+      ]
+    },
+    {
+      "name": "Horwin",
+      "models": [
+        "CR6",
+        "EK1 Extended Range",
+        "EK3",
+        "EK3 DS",
+        "SK3"
+      ]
+    },
+    {
+      "name": "Husqvarna",
+      "models": [
+        "50",
+        "125",
+        "701 Enduro",
+        "701 Supermoto",
+        "CR500",
+        "EE 2",
+        "FC 450",
+        "FE 250",
+        "FE 250 Heritage",
+        "FE 350",
+        "FE 450",
+        "FE 501",
+        "Norden 901",
+        "Norden 901 Expedition",
+        "Nuda 900",
+        "SM",
+        "SMR 511",
+        "Svartpilen 125",
+        "Svartpilen 401",
+        "Svartpilen 701",
+        "Svartpilen 801",
+        "TC 65",
+        "TC 85",
+        "TC 125",
+        "TC 250",
+        "TC 300",
+        "TE 125",
+        "TE 150",
+        "TE 250",
+        "TE 300 Pro",
+        "TR650",
+        "Vitpilen 125",
+        "Vitpilen 401",
+        "Vitpilen 701",
+        "Vitpilen 801"
+      ]
+    },
+    {
+      "name": "Hyosung",
+      "models": [
+        "GD250",
+        "GT650",
+        "GT650P Comet",
+        "GV125",
+        "GV250",
+        "GV300",
+        "GV650"
+      ]
+    },
+    {
+      "name": "Indian",
+      "models": [
+        "101 Scout",
+        "Chief",
+        "Chief Bobber Dark Horse",
+        "Chief Classic",
+        "Chief Dark Horse",
+        "Chieftain",
+        "Chieftain Limited",
+        "Dark Horse",
+        "FTR",
+        "FTR R Carbon",
+        "FTR Rally",
+        "FTR Sport",
+        "FTR1200",
+        "Roadmaster",
+        "Scout",
+        "Scout Bobber",
+        "Scout Bobber Sixty",
+        "Scout Bobber Twenty",
+        "Scout Classic",
+        "Scout Icon",
+        "Scout Rogue",
+        "Scout Sixty",
+        "Scout Sixty Bobber",
+        "Scout Sixty Classic",
+        "Sport Chief",
+        "Sport Scout",
+        "Sport Scout RT",
+        "Springfield",
+        "Springfield Dark Horse",
+        "Super Chief",
+        "Super Scout"
+      ]
+    },
+    {
+      "name": "Italjet",
+      "models": [
+        "Dragster 125",
+        "Dragster 180",
+        "Dragster 200"
+      ]
+    },
+    {
+      "name": "James",
+      "models": [
+        "Cadet"
+      ]
+    },
+    {
+      "name": "Jawa",
+      "models": [
+        "350 OHC"
+      ]
+    },
+    {
+      "name": "Kawasaki",
+      "models": [
+        "1400GTR",
+        "AR80",
+        "Bushwacker 175",
+        "Eliminator 125",
+        "Eliminator 250",
+        "Eliminator 500",
+        "EN500",
+        "ER-5",
+        "ER-6F",
+        "ER-6N",
+        "GPX",
+        "GPX600R",
+        "GPZ500S",
+        "GPZ900",
+        "GPZ1100",
+        "GT550",
+        "J125",
+        "J300",
+        "KE",
+        "KFX",
+        "KH",
+        "KLE250",
+        "KLE500",
+        "KLR",
+        "KLX 110",
+        "KLX 125",
+        "KLX 140R",
+        "KLX 250",
+        "KLX 450",
+        "KR-1S 250",
+        "KR250",
+        "KX65",
+        "KX80",
+        "KX85",
+        "KX250",
+        "KX450",
+        "KX450F",
+        "KZ",
+        "LTD",
+        "Ninja 7 Hybrid",
+        "Ninja 125",
+        "Ninja 250",
+        "Ninja 250R",
+        "Ninja 250SL",
+        "Ninja 300",
+        "Ninja 400",
+        "Ninja 500",
+        "Ninja 650",
+        "Ninja 1000SX",
+        "Ninja 1100 SX",
+        "Ninja 1100SX",
+        "Ninja H2",
+        "Ninja H2 SX",
+        "Ninja ZX-4RR",
+        "Ninja ZX-6R",
+        "Ninja ZX-10R",
+        "Ninja ZX-10RR",
+        "S2 Mach II",
+        "S3 Mach II",
+        "SR650",
+        "Versys 650",
+        "Versys 1000",
+        "Versys 1100",
+        "Versys-X 300",
+        "VN800",
+        "VN1500",
+        "VN1600",
+        "VN2000",
+        "Vulcan 900",
+        "Vulcan 1700",
+        "Vulcan S 650",
+        "Vulcan S Café",
+        "W230",
+        "W650",
+        "W800",
+        "Z e-1",
+        "Z H2",
+        "Z1",
+        "Z7 Hybrid",
+        "Z125",
+        "Z250 SL",
+        "Z300",
+        "Z400",
+        "Z500",
+        "Z650",
+        "Z650 RS",
+        "Z650 S",
+        "Z750",
+        "Z750R",
+        "Z750S",
+        "Z800",
+        "Z900",
+        "Z900 Performance",
+        "Z900 RS",
+        "Z900 RS Café",
+        "Z900 RS SE",
+        "Z1000",
+        "Z1000 SX",
+        "Z1000R",
+        "Z1100",
+        "Zephyr 550",
+        "Zephyr 750",
+        "ZR-7",
+        "ZRX1100",
+        "ZRX1200",
+        "ZX-4",
+        "ZX-7R",
+        "ZX-9R",
+        "ZX-10",
+        "ZX-12R",
+        "ZXR750",
+        "ZZR400",
+        "ZZR600",
+        "ZZR1100",
+        "ZZR1200",
+        "ZZR1400"
+      ]
+    },
+    {
+      "name": "Keeway",
+      "models": [
+        "Blueshark 45",
+        "Blueshark 80",
+        "E-Zi Mini",
+        "Fact 50",
+        "Fact X 50",
+        "Fact X 125",
+        "K-Light 125",
+        "Logik 125",
+        "RK 125",
+        "RKF 125",
+        "RKR 125",
+        "RKS 125",
+        "RKS 125 Sport",
+        "RKV 125",
+        "RKV 125 C",
+        "Superlight 125",
+        "V-Cruise 125",
+        "V-Cruise 302 C",
+        "V302",
+        "V302C",
+        "Versilia 125",
+        "X-Light 125",
+        "XDV 125 Evo Pro"
+      ]
+    },
+    {
+      "name": "Kove",
+      "models": [
+        "450 Rally",
+        "510X"
+      ]
+    },
+    {
+      "name": "KTM",
+      "models": [
+        "50 SX",
+        "65 SX",
+        "85",
+        "85 SX",
+        "125",
+        "125 Duke",
+        "125 Enduro R",
+        "125 EXC",
+        "125 SMC R",
+        "125 SX",
+        "125 XC-W",
+        "150 SX",
+        "200 Duke",
+        "250 EXC",
+        "250 EXC-F",
+        "250 SX",
+        "250 SX-F",
+        "250 XC-W",
+        "300 EXC",
+        "300 SX",
+        "350 EXC-F",
+        "350 SX-F",
+        "350 XC-F",
+        "390 Adventure",
+        "390 Adventure R",
+        "390 Adventure X",
+        "390 Duke",
+        "390 Enduro R",
+        "390 SMC R",
+        "450 EXC",
+        "450 EXC-F",
+        "450 SX-F",
+        "500 EXC",
+        "500 EXC-F",
+        "620 Duke",
+        "640 Duke",
+        "690",
+        "690 Duke",
+        "690 ENDURO R",
+        "690 SMC R",
+        "790 Adventure",
+        "790 Duke",
+        "890 Adventure",
+        "890 Duke",
+        "890 SMT",
+        "950",
+        "950 Adventure",
+        "990 Adventure",
+        "990 Duke",
+        "990 Duke R",
+        "990 RC R",
+        "990 SMT",
+        "990 Super Duke",
+        "990 Supermoto",
+        "1050 Adventure",
+        "1090 Adventure",
+        "1190 Adventure",
+        "1290 Super Adventure",
+        "1290 Super Adventure R",
+        "1290 Super Adventure S",
+        "1290 Super Duke GT",
+        "1290 Super Duke R",
+        "1390 Super Adventure R",
+        "1390 Super Duke R",
+        "Freeride E XC",
+        "RC 8",
+        "RC 125",
+        "RC 390",
+        "SX-E 2",
+        "SX-E 3",
+        "SX-E 5"
+      ]
+    },
+    {
+      "name": "Kymco",
+      "models": [
+        "Agility 50",
+        "Agility City 125",
+        "AK550",
+        "CV3",
+        "DTX 360 125",
+        "DTX 360 320",
+        "Micare",
+        "Skytown 125",
+        "Super 8 R",
+        "Visar 125",
+        "VSR 125i",
+        "X-Town 125",
+        "X-Town 125i"
+      ]
+    },
+    {
+      "name": "Lambretta",
+      "models": [
+        "G 350",
+        "G 350 Series II",
+        "GP150",
+        "GP200",
+        "LD",
+        "Li",
+        "V50",
+        "V125",
+        "V125 Special",
+        "V200",
+        "V200 Special",
+        "X 125",
+        "X 300"
+      ]
+    },
+    {
+      "name": "Laverda",
+      "models": [
+        "650"
+      ]
+    },
+    {
+      "name": "Lexmoto",
+      "models": [
+        "Adrenaline 125",
+        "Apollo 125",
+        "Aspire TD 50 Q-2",
+        "Assault 125",
+        "Aura 125",
+        "Aura 300",
+        "Carrera 125",
+        "D2",
+        "Detroit 125",
+        "Diablo 50",
+        "Diablo 125",
+        "E-Lex 1500W",
+        "Echo 50",
+        "Isca 125",
+        "L5",
+        "LS-Z 125",
+        "LX06",
+        "LX08",
+        "LXR 125",
+        "LXR 380",
+        "LXS 125",
+        "Michigan 125",
+        "Milano 125",
+        "Monza 125",
+        "Nexus 125",
+        "OCR 125",
+        "Pinoeer 500X",
+        "R66",
+        "R66+",
+        "R66S",
+        "RSS 125",
+        "RT1 125",
+        "RX1 125",
+        "RX2 125",
+        "Scrambler 125",
+        "Tempest 125",
+        "Tempest GT 125",
+        "Vendetta 250",
+        "Venom 125",
+        "Vienna 125",
+        "XDV 125",
+        "XDV 300",
+        "Yadea G5 2300W",
+        "ZSB 125",
+        "ZSX-F 125",
+        "ZSX-R 125"
+      ]
+    },
+    {
+      "name": "LiveWire",
+      "models": [
+        "One"
+      ]
+    },
+    {
+      "name": "Maeving",
+      "models": [
+        "RM1",
+        "RM1S"
+      ]
+    },
+    {
+      "name": "Mash Motorcycles",
+      "models": [
+        "Black Seven 125",
+        "Cafe Racer 125",
+        "Dirtstar Scrambler",
+        "Fifty",
+        "Seventy 125",
+        "Two Fifty 250",
+        "X-Ride 50"
+      ]
+    },
+    {
+      "name": "Matchless",
+      "models": [
+        "G80"
+      ]
+    },
+    {
+      "name": "MGB",
+      "models": [
+        "AMAX 125",
+        "ATX 125",
+        "Coral 125",
+        "Cruise 125",
+        "G1",
+        "Trieste 125"
+      ]
+    },
+    {
+      "name": "Morbidelli",
+      "models": [
+        "C1002V",
+        "F125"
+      ]
+    },
+    {
+      "name": "Moto Guzzi",
+      "models": [
+        "Breva",
+        "Breva 750",
+        "Breva 1200",
+        "California 1100",
+        "California 1400",
+        "Daytona",
+        "Griso 1200",
+        "Le Mans",
+        "Norge 1200",
+        "Stelvio",
+        "Stelvio 1200",
+        "Stelvio Duecento Tributo",
+        "V7",
+        "V9 Bobber",
+        "V9 Roamer",
+        "V11",
+        "V50",
+        "V65",
+        "V85",
+        "V100 Mandello"
+      ]
+    },
+    {
+      "name": "Moto Morini",
+      "models": [
+        "Calibro 700",
+        "X-Cape 650",
+        "X-Cape 700",
+        "X-Cape 1200"
+      ]
+    },
+    {
+      "name": "Motorini",
+      "models": [
+        "SMR 125"
+      ]
+    },
+    {
+      "name": "Mutt",
+      "models": [
+        "Akita 125",
+        "DRK-01 125",
+        "DRK-01 250",
+        "Fat Sabbath 125",
+        "FSR 125",
+        "FSR 250",
+        "GT-SR 125",
+        "GT-SS 125",
+        "GT-SS 250",
+        "Hilts 125",
+        "Mastiff 125",
+        "Mongrel 125",
+        "Mongrel 250",
+        "Mushman 125",
+        "Mushman 250",
+        "Razorback 125",
+        "Razorback 250",
+        "RS",
+        "RS-13 125",
+        "RS-13 250",
+        "Sabbath 250",
+        "Stravaig 125",
+        "Stravaig 401"
+      ]
+    },
+    {
+      "name": "MV Agusta",
+      "models": [
+        "350 GT",
+        "750",
+        "Brutale 800",
+        "Brutale 920",
+        "Brutale 990R",
+        "Brutale 1000",
+        "Brutale 1090",
+        "Dragster",
+        "Enduro Veloce",
+        "F3 675",
+        "F3 Competizione",
+        "F3 R",
+        "F3 RR",
+        "F4 750",
+        "F4 1000",
+        "Rivale 800",
+        "Rush 1000",
+        "Superveloce 800",
+        "Turismo Veloce"
+      ]
+    },
+    {
+      "name": "Naxeon",
+      "models": [
+        "NX7500S"
+      ]
+    },
+    {
+      "name": "Neco",
+      "models": [
+        "Alexone 125",
+        "Lola 50",
+        "Mojito 50",
+        "NC-50",
+        "One",
+        "One SX"
+      ]
+    },
+    {
+      "name": "NIU",
+      "models": [
+        "MQi GT",
+        "MQi GT Evo",
+        "NQi GT Sport",
+        "NQi GTS Cargo Extended Range",
+        "NQi GTS Pro",
+        "NQi GTS Standard Range"
+      ]
+    },
+    {
+      "name": "Norton",
+      "models": [
+        "Commando 961"
+      ]
+    },
+    {
+      "name": "Orion",
+      "models": [
+        "Mikro 70"
+      ]
+    },
+    {
+      "name": "OSET",
+      "models": [
+        "12.5",
+        "16.0",
+        "TXP-20",
+        "TXP-24"
+      ]
+    },
+    {
+      "name": "Peugeot",
+      "models": [
+        "Belville 200",
+        "Django 125",
+        "Django 150",
+        "e-Ludix",
+        "Kisbee 50",
+        "Ludix",
+        "Metropolis",
+        "PM-01 125",
+        "Pulsion",
+        "Satelis 250",
+        "Satelis 300",
+        "Speedfight 50",
+        "Speedfight 125",
+        "Streetzone 50",
+        "Tweet 50",
+        "Tweet 125",
+        "Vox 110",
+        "XP400"
+      ]
+    },
+    {
+      "name": "Piaggio",
+      "models": [
+        "1 Active",
+        "Ape 50",
+        "Beverly 400",
+        "Beverly S 300",
+        "Beverly S 400",
+        "Beverly ST 350",
+        "Bravo",
+        "ET2",
+        "ET4",
+        "Fly 125",
+        "Liberty 50",
+        "Liberty 125",
+        "Medley 125",
+        "MP3 300",
+        "MP3 310",
+        "MP3 350",
+        "MP3 400",
+        "MP3 500",
+        "MP3 530",
+        "MyMoover 125",
+        "P125",
+        "Piaggio 1",
+        "Skipper",
+        "Super Hexagon",
+        "Typhoon 125",
+        "Vespa 150",
+        "Vespa 946",
+        "Vespa Douglas",
+        "Vespa Elettrica 45",
+        "Vespa Elettrica 70",
+        "Vespa GT",
+        "Vespa GTS",
+        "Vespa GTS 125",
+        "Vespa GTS 150",
+        "Vespa GTS 250ie",
+        "Vespa GTS 300",
+        "Vespa GTS 310",
+        "Vespa GTV 300",
+        "Vespa GTV 310",
+        "Vespa GTV Officina 8 310",
+        "Vespa LX 50",
+        "Vespa LX 125",
+        "Vespa Primavera 50",
+        "Vespa Primavera 125",
+        "Vespa Primavera 125 Officina 8",
+        "Vespa Primavera Elettrica",
+        "Vespa PX 125",
+        "Vespa PX 150",
+        "Vespa PX 200",
+        "Vespa S 50",
+        "Vespa S 125",
+        "Vespa Sei Giorni",
+        "Vespa Sprint 50",
+        "Vespa Sprint 125",
+        "Vespa Sprint S",
+        "Vespa Sprint S 50",
+        "Vespa Sprint S 125",
+        "Vespa SXL 125",
+        "X10",
+        "X10 350",
+        "Zip 50"
+      ]
+    },
+    {
+      "name": "QJMotor",
+      "models": [
+        "COV 125 S",
+        "COV 125 X",
+        "LTS 50 S",
+        "SRK 125 R",
+        "SRK 125 S",
+        "SRK 421 RR",
+        "SRK 800 RR",
+        "SRK 921",
+        "SRK 921 RR",
+        "SRT 450 RX",
+        "SRT 600 S",
+        "SRT 900 SX",
+        "SRV 125",
+        "TRX 125"
+      ]
+    },
+    {
+      "name": "RFN",
+      "models": [
+        "Rally Pro",
+        "Thunder 140"
+      ]
+    },
+    {
+      "name": "Rieju",
+      "models": [
+        "Aventura 125",
+        "e-Tango",
+        "e-Tango MX",
+        "Marathon 125",
+        "MRT 50",
+        "MRT 50 SM",
+        "MRT 125 SM",
+        "NKD",
+        "Tango 125"
+      ]
+    },
+    {
+      "name": "Royal Alloy",
+      "models": [
+        "GP 125",
+        "GP 200",
+        "GP 300",
+        "GP 350",
+        "GP 350 Sidecar",
+        "GT 125",
+        "GT 200",
+        "GT1 125 LC",
+        "GT2 125",
+        "JPS 125",
+        "JPS 350",
+        "TG 125",
+        "TG 300",
+        "TG 350",
+        "TG 350 Sidecar"
+      ]
+    },
+    {
+      "name": "Royal Enfield",
+      "models": [
+        "Bear 650",
+        "Bullet",
+        "Bullet 350",
+        "Bullet 500",
+        "Bullet 650",
+        "Classic 350",
+        "Classic 500 EFI",
+        "Classic 650",
+        "Classic Chrome",
+        "Clipper 250",
+        "Continental GT 535",
+        "Continental GT 650",
+        "Crusader",
+        "Goan Classic 350",
+        "Guerrilla 450",
+        "Himalayan 411",
+        "Himalayan 450",
+        "HNTR 350",
+        "Hunter 350",
+        "Interceptor 650",
+        "Meteor 350",
+        "Scram 411",
+        "Shotgun 650",
+        "Super Meteor 650"
+      ]
+    },
+    {
+      "name": "Sakura",
+      "models": [
+        "EV 3000"
+      ]
+    },
+    {
+      "name": "Scomadi",
+      "models": [
+        "TL125"
+      ]
+    },
+    {
+      "name": "SFM",
+      "models": [
+        "ZZ"
+      ]
+    },
+    {
+      "name": "Silence",
+      "models": [
+        "S01 A",
+        "S02 Business +"
+      ]
+    },
+    {
+      "name": "Sinnis",
+      "models": [
+        "Akuma",
+        "Connect 125",
+        "Eagle",
+        "GPX 125",
+        "Hero",
+        "Hoodlum 125",
+        "Max",
+        "Outlaw 125",
+        "QM 250-2X",
+        "Shuttle 125",
+        "SM-R",
+        "Terrain 125",
+        "Terrain 380",
+        "Twist 50",
+        "ZN 125 T-Y"
+      ]
+    },
+    {
+      "name": "Skyteam",
+      "models": [
+        "Skymax 125",
+        "Tracker"
+      ]
+    },
+    {
+      "name": "Slam",
+      "models": [
+        "SMX 250"
+      ]
+    },
+    {
+      "name": "Sniper",
+      "models": [
+        "PRO 120"
+      ]
+    },
+    {
+      "name": "Stirling",
+      "models": [
+        "Eco M1 Electro Ride"
+      ]
+    },
+    {
+      "name": "Stomp",
+      "models": [
+        "AC/DC",
+        "E-BOX 1",
+        "E-BOX 2"
+      ]
+    },
+    {
+      "name": "Super Soco",
+      "models": [
+        "TC Max"
+      ]
+    },
+    {
+      "name": "Surron",
+      "models": [
+        "Hyper Bee 14/12",
+        "LBX road-legal L1E",
+        "Light Bee X",
+        "Ultra Bee road-legal L3E"
+      ]
+    },
+    {
+      "name": "Suzuki",
+      "models": [
+        "Address 110",
+        "Address 125",
+        "AP50",
+        "Avenis 125",
+        "Bandit 600",
+        "Bandit 650",
+        "Bandit 650S",
+        "Bandit 1200",
+        "Bandit 1250",
+        "Burgman 125",
+        "Burgman 200",
+        "Burgman 400",
+        "Burgman 650",
+        "Burgman Street 125EX",
+        "CP80",
+        "DR-Z4S",
+        "DR-Z4SM",
+        "DR-Z400",
+        "DR750",
+        "En",
+        "Gladius 650",
+        "GN125",
+        "GN250",
+        "GS500F",
+        "GS750",
+        "GS850",
+        "GS1000",
+        "GSR600",
+        "GSR750",
+        "GSX-8R",
+        "GSX-8S",
+        "GSX-8T",
+        "GSX-8TT",
+        "GSX-R125",
+        "GSX-R400",
+        "GSX-R600",
+        "GSX-R750",
+        "GSX-R1000",
+        "GSX-R1000R",
+        "GSX-R1100",
+        "GSX-S125",
+        "GSX-S750",
+        "GSX-S950",
+        "GSX-S1000",
+        "GSX-S1000 KATANA",
+        "GSX-S1000F",
+        "GSX-S1000GT",
+        "GSX-S1000GT+",
+        "GSX-S1000GX",
+        "GSX-S1000GX+",
+        "GSX250R",
+        "GSX600",
+        "GSX650F",
+        "GSX750",
+        "GSX1100",
+        "GSX1250",
+        "GSX1300 B-King",
+        "GSX1300R Hayabusa",
+        "GSX1400",
+        "GT",
+        "GT185",
+        "Inazuma 250",
+        "Intruder 125",
+        "Intruder 800",
+        "Intruder 1500",
+        "Intruder 1800",
+        "Intruder 1800 VLR",
+        "Katana 1000",
+        "Love",
+        "LS650",
+        "Marauder 125",
+        "Marauder 800",
+        "PE175",
+        "Raider",
+        "Re",
+        "RF600",
+        "RF900",
+        "RG125",
+        "RGV250",
+        "RM-Z250",
+        "RM100",
+        "RM125",
+        "RV50 Van Van",
+        "RV90 Van Van",
+        "RV125 VanVan",
+        "RV200 VanVan",
+        "SV-7GX",
+        "SV650",
+        "SV650S",
+        "SV650X",
+        "SV1000",
+        "SV1000S",
+        "T250",
+        "T350",
+        "T500",
+        "TL1000R",
+        "TL1000S",
+        "TS90",
+        "TS250",
+        "TU 250",
+        "UH",
+        "V-Strom 250",
+        "V-Strom 650",
+        "V-Strom 800",
+        "V-Strom 1000",
+        "V-Strom 1050",
+        "Wolf"
+      ]
+    },
+    {
+      "name": "SYM",
+      "models": [
+        "ADX 125",
+        "Crox 125",
+        "Cruisym 125",
+        "Cruisym 300",
+        "Fiddle 50",
+        "Fiddle 125",
+        "Fiddle II 50 S",
+        "Fiddle II 125",
+        "Fiddle III 50",
+        "Fiddle III 125",
+        "Fiddle III 200",
+        "Fugue 125",
+        "HD II 180",
+        "HD Orbit 125",
+        "Jet 4 50",
+        "Jet 4 125",
+        "Jet 4 R 50",
+        "Jet 4 RX 50",
+        "Jet 4 RX 125",
+        "Jet 14 50",
+        "Jet 14 125",
+        "Jet 14 EVO 125",
+        "Jet X 50",
+        "Jet X 125",
+        "Joymax 125i",
+        "Joymax Z 125",
+        "Joymax Z 300",
+        "Mask 50",
+        "Maxsym 400i",
+        "Maxsym 500",
+        "MMBCU 125",
+        "NHR 125",
+        "NHT 125",
+        "NHX 125",
+        "Orbit 125",
+        "Orbit III 50",
+        "ORBIT III 125",
+        "Symphony 125",
+        "Symphony SR 125",
+        "Symphony ST 200"
+      ]
+    },
+    {
+      "name": "Taiwan Golden Bee",
+      "models": [
+        "303R"
+      ]
+    },
+    {
+      "name": "Talaria",
+      "models": [
+        "Komodo",
+        "Sting",
+        "Sting R 72v PRO",
+        "Sting R off-road",
+        "X3 MX V2 Road Legal",
+        "X3 Road Legal"
+      ]
+    },
+    {
+      "name": "Thumpstar",
+      "models": [
+        "Road Ripper 125"
+      ]
+    },
+    {
+      "name": "Triumph",
+      "models": [
+        "3Ta",
+        "5T",
+        "Adventurer",
+        "Bobber",
+        "Bonneville 650 Twins",
+        "Bonneville 750 Twins",
+        "Bonneville 790",
+        "Bonneville 865",
+        "Bonneville America 865",
+        "Bonneville Bobber",
+        "Bonneville Newchurch",
+        "Bonneville Speedmaster",
+        "Bonneville Speedmaster 790",
+        "Bonneville Spirit",
+        "Bonneville T100",
+        "Bonneville T120",
+        "Bonneville T120R",
+        "Bonneville T140",
+        "Daytona 600",
+        "Daytona 660",
+        "Daytona 675",
+        "Daytona 900",
+        "Daytona 955",
+        "Daytona 1200",
+        "Daytona Moto2 765",
+        "Daytona T595",
+        "Explorer",
+        "Legend",
+        "Rocket III",
+        "Rocket Touring",
+        "Scrambler 400 X",
+        "Scrambler 400 XC",
+        "Scrambler 865",
+        "Scrambler 900",
+        "Scrambler 1200",
+        "Speed 400",
+        "Speed Four",
+        "Speed Triple 94",
+        "Speed Triple 750",
+        "Speed Triple 900",
+        "Speed Triple 955",
+        "Speed Triple 1050",
+        "Speed Triple 1200",
+        "Speed Triple T509",
+        "Speed Twin 900",
+        "Speed Twin 1200",
+        "Speedmaster 800",
+        "Speedmaster 865",
+        "Speedmaster 1200",
+        "Sprint 900",
+        "Sprint GT 1050",
+        "Sprint RS 955",
+        "Sprint ST 955",
+        "Sprint ST 1050",
+        "Street Cup",
+        "Street Scrambler",
+        "Street Triple 660",
+        "Street Triple 675",
+        "Street Triple 765",
+        "Street Twin",
+        "TF 250 E",
+        "TF 250 X",
+        "TF 450 E",
+        "TF 450 RC",
+        "TF450 X",
+        "Thruxton 400",
+        "Thruxton 900",
+        "Thruxton 1200",
+        "Thruxton 1200 R",
+        "Thruxton 1200 RS",
+        "Thruxton TFC",
+        "Thunderbird 900",
+        "Thunderbird 1600",
+        "Thunderbird 1700",
+        "Thunderbird Sport",
+        "Tiger 800",
+        "Tiger 900",
+        "Tiger 955i",
+        "Tiger 1050",
+        "Tiger 1200",
+        "Tiger Cub",
+        "Tiger Sport 660",
+        "Tiger Sport 800",
+        "Tiger Sport 850",
+        "Tiger TR7 RV",
+        "TR6 Tiger 650",
+        "Tracker 400",
+        "Trial Blazer",
+        "Trident 660",
+        "Trident 800",
+        "Trident 900",
+        "Trophy 900",
+        "Trophy 1200",
+        "Trophy TR6C",
+        "Trophy TR6R",
+        "TT600",
+        "TXP-12",
+        "TXP-16",
+        "TXP-20",
+        "TXP-24"
+      ]
+    },
+    {
+      "name": "Ultraviolette",
+      "models": [
+        "F77 MACH 2 RECON"
+      ]
+    },
+    {
+      "name": "UM",
+      "models": [
+        "DSR EX 125",
+        "Xtreet RS 125"
+      ]
+    },
+    {
+      "name": "Velocette",
+      "models": [
+        "Venom"
+      ]
+    },
+    {
+      "name": "Victory",
+      "models": [
+        "Boardwalk",
+        "Cross Country",
+        "Hammer",
+        "High Ball",
+        "Jackpot",
+        "Judge",
+        "Ness Vegas",
+        "Octane",
+        "Vegas"
+      ]
+    },
+    {
+      "name": "Vmoto",
+      "models": [
+        "CPX",
+        "CPX Pro",
+        "CUx",
+        "CUx Pro",
+        "Stash",
+        "TC Max",
+        "TC Wanderer Pro",
+        "TS Street Hunter Pro"
+      ]
+    },
+    {
+      "name": "Voge",
+      "models": [
+        "350AC",
+        "DS525X",
+        "DS625X",
+        "DS800X Rally",
+        "DS900X",
+        "LX500DSX",
+        "R 125",
+        "R625",
+        "Rally 300",
+        "SR1 125"
+      ]
+    },
+    {
+      "name": "WK Bikes",
+      "models": [
+        "GT-Max 50"
+      ]
+    },
+    {
+      "name": "Yadea",
+      "models": [
+        "OWIN"
+      ]
+    },
+    {
+      "name": "Yamaha",
+      "models": [
+        "Aerox 50",
+        "Booster Easy",
+        "BT1100",
+        "BWS125",
+        "Chappy",
+        "Cygnus NXC 125",
+        "Delight 115",
+        "Delight 125",
+        "DT80MX",
+        "DT125",
+        "DT175",
+        "ED06 EC-03",
+        "Fazer FZ8",
+        "FJ1100",
+        "FJ1200",
+        "FJR1300",
+        "FS1",
+        "FZ1",
+        "FZ6",
+        "FZ6 Fazer",
+        "FZ8",
+        "FZR600R",
+        "FZR1000",
+        "FZS600",
+        "FZS1000",
+        "Giggle",
+        "Grizzly",
+        "Majesty 250",
+        "Majesty 400",
+        "Mate",
+        "MT-01",
+        "MT-03",
+        "MT-07",
+        "MT-09",
+        "MT-10",
+        "MT-125",
+        "NEOs",
+        "Niken GT",
+        "NMAX 125",
+        "NMAX 155",
+        "PW 50",
+        "QT50",
+        "R1",
+        "R1M",
+        "R3",
+        "R6",
+        "R7",
+        "R9",
+        "R125",
+        "RayZR",
+        "RD80",
+        "RD125",
+        "RD125DX",
+        "RD125LC",
+        "RD250",
+        "RD350",
+        "RD400",
+        "RS200",
+        "RT 360",
+        "RXS100",
+        "SCR 950",
+        "SR125",
+        "SR250",
+        "SR400",
+        "SR500",
+        "SRX400",
+        "SRX600",
+        "SZR660",
+        "TDM850",
+        "TDM900",
+        "Tenere 700",
+        "TMAX 500",
+        "TMAX 530",
+        "TMAX 560",
+        "TRACER 7",
+        "TRACER 7 GT",
+        "TRACER 9",
+        "TRACER 9 GT",
+        "TRACER 9 GT+",
+        "TRACER 700",
+        "TRACER 900",
+        "TRACER 900 GT",
+        "Tricity 125",
+        "Tricity 300",
+        "TRX850",
+        "TT-R50",
+        "TT-R125",
+        "TW125",
+        "TY",
+        "TZR125",
+        "TZR250",
+        "V-Max",
+        "Virago",
+        "Vity 125",
+        "WR125R",
+        "WR125X",
+        "WR250F",
+        "WR250R",
+        "WR450F",
+        "X-City",
+        "XJ 600 N",
+        "XJ6 Diversion",
+        "XJ6 Diversion F",
+        "XJ6 Diversion N",
+        "XJ6 Diversion S",
+        "XJ600",
+        "XJ600 Diversion",
+        "XJ900 Diversion",
+        "XJR1200",
+        "XJR1300",
+        "XMAX",
+        "XMAX 125",
+        "XMAX 250",
+        "XMAX 300",
+        "XMAX 400",
+        "XS",
+        "XS650",
+        "XS1100",
+        "XSR125",
+        "XSR700",
+        "XSR900",
+        "XT",
+        "XT125",
+        "XT250",
+        "XT500",
+        "XT600",
+        "XT660 Tenere",
+        "XT660R",
+        "XT660X",
+        "XT1200 Super Tenere",
+        "XTZ750",
+        "XV125",
+        "XV250S",
+        "XV535",
+        "XV750 Virago",
+        "XV950",
+        "XV950 Racer",
+        "XV1100 Virago",
+        "XV1600",
+        "XV1700",
+        "XV1900",
+        "XVS125",
+        "XVS250",
+        "XVS650",
+        "XVS950Midnight Star",
+        "XVS1100",
+        "XVS1300",
+        "XVS1300Custom",
+        "XVZ1300",
+        "YB100",
+        "YBR 125",
+        "YBR 250",
+        "YBR125 Custom",
+        "YFM50",
+        "YFM110R",
+        "YFM700R Raptor",
+        "YFZ50",
+        "YFZ450",
+        "YG1",
+        "YN 50 Neos",
+        "YN100",
+        "YS125",
+        "YXZ1000",
+        "YZ65",
+        "YZ125",
+        "YZ250",
+        "YZ450F",
+        "YZF600R",
+        "YZF750",
+        "YZF750R",
+        "YZF1000R Thunderace"
+      ]
+    },
+    {
+      "name": "Yamasaki",
+      "models": [
+        "CK50",
+        "F30",
+        "F31 R",
+        "F60",
+        "KP125",
+        "MB 50-10 Phantom",
+        "MB50",
+        "TY 50 Q-2E",
+        "TY 125-4E",
+        "YM 50-10",
+        "YM 50-D"
+      ]
+    },
+    {
+      "name": "Zeeho",
+      "models": [
+        "AE6",
+        "AE8S+"
+      ]
+    },
+    {
+      "name": "Zero",
+      "models": [
+        "S",
+        "XB"
+      ]
+    },
+    {
+      "name": "Zhongneng",
+      "models": [
+        "ZN 50 QT-11B"
+      ]
+    },
+    {
+      "name": "Zontes",
+      "models": [
+        "GK125",
+        "GK350",
+        "Phantom",
+        "R310",
+        "S 250",
+        "T310",
+        "Z",
+        "ZT125",
+        "ZT125-C",
+        "ZT125-D",
+        "ZT125-G1",
+        "ZT125-GK",
+        "ZT125-M",
+        "ZT125-U",
+        "ZT125-U1",
+        "ZT125-X",
+        "ZT125-Z2",
+        "ZT310-M",
+        "ZT310-T",
+        "ZT350 GK",
+        "ZT350-T",
+        "ZT350-T2",
+        "ZT368T-E",
+        "ZT368T-G",
+        "ZT703-F",
+        "ZT703-R",
+        "ZT703-RR",
+        "ZT703-T"
+      ]
+    }
+  ]
+}

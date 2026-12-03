@@ -60,9 +60,26 @@ Do not rerun provisioning or rotate production credentials to reproduce a build.
 Environment variable names and required settings are in `.env.example`; actual
 secrets belong in the new Vercel project's production environment.
 
-The manual make/model entry fallback is preserved. The optional catalogue source
-is not licensed/configured by this copy and intentionally reports unavailable.
-Registration lookup uses the existing DealerOS proxy.
+Manual entry uses linked make and model dropdowns in the homepage start panel
+and the complete valuation form. The owner's supplied catalogue contains 98
+cleaned makes and 1,768 matching model pairs. Selecting a different make clears
+the previous model; only that make's models are offered. Seven ambiguous source
+rows are retained for review rather than published as selectable pairs. The
+stray numeric Royal Enfield row was recovered and its duplicate removed.
+
+The frozen catalogue, source checksum, exact normalization rules and excluded
+rows are in `data/bike-buyer/motorcycle-catalogue.json`. Its importer accepts the
+owner's tab-separated make/model file; `--check` verifies the generated data
+without rewriting it. This is bundled user-provided data, with no CMS, paid
+catalogue provider, API credential or external licence configuration. Existing
+saved/registration-lookup details remain reviewable when absent from this list;
+new unlisted bikes can use the contact links. Registration lookup still uses the
+existing DealerOS proxy.
+
+Technical form failures provide WhatsApp, telephone and email help beside the
+existing retry flow. Answers, acknowledged photos and frozen submission identity
+remain available; a contact link does not automatically transmit them or create
+another enquiry. This customer help is independent of the disabled alert system.
 
 ## Later domain cutover
 

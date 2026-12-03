@@ -8,3 +8,4 @@
 .loadingAnswers{min-height:60vh}
 /* Validation/step focus and disclosure clicks must not race animated page scrolling. */
 :global(html):has(.journey){scroll-behavior:auto}
+.catalogueHelp{display:block;overflow-wrap:anywhere;font-size:13px!important;line-height:1.5}.catalogueHelp button{font-size:13px;padding:8px 12px;min-height:40px}

@@ -4,6 +4,7 @@ import path from 'node:path';
 import {createRequire} from 'node:module';
 import snapshots from '../data/bike-buyer/staged-pages.json';
 import AxeBuilder from '@axe-core/playwright';
+import {mockFormApi,chooseBike} from './helpers/form-api';
 
 const viewports=[{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844}];
 const baselineOrigin=process.env.BIKEBUYER_BASELINE_ORIGIN;
@@ -19,23 +20,6 @@ const test=base.extend({page:async({playwright,browserName,launchOptions,headles
  try{await runTest(await context.newPage());}finally{await browser.close();}
 }});
 
-/** Synthetic same-origin responses isolate visual tests from all real enquiries. */
-async function mockFormApi(page:Page){
- await page.route('**/api/bike-buyer/**',async route=>{
-  const request=route.request(),url=new URL(request.url());
-  if(url.pathname==='/api/bike-buyer/vrm-lookup')return route.fulfill({json:request.method()==='GET'?{available:true}:{ok:true,vehicle:{reg:'AB12CDE',make:'Honda',model:'CB500',year:2020}}});
-  if(url.pathname==='/api/bike-buyer/catalogue')return route.fulfill({status:503,json:{available:false,makes:[],models:[]}});
-  if(url.pathname==='/api/bike-buyer/photos'&&request.method()==='GET')return route.fulfill({json:{available:true,retention_days:30}});
-  if(url.pathname.includes('/drafts/')){
-   if(request.method()==='GET')return route.fulfill({status:404,json:{error:'not_found'}});
-   if(request.method()==='PUT'){const body=request.postDataJSON();return route.fulfill({json:{version:body.version,payload:body.payload,expires_at:'2026-12-10T12:00:00.000Z'}});}
-   return route.fulfill({json:{removed:true}});
-  }
-  if(url.pathname==='/api/bike-buyer/enquiries')return route.fulfill({status:202,json:{id:request.postDataJSON().id,reference:'BBUK-SYNTHETIC',state:'pending'}});
-  if(url.pathname.includes('/enquiries/'))return route.fulfill({json:{state:'pending',reference:'BBUK-SYNTHETIC'}});
-  return route.fulfill({status:503,json:{error:'synthetic_visual_fixture'}});
- });
-}
 async function settle(page:Page){
  await page.evaluate(async()=>{await document.fonts.ready;for(const image of document.images){image.loading='eager';await image.decode().catch(()=>undefined);}});
  await page.evaluate(()=>window.scrollTo(0,0));
@@ -43,7 +27,8 @@ async function settle(page:Page){
 }
 async function formStep(page:Page,step:number){
  if(step===0)return;
- for(const [label,value] of [['Make *','Honda'],['Model *','CB500'],['Year *','2020'],['Mileage (miles) *','1234']])await page.getByLabel(label,{exact:true}).fill(value);
+ if(await page.getByLabel('Make *',{exact:true}).evaluate(element=>element.tagName)==='SELECT')await chooseBike(page);else{await page.getByLabel('Make *',{exact:true}).fill('Honda');await page.getByLabel('Model *',{exact:true}).fill('CB500');}
+ for(const [label,value] of [['Year *','2020'],['Mileage (miles) *','1234']])await page.getByLabel(label,{exact:true}).fill(value);
  await page.getByRole('button',{name:'Continue →',exact:true}).click();
  if(step===1)return;
  await page.getByLabel('Overall condition (optional)',{exact:true}).selectOption('Good');
@@ -61,7 +46,9 @@ async function captureAndCompare(page:Page,testInfo:TestInfo,name:string,route:s
  const actual=await page.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:comparisonStyle});
  await fs.writeFile(testInfo.outputPath(name+'-actual.png'),actual);
  await testInfo.attach(name,{body:actual,contentType:'image/png'});
- if(!baselineOrigin)return;
+ // Native dependent selectors are an explicit owner-requested change from RC701d1b4.
+ // Keep their approved source reference intact; make-model.e2e.ts verifies the new UI.
+ if(!baselineOrigin||route==='/get-a-valuation/'&&step===0)return;
  const baseline=await page.context().browser()!.newPage({viewport:page.viewportSize()!,reducedMotion:'reduce'});
  try{
   await mockFormApi(baseline);
@@ -118,7 +105,7 @@ test('root handoff, validation, retained answers, aliases and 404 remain functio
  await page.getByRole('button',{name:'Look up registration',exact:true}).click();
  await expect(page.getByRole('heading',{name:'Check your motorcycle details'})).toBeVisible();
  await page.getByRole('button',{name:'Use these bike details'}).click();await expect(page.getByLabel('Make *',{exact:true})).toHaveValue('Honda');
- await page.getByRole('button',{name:'Continue →',exact:true}).click();await expect(page.locator('form [role="alert"]')).toContainText('highlighted');
+ await page.getByRole('button',{name:'Continue →',exact:true}).click();await expect(page.locator('form [role="alert"]').last()).toContainText('highlighted');
  await page.getByLabel('Mileage (miles) *',{exact:true}).fill('1234');await page.getByRole('button',{name:'Continue →',exact:true}).click();await page.getByRole('button',{name:'Back',exact:false}).click();await expect(page.getByLabel('Make *',{exact:true})).toHaveValue('Honda');
  const alias=await request.get('/five-easy-steps/',{maxRedirects:0});expect(alias.status()).toBe(308);expect(alias.headers().location).toContain('/faqs/selling-process/');
  expect((await request.get('/not-an-existing-bikebuyer-route/')).status()).toBe(404);

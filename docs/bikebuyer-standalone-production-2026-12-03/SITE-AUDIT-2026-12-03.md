@@ -4,9 +4,11 @@
 
 The enquiry and photo delivery path works. The website needs the content and
 archive corrections below before the existing public domain is switched over.
-These findings remain unchanged for the owner's review. The separately requested
-floating WhatsApp and phone controls are the only website feature changed by
-this audit. The existing public website, its DNS, Sean's CMS and the DealerOS
+These content findings remain unchanged for the owner's review. Follow-up owner
+requests add floating WhatsApp/phone controls, linked make/model dropdowns using
+the supplied catalogue, and customer contact help for technical form failures.
+Those additions are separate from the initial audit results below. The existing
+public website, its DNS, Sean's CMS and the DealerOS
 production application were not changed.
 
 ## Corrections to make
@@ -72,13 +74,34 @@ not changed to absorb unrelated design differences.
 
 ## Boundaries and next decisions
 
+The subsequent catalogue/failure-help release uses 98 makes and 1,768 model
+pairs from the owner's 1,776-row attachment. It records 161 reviewed prefix
+repairs, seven ambiguous rows excluded for review and one recovered duplicate.
+Royal Alloy and Royal Enfield are distinct makes; GP 125 and Interceptor 650
+were explicitly tested for isolation. Fresh make changes clear the old model;
+old saved or registration-lookup values remain reviewable without discarding
+answers. New arbitrary free-text make/model entry is not offered.
+
+Customer-facing submission, saved-delivery, photo, catalogue and draft failures
+have WhatsApp, call and email actions alongside retry. Unknown receipts retain
+their frozen submission identity through reload and retry; healthy pending
+receipts and ordinary validation do not display a technical failure. No external
+alerts, new database access or automatic messages are enabled. The contact rail
+also clears the complete valuation section at tablet width, including autosave
+and recovery text. Final local verification passed 63 unit tests, 54 distinct
+browser checks, build/TypeScript, lint and source verification. See
+`apps/bikebuyer-uk/docs/MAKE-MODEL-FAILURE-ACCEPTANCE.md` for exact checked states
+and the original hashes retained for the five newly authorized UI exceptions.
+
 - The separate production address intentionally remains noindex until domain
   cutover. Origin settings, indexing, domain/HTTPS and DNS need coordinated
   changes then; no indexing setting was changed during this audit.
 - The public purchase archive remains a frozen source snapshot. New private
   DealerOS enquiries do not automatically become public purchased-bike pages.
   That publishing workflow is a separate feature.
-- Make/model catalogue suggestions report unavailable; manual entry works.
+- At the initial audit, catalogue suggestions were unavailable and manual text
+  entry worked. The owner's subsequent catalogue supplies the new linked
+  dropdowns; the former catalogue limitation is superseded by that feature.
   Registration lookup readiness was checked, but a live paid provider lookup
   was not performed during this audit.
 - Customer confirmation email and failure alerts remain disabled as requested.
