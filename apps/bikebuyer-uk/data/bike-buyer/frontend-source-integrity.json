@@ -1570,10 +1570,9 @@
       "normalization": "lf",
       "sha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801",
       "approvedException": {
-        "sha256": "0e4aa3f07caf727e2e7126f807a6d2caf919d2d4dfbd165668ff3706510443c8",
-        "kind": "owner-selected-licensed-photographs",
-        "reason": "Explicit owner request 3 December 2026: Display truthful stock photograph captions for the newly approved editorial image overlays and guide thumbnails, retaining purchase-card markup and previous audited content/link repairs.",
-        "originalSha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
+        "kind": "owner-approved-phase-one-seo",
+        "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
+        "sha256": "063c54846654dae18fa79eb117f1958a516715f8b3b35794b105006c28c4a6de"
       },
       "priorApprovedExceptions": [
         {
@@ -1585,6 +1584,14 @@
           "sha256": "f16b3602e6b48786fb502bf8a6f76069228728a5c8b871f1e86e24bd4a2900f0",
           "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks. Additional audited repair: whitespace-equivalent article labels use an explicit normalized-to-original UTF-16 position map, restoring924 actual links across230 pages with every displayed body character unchanged.",
           "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+        }
+      ],
+      "approvedExceptionHistory": [
+        {
+          "sha256": "0e4aa3f07caf727e2e7126f807a6d2caf919d2d4dfbd165668ff3706510443c8",
+          "kind": "owner-selected-licensed-photographs",
+          "reason": "Explicit owner request 3 December 2026: Display truthful stock photograph captions for the newly approved editorial image overlays and guide thumbnails, retaining purchase-card markup and previous audited content/link repairs.",
+          "originalSha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
         }
       ]
     },
@@ -1609,10 +1616,17 @@
       "normalization": "lf",
       "sha256": "3d8beba3ab446b167e20b393ffc452c38c77c06d66629b04dfc80368eb3aef9e",
       "approvedException": {
-        "sha256": "4b69bb112b439e7f7d955ba469308cdcefb7652959426b21d73451b5c2f56ae0",
-        "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
-        "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
-      }
+        "kind": "owner-approved-phase-one-seo",
+        "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
+        "sha256": "c8e798a7343d66f61c230d43239e2b9ffb3503f0d61a42d9dd17635d791a3e23"
+      },
+      "approvedExceptionHistory": [
+        {
+          "sha256": "4b69bb112b439e7f7d955ba469308cdcefb7652959426b21d73451b5c2f56ae0",
+          "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
+          "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+        }
+      ]
     },
     {
       "path": "src/components/bike-buyer/staged-page.module.css",
@@ -1708,17 +1722,21 @@
     {
       "path": "src/content/bike-buyer-redirects.ts",
       "normalization": "lf",
-      "sha256": "04526696e81cae77fb9a7a9de3a28ba3f90b7f3eda30cf990e3d6ddc4ef512b8"
+      "sha256": "04526696e81cae77fb9a7a9de3a28ba3f90b7f3eda30cf990e3d6ddc4ef512b8",
+      "approvedException": {
+        "kind": "owner-approved-phase-one-seo",
+        "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
+        "sha256": "aa8d749083594faa60a0068c077763ed308a1a1152fd55f0e7db98eb99e66a33"
+      }
     },
     {
       "path": "src/content/bike-buyer-staging.ts",
       "normalization": "lf",
       "sha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e",
       "approvedException": {
-        "sha256": "ba6cda33a4cca2d8f37a4af979f1a6202810dd9fbb1a43a6dbc2526733a0100d",
-        "kind": "owner-requested-distinct-real-photos",
-        "reason": "Explicit owner request resumed 4 December 2026: replace repetitive guide/editorial photo hashing with deterministic, distinct photographs from the genuine purchase archive and the six approved stock photographs; preserve all original purchase images and source content, and restore the original homepage process pictures through the presentation overlay.",
-        "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
+        "kind": "owner-approved-phase-one-seo",
+        "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
+        "sha256": "3c52311eee8147dd81f675395b576fe6c6dbd165e9c28aad4c003719e63ac001"
       },
       "previousApprovedExceptions": [
         {
@@ -1730,6 +1748,14 @@
           "sha256": "642803c54cb39147edf7ecabb4cbc1031abed9049c03dee57dd908981c8dc333",
           "kind": "owner-selected-licensed-photographs",
           "reason": "Explicit owner request 3 December 2026: Apply the approved licensed stock photograph presentation overlays after existing reviewed content/legal overlays, preserving all frozen original source JSON and purchase records.",
+          "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
+        }
+      ],
+      "approvedExceptionHistory": [
+        {
+          "sha256": "ba6cda33a4cca2d8f37a4af979f1a6202810dd9fbb1a43a6dbc2526733a0100d",
+          "kind": "owner-requested-distinct-real-photos",
+          "reason": "Explicit owner request resumed 4 December 2026: replace repetitive guide/editorial photo hashing with deterministic, distinct photographs from the genuine purchase archive and the six approved stock photographs; preserve all original purchase images and source content, and restore the original homepage process pictures through the presentation overlay.",
           "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
         }
       ]

@@ -128,9 +128,9 @@ test('root handoff, validation, retained answers, aliases and 404 remain functio
  await page.getByRole('button',{name:'Use these bike details'}).click();await expect(page.getByLabel('Make *',{exact:true})).toHaveValue('Honda');
  await page.getByRole('button',{name:'Continue →',exact:true}).click();await expect(page.locator('form [role="alert"]').last()).toContainText('highlighted');
  await page.getByLabel('Mileage (miles) *',{exact:true}).fill('1234');await page.getByRole('button',{name:'Continue →',exact:true}).click();await page.getByRole('button',{name:'Back',exact:false}).click();await expect(page.getByLabel('Make *',{exact:true})).toHaveValue('Honda');
- const alias=await request.get('/five-easy-steps/',{maxRedirects:0});expect(alias.status()).toBe(308);expect(alias.headers().location).toContain('/faqs/selling-process/');
+ const alias=await request.get('/five-easy-steps/',{maxRedirects:0});expect(alias.status()).toBe(301);expect(alias.headers().location).toContain('/faqs/selling-process/');
  expect((await request.get('/not-an-existing-bikebuyer-route/')).status()).toBe(404);
- const robots=await request.get('/robots.txt');expect(await robots.text()).toContain('Disallow: /');
+ const robots=await request.get('/robots.txt');expect(await robots.text()).toContain('Allow: /');expect(await robots.text()).toContain('Disallow: /api/');expect(await robots.text()).not.toContain('Disallow: /\n');
  const sitemap=await request.get('/sitemap.xml');expect(await sitemap.text()).not.toContain('<loc>');
 });
 test('synthetic photo failure, retry, retained thumbnail and receipt remain usable on mobile',async({page},testInfo)=>{

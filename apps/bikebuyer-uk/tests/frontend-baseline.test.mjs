@@ -39,12 +39,13 @@ test('root-mounted snapshot retains all 617 routes and the source registry witho
 test('separate address is noindex by default and validates configured HTTPS origins',()=>{
  assert.equal(siteIndexable({}),false);assert.equal(siteIndexable({BBUK_PUBLIC_INDEXABLE:'false'}),false);
  assert.equal(siteIndexable({BBUK_PUBLIC_INDEXABLE:'true',VERCEL_ENV:'preview'}),false);
- assert.equal(siteIndexable({BBUK_PUBLIC_INDEXABLE:'true',VERCEL_ENV:'production'}),true);
+ assert.equal(siteIndexable({BBUK_PUBLIC_INDEXABLE:'true',VERCEL_ENV:'production'}),false);
+ assert.equal(siteIndexable({BBUK_PUBLIC_INDEXABLE:'true',VERCEL_ENV:'production',BBUK_PUBLIC_ORIGIN:'https://www.bikebuyeruk.co.uk'}),true);
  assert.equal(siteOrigin({BBUK_PUBLIC_ORIGIN:'https://separate.example/'}),'https://separate.example');
  for(const value of ['http://example.com','https:example.com','https://user:secret@example.com','https://example.com/path/','https://example.com?x=1','https://example.com#fragment'])assert.throws(()=>siteOrigin({BBUK_PUBLIC_ORIGIN:value}),/HTTPS origin/);
 });
 
-test('future custom-domain indexing serves 616 genuine source routes without the CMS draft index gate',()=>{
+test('future custom-domain sitemap keeps312 reviewed routes and excludes the304 legacy noindex taxonomies',()=>{
  const code=`
  const sourceModule=await import('./src/content/site-snapshot.ts');const source=sourceModule.default??sourceModule;
  const seoModule=await import('./src/components/bike-buyer/PreviewSeo.tsx');const seo=seoModule.default??seoModule;
@@ -52,7 +53,7 @@ test('future custom-domain indexing serves 616 genuine source routes without the
  const urls=sitemap().map(page=>page.url);
  console.log(JSON.stringify({home:seo.designMetadata('/').robots.index,form:seo.designMetadata('/get-a-valuation/').robots.index,unknown:source.indexableSourcePage('/not-a-source-route/'),test:source.indexableSourcePage('/test/'),count:urls.length,allCustomDomain:urls.every(url=>url.startsWith('https://www.bikebuyeruk.co.uk/')),formInSitemap:urls.some(url=>url.includes('/get-a-valuation/'))}));`;
  const run=extra=>JSON.parse(execFileSync(process.execPath,['--conditions=react-server','--import','tsx','--input-type=module','-e',code],{cwd:fileURLToPath(root),encoding:'utf8',env:{...process.env,BBUK_PUBLIC_ORIGIN:'https://www.bikebuyeruk.co.uk',BBUK_PUBLIC_INDEXABLE:'true',VERCEL_ENV:'production',...extra}}));
- assert.deepEqual(run({}),{home:true,form:false,unknown:false,test:false,count:616,allCustomDomain:true,formInSitemap:false});
+ assert.deepEqual(run({}),{home:true,form:false,unknown:false,test:false,count:312,allCustomDomain:true,formInSitemap:false});
  assert.deepEqual(run({VERCEL_ENV:'preview'}),{home:false,form:false,unknown:false,test:false,count:0,allCustomDomain:true,formInSitemap:false});
  assert.equal(run({BBUK_PUBLIC_INDEXABLE:'false'}).count,0);
 });

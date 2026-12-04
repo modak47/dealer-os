@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {sourceArchivePurchases,sourceRelations,archivePageNumber} from '../src/content/bike-buyer-source-archive.ts';
 import {omitEmptyPurchaseSections,preservedArticleBlocks} from '../src/content/bike-buyer-preservation.ts';
 import {canonicalInternalPath,resolveBrandLink} from '../src/content/brand-links.ts';
+import {modelArchiveFamilyPaths} from '../src/content/bike-buyer-model-aliases.ts';
 const pages=JSON.parse(fs.readFileSync(new URL('../data/bike-buyer/staged-pages.json',import.meta.url),'utf8'));
 const registry=JSON.parse(fs.readFileSync(new URL('../data/bike-buyer/site-page-registry.json',import.meta.url),'utf8'));
 const blocks=page=>page.modules.find(module=>module.type==='bb-article')?.fields.blocks??[];
@@ -24,7 +25,8 @@ test('make archives recover all existing purchases using independent headline an
 
 test('model and place membership stays explicit; no guessed location or model is added',()=>{
  for(const page of pages.filter(page=>page.sourceArchive)){
-  const explicit=sourceRelations(page).filter(link=>link.relationship==='source-archive-purchase').map(link=>link.pageId);
+  const family=new Set(modelArchiveFamilyPaths(page.path));
+  const explicit=pages.filter(record=>family.has(record.path)).flatMap(sourceRelations).filter(link=>link.relationship==='source-archive-purchase').map(link=>link.pageId);
   const selected=sourceArchivePurchases(page,pages).map(record=>record.path);
   if(!['/bike-model/honda/','/bike-model/yamaha/','/bike-model/triumph/'].includes(page.path))assert.deepEqual(new Set(selected),new Set(explicit),page.path);
  }

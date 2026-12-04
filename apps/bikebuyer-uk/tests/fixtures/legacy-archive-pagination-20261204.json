@@ -1,0 +1,1020 @@
+{
+  "checkedAt": "2026-12-04",
+  "sourceOrigin": "https://www.bikebuyeruk.co.uk",
+  "sourcePageSize": 10,
+  "targetPageSize": 12,
+  "selectionRule": "Preserve observed first-page301 aliases to their archive-root canonical destination. Other pages maximize retained-record overlap; ties keep identity where possible, otherwise choose the closest valid target to the old page number, with lower page winning equal distance.",
+  "families": {
+    "bike": {
+      "oldLastPage": 20,
+      "targetLastPage": 17,
+      "preservedRecordCount": 199,
+      "observedUniqueRecords": 109,
+      "sourceListingOccurrences": 199,
+      "missingFromObservedListings": [
+        "/bike/aprilia-sr-50-scooter-purchased-in-croydon-london/",
+        "/bike/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/",
+        "/bike/aprilia-sx-125-motorcycle-purchased-in-richmond-london/",
+        "/bike/bmw-c400gt-motorcycle-purchased-in-farnham-surrey/",
+        "/bike/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/",
+        "/bike/bmw-r1200gs-motorcycle-purchased-in-brighton-sussex/",
+        "/bike/bmw-r1200rt-motorcycle-purchased-in-dartford-kent/",
+        "/bike/ducati-scrambler-800-motorcycle-purchased-in-whiteley-hampshire/",
+        "/bike/fantic-caballero-scrambler-125-motorcycle-purchased-in-maidstone-kent/",
+        "/bike/harley-davidson-street-750-motorcycle-purchased-in-crawley-sussex/",
+        "/bike/honda-adv-350-scooter-purchased-in-fleet-hampshire/",
+        "/bike/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/",
+        "/bike/honda-cb125f-motorcycle-purchased-in-egham-surrey/",
+        "/bike/honda-cb125f-motorcycle-purchased-in-romford-london/",
+        "/bike/honda-cb125f-motorcycle-purchased-in-totton-hampshire/",
+        "/bike/honda-cb125f-motorcycle-purchased-in-walthamstow-london/",
+        "/bike/honda-cb125r-motorcycle-purchased-in-feltham-london/",
+        "/bike/honda-cb125r-motorcycle-purchased-in-havant-hampshire/",
+        "/bike/honda-cb125r-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+        "/bike/honda-cb500f-motorcycle-purchased-in-cobham-surrey/",
+        "/bike/honda-cb500f-motorcycle-purchased-in-rustington-sussex/",
+        "/bike/honda-cb600-motorcycle-purchased-in-reigate-surrey/",
+        "/bike/honda-cbf-125-motorcycle-purchased-in-canterbury-kent/",
+        "/bike/honda-cbf-125-motorcycle-purchased-in-woking-surrey/",
+        "/bike/honda-cbr-125-motorcycle-purchased-in-ringwood-hampshire/",
+        "/bike/honda-cbr1000rr-motorcycle-purchased-in-folkestone-kent/",
+        "/bike/honda-cbr1000rr-motorcycle-purchased-in-ilford-london/",
+        "/bike/honda-cbr600rr-motorcycle-purchased-in-havant-hampshire/",
+        "/bike/honda-cbr600rr-motorcycle-purchased-in-islington-london/",
+        "/bike/honda-cbr600rr-motorcycle-purchased-in-southall-london/",
+        "/bike/honda-cmx-500-rebel-motorcycle-purchased-in-dartford-kent/",
+        "/bike/honda-cmx-500-rebel-motorcycle-purchased-in-haslemere-surrey/",
+        "/bike/honda-crf1000-africa-twin-motorcycle-purchased-in-littlehampton-sussex/",
+        "/bike/honda-gl1800-goldwing-motorcycle-purchased-in-alton-hampshire/",
+        "/bike/honda-glr-125-motorcycle-purchased-in-tonbridge-kent/",
+        "/bike/honda-msx-125-grom-motorcycle-purchased-in-romford-london/",
+        "/bike/honda-msx-125-motorcycle-purchased-in-cobham-surrey/",
+        "/bike/honda-nc750x-dct-motorcycle-purchased-in-worthing-sussex/",
+        "/bike/honda-nss125-forza-scooter-purchased-in-banstead-surrey/",
+        "/bike/honda-rvf-400-motorcycle-purchased-in-rye-sussex/",
+        "/bike/honda-sh300-scooter-purchased-in-herne-bay-kent/",
+        "/bike/honda-x-adv-750-scooter-purchased-in-wood-green-london/",
+        "/bike/honda-z-125-monkey-motorcycle-purchased-in-fareham-hampshire/",
+        "/bike/husqvarna-vitpilen-401-motorcycle-purchased-in-walthamstow-london/",
+        "/bike/kawasaki-er6-f-motorcycle-purchased-in-portsmouth-hampshire/",
+        "/bike/kawasaki-er6-n-motorcycle-purchased-in-brighton-sussex/",
+        "/bike/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+        "/bike/kawasaki-z1000sx-motorcycle-purchased-in-richmond-london/",
+        "/bike/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/",
+        "/bike/ktm-duke-690-motorcycle-purchased-in-southampton-hampshire/",
+        "/bike/moto-guzzi-v7-racer-motorcycle-purchased-in-burgess-hill-sussex/",
+        "/bike/mutt-mastif-125-motorcycle-purchased-in-gillingham-kent/",
+        "/bike/peugeot-pm-01-motorcycle-purchased-in-chiswick-london/",
+        "/bike/piaggio-mp3-500-scooter-purchased-in-whiteley-hampshire/",
+        "/bike/royal-enfield-gt-continetal-535-motorcycle-purchased-in-ashford-surrey-surrey/",
+        "/bike/royal-enfield-himalayan-motorcycle-purchased-in-ashford-kent/",
+        "/bike/royal-enfield-himalayan-motorcycle-purchased-in-shoreham-by-sea-sussex/",
+        "/bike/royal-enfield-hunter-350-motorcycle-purchased-in-bishops-waltham-hampshire/",
+        "/bike/royal-enfield-hunter-350-motorcycle-purchased-in-southall-london/",
+        "/bike/royal-enfield-interceptor-650-motorcycle-purchased-in-maidstone-kent/",
+        "/bike/royal-enfield-interceptor-650-motorcycle-purchased-in-petworth-sussex/",
+        "/bike/sinnis-akuma-125-motorcycle-purchased-in-crawley-sussex/",
+        "/bike/sinnis-terrain-125-motorcycle-purchased-in-bishops-waltham-hampshire/",
+        "/bike/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/",
+        "/bike/suzuki-uk110-address-scooter-purchased-in-whitstable-kent/",
+        "/bike/triumph-bonniville-865-motorcycle-purchased-in-hedge-end-hampshire/",
+        "/bike/triumph-explorer-motorcycle-purchased-in-tenterden-kent/",
+        "/bike/triumph-explorer-motorcycle-purchased-in-tunbridge-wells-kent/",
+        "/bike/vepsa-gts-300-scooter-purchased-in-hackney-london/",
+        "/bike/vespa-gts-125-scooter-purchased-in-camberley-surrey/",
+        "/bike/yamaha-majesty-250-scooter-purchased-in-rochester-kent/",
+        "/bike/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/",
+        "/bike/yamaha-mt-09-motorcycle-purchased-in-petersfield-hampshire/",
+        "/bike/yamaha-mt-09-motorcycle-purchased-in-portsmouth-hampshire/",
+        "/bike/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/",
+        "/bike/yamaha-nmax-125-scooter-purchased-in-portsmouth-hampshire/",
+        "/bike/yamaha-tmax-560-scooter-purchased-in-new-milton-hampshire/",
+        "/bike/yamaha-tracer-700-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+        "/bike/yamaha-tracer-700-motorcycle-purchased-in-kingston-london/",
+        "/bike/yamaha-tricity-125-scooter-purchased-in-brighton-sussex/",
+        "/bike/yamaha-tricity-125-scooter-purchased-in-rochester-kent/",
+        "/bike/yamaha-tricity-300-scooter-purchased-in-aylesford-kent/",
+        "/bike/yamaha-xmax-125-scooter-purchased-in-locks-heath-hampshire/",
+        "/bike/yamaha-xmax-250-scooter-purchased-in-feltham-london/",
+        "/bike/yamaha-ys-125-motorcycle-purchased-in-cowplain-hampshire/",
+        "/bike/yamaha-ys-125-motorcycle-purchased-in-farnborough-hampshire/",
+        "/bike/yamaha-yzf-r125-motorcycle-purchased-in-broadstairs-kent/",
+        "/bike/yamaha-yzf-r125-motorcycle-purchased-in-chiswick-london/",
+        "/bike/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/",
+        "/bike/yamaha-yzf-r6-motorcycle-purchased-in-swanley-kent/"
+      ],
+      "targetOrderSha256": "6cba94b2e62c676f3c1619fcc14fb5ae6432023f66a05e9d180f8b78f822c120",
+      "pages": [
+        {
+          "family": "bike",
+          "page": 1,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/1/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/",
+          "initialStatus": 301,
+          "status": 200,
+          "title": "Bikes Archive - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/triumph-street-triple-motorcycle-purchased-in-lancing-sussex/",
+            "/bike/royal-enfield-hunter-350-motorcycle-purchased-in-caterham-surrey/",
+            "/bike/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/",
+            "/bike/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/",
+            "/bike/yamaha-ybr-125-motorcycle-purchased-in-redhill-surrey/",
+            "/bike/ducati-scrambler-800-icon-motorcycle-purchased-in-waterlooville-hampshire/",
+            "/bike/kawasaki-vulcan-650-motorcycle-purchased-in-greenwich-london/",
+            "/bike/yamaha-fz1n-motorcycle-purchased-in-frimley-surrey/",
+            "/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-winchester-hampshire/",
+            "/bike/bmw-s1000r-motorcycle-purchased-in-virginia-water-surrey/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 1,
+          "overlapCount": 0,
+          "matchingPaths": [],
+          "tiedBestPages": [
+            2,
+            13,
+            16
+          ],
+          "initialLocation": "https://www.bikebuyeruk.co.uk/bike/",
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "source-canonical-root"
+        },
+        {
+          "family": "bike",
+          "page": 2,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/2/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/2/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 2 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+            "/bike/ccm-r30-motorcycle-purchased-in-camden-london/",
+            "/bike/yamaha-fz1n-motorcycle-purchased-in-frimley-surrey/",
+            "/bike/yamaha-ys-125-motorcycle-purchased-in-feltham-london/",
+            "/bike/honda-nc750x-dct-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+            "/bike/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+            "/bike/honda-crf-300l-motorcycle-purchased-in-waterlooville-hampshire/",
+            "/bike/royal-enfield-hunter-350-motorcycle-purchased-in-caterham-surrey/",
+            "/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-walton-on-thames-surrey/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 2,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+            "/bike/ccm-r30-motorcycle-purchased-in-camden-london/"
+          ],
+          "tiedBestPages": [
+            2,
+            16
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 3,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/3/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/3/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 3 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+            "/bike/harley-davidson-dyna-fat-bob-motorcycle-purchased-in-gosport-hampshire/",
+            "/bike/suzuki-bandit-650-motorcycle-purchased-in-ringwood-hampshire/",
+            "/bike/yamaha-ys-125-motorcycle-purchased-in-feltham-london/",
+            "/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-winchester-hampshire/",
+            "/bike/honda-crf-300l-motorcycle-purchased-in-waterlooville-hampshire/",
+            "/bike/honda-vtx-1800-motorcycle-purchased-in-bromley-london/",
+            "/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-walton-on-thames-surrey/",
+            "/bike/moto-guzzi-v11-lemans-motorcycle-purchased-in-faversham-kent/",
+            "/bike/honda-nc750x-dct-motorcycle-purchased-in-sunbury-on-thames-surrey/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 16,
+          "overlapCount": 3,
+          "matchingPaths": [
+            "/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-walton-on-thames-surrey/",
+            "/bike/yamaha-ybr-125-custom-motorcycle-purchased-in-winchester-hampshire/",
+            "/bike/yamaha-ys-125-motorcycle-purchased-in-feltham-london/"
+          ],
+          "tiedBestPages": [
+            16
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 3,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 4,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/4/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/4/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 4 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+            "/bike/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+            "/bike/yamaha-fz1n-motorcycle-purchased-in-frimley-surrey/",
+            "/bike/ccm-r30-motorcycle-purchased-in-camden-london/",
+            "/bike/honda-msx-125-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+            "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-islington-london/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-godalming-surrey/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-whitstable-kent/",
+            "/bike/honda-vfr800-motorcycle-purchased-in-farnham-surrey/",
+            "/bike/bmw-r1200rt-motorcycle-purchased-in-petersfield-hampshire/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 9,
+          "overlapCount": 3,
+          "matchingPaths": [
+            "/bike/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-godalming-surrey/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-whitstable-kent/"
+          ],
+          "tiedBestPages": [
+            9
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 3,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 5,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/5/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/5/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 5 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/honda-pcx-125-scooter-purchased-in-snodland-kent/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-godalming-surrey/",
+            "/bike/sinnis-terrain-125-motorcycle-purchased-in-staines-upon-thames-surrey/",
+            "/bike/sinnis-apache-125-motorcycle-purchased-in-haywards-heath-sussex/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-rustington-sussex/",
+            "/bike/bmw-r1200rt-motorcycle-purchased-in-petersfield-hampshire/",
+            "/bike/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+            "/bike/sinnis-gpx-125-motorcycle-purchased-in-aldershot-hampshire/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-harrow-london/",
+            "/bike/yamaha-xsr-700-kenny-roberts-motorcycle-purchased-in-gravesend-kent/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 4,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/honda-cb500x-motorcycle-purchased-in-harrow-london/",
+            "/bike/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/"
+          ],
+          "tiedBestPages": [
+            4,
+            9,
+            12
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 6,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/6/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/6/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 6 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/honda-cbr-125-motorcycle-purchased-in-southampton-hampshire/",
+            "/bike/kawasaki-klx-250-motorcycle-purchased-in-ilford-london/",
+            "/bike/triumph-street-twin-motorcycle-purchased-in-tunbridge-wells-kent/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-camberley-surrey/",
+            "/bike/peugeot-speedfight-125-scooter-purchased-in-virginia-water-surrey/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-folkestone-kent/",
+            "/bike/bmw-r1200rt-motorcycle-purchased-in-horley-surrey/",
+            "/bike/yamaha-xsr-125-motorcycle-purchased-in-gravesend-kent/",
+            "/bike/triumph-bobber-motorcycle-purchased-in-littlehampton-sussex/",
+            "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-guildford-surrey/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 8,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-guildford-surrey/",
+            "/bike/kawasaki-klx-250-motorcycle-purchased-in-ilford-london/"
+          ],
+          "tiedBestPages": [
+            8
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 7,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/7/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/7/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 7 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/honda-cb500x-motorcycle-purchased-in-harrow-london/",
+            "/bike/triumph-street-twin-motorcycle-purchased-in-tunbridge-wells-kent/",
+            "/bike/triumph-street-twin-motorcycle-purchased-in-islington-london/",
+            "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-guildford-surrey/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-camberley-surrey/",
+            "/bike/yamaha-ybr-125-motorcycle-purchased-in-canterbury-kent/",
+            "/bike/honda-cbr-125-motorcycle-purchased-in-southampton-hampshire/",
+            "/bike/honda-cb650r-motorcycle-purchased-in-bognor-regis-sussex/",
+            "/bike/sinnis-terrain-125-motorcycle-purchased-in-alton-hampshire/",
+            "/bike/sinnis-apache-125-motorcycle-purchased-in-haywards-heath-sussex/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 4,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/honda-cb500x-motorcycle-purchased-in-harrow-london/",
+            "/bike/honda-cb650r-motorcycle-purchased-in-bognor-regis-sussex/"
+          ],
+          "tiedBestPages": [
+            4,
+            13
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 8,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/8/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/8/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 8 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/royal-enfield-guerella-450-motorcycle-purchased-in-newhaven-sussex/",
+            "/bike/honda-cb125r-motorcycle-purchased-in-woking-surrey/",
+            "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-guildford-surrey/",
+            "/bike/sinnis-terrain-125-motorcycle-purchased-in-alton-hampshire/",
+            "/bike/yamaha-xsr-700-kenny-roberts-motorcycle-purchased-in-gravesend-kent/",
+            "/bike/sinnis-apache-125-motorcycle-purchased-in-locks-heath-hampshire/",
+            "/bike/sinnis-hoodlum-125-motorcycle-purchased-in-stratford-london/",
+            "/bike/hyosung-gv125-aquila-motorcycle-purchased-in-farnborough-hampshire/",
+            "/bike/honda-cb500f-motorcycle-purchased-in-andover-hampshire/",
+            "/bike/benelli-bn125-motorcycle-purchased-in-herne-bay-kent/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 12,
+          "overlapCount": 3,
+          "matchingPaths": [
+            "/bike/sinnis-apache-125-motorcycle-purchased-in-locks-heath-hampshire/",
+            "/bike/sinnis-hoodlum-125-motorcycle-purchased-in-stratford-london/",
+            "/bike/sinnis-terrain-125-motorcycle-purchased-in-alton-hampshire/"
+          ],
+          "tiedBestPages": [
+            12
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 3,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 9,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/9/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/9/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 9 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-guildford-surrey/",
+            "/bike/bmw-r1200rt-motorcycle-purchased-in-horley-surrey/",
+            "/bike/yamaha-xsr-700-kenny-roberts-motorcycle-purchased-in-gravesend-kent/",
+            "/bike/yamaha-mt-125-motorcycle-purchased-in-feltham-london/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-whitstable-kent/",
+            "/bike/kawasaki-er6-n-motorcycle-purchased-in-chichester-sussex/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-godalming-surrey/",
+            "/bike/sinnis-gpx-125-motorcycle-purchased-in-aldershot-hampshire/",
+            "/bike/honda-vfr800-motorcycle-purchased-in-farnham-surrey/",
+            "/bike/bmw-r1200rt-motorcycle-purchased-in-petersfield-hampshire/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 9,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/ktm-rc-125-motorcycle-purchased-in-godalming-surrey/",
+            "/bike/ktm-rc-125-motorcycle-purchased-in-whitstable-kent/"
+          ],
+          "tiedBestPages": [
+            8,
+            9
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 10,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/10/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/10/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 10 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/sinnis-terrain-125-motorcycle-purchased-in-alton-hampshire/",
+            "/bike/sinnis-apache-125-motorcycle-purchased-in-haywards-heath-sussex/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-harrow-london/",
+            "/bike/yamaha-xsr-700-kenny-roberts-motorcycle-purchased-in-gravesend-kent/",
+            "/bike/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-rustington-sussex/",
+            "/bike/sinnis-terrain-125-motorcycle-purchased-in-staines-upon-thames-surrey/",
+            "/bike/harley-davidson-883-sportster-iron-motorcycle-purchased-in-harrow-london/",
+            "/bike/yamaha-xsr-125-motorcycle-purchased-in-gravesend-kent/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-camberley-surrey/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 9,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/ktm-duke-125-motorcycle-purchased-in-camberley-surrey/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-rustington-sussex/"
+          ],
+          "tiedBestPages": [
+            4,
+            9,
+            12
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 11,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/11/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/11/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 11 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/mutt-fat-sabbeth-125-motorcycle-purchased-in-canterbury-kent/",
+            "/bike/yamaha-ys-125-motorcycle-purchased-in-basingstoke-hampshire/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-camberley-surrey/",
+            "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-guildford-surrey/",
+            "/bike/triumph-street-twin-motorcycle-purchased-in-islington-london/",
+            "/bike/ktm-rc125-motorcycle-purchased-in-brighton-sussex/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-folkestone-kent/",
+            "/bike/royal-enfield-guerella-450-motorcycle-purchased-in-newhaven-sussex/",
+            "/bike/triumph-street-twin-motorcycle-purchased-in-hythe-hampshire-hampshire/",
+            "/bike/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 10,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/mutt-fat-sabbeth-125-motorcycle-purchased-in-canterbury-kent/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-camberley-surrey/"
+          ],
+          "tiedBestPages": [
+            10,
+            13
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 12,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/12/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/12/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 12 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/kawasaki-w800-motorcycle-purchased-in-tunbridge-wells-kent/",
+            "/bike/mutt-fat-sabbeth-125-motorcycle-purchased-in-canterbury-kent/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-basingstoke-hampshire/",
+            "/bike/suzuki-gsxr-125-motorcycle-purchased-in-ramsgate-kent/",
+            "/bike/honda-glr-125-motorcycle-purchased-in-aylesford-kent/",
+            "/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+            "/bike/triumph-explorer-motorcycle-purchased-in-maidstone-kent/",
+            "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+            "/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-haslemere-surrey/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 10,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/mutt-fat-sabbeth-125-motorcycle-purchased-in-canterbury-kent/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-haslemere-surrey/"
+          ],
+          "tiedBestPages": [
+            9,
+            10,
+            16
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 13,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/13/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/13/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 13 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/yamaha-nmax-125-scooter-purchased-in-haywards-heath-sussex/",
+            "/bike/yamaha-tricity-125-scooter-purchased-in-cobham-surrey/",
+            "/bike/yamaha-xsr-700-motorcycle-purchased-in-feltham-london/",
+            "/bike/triumph-street-twin-motorcycle-purchased-in-sevenoaks-kent/",
+            "/bike/yamaha-yzf-r125-motorcycle-purchased-in-worthing-sussex/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-herne-bay-kent/",
+            "/bike/yamaha-yzf-r6-motorcycle-purchased-in-woking-surrey/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-haslemere-surrey/",
+            "/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+            "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 15,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/yamaha-nmax-125-scooter-purchased-in-haywards-heath-sussex/",
+            "/bike/yamaha-tricity-125-scooter-purchased-in-cobham-surrey/"
+          ],
+          "tiedBestPages": [
+            15,
+            16,
+            17
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 14,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/14/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/14/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 14 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/honda-glr-125-motorcycle-purchased-in-aylesford-kent/",
+            "/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+            "/bike/triumph-explorer-motorcycle-purchased-in-maidstone-kent/",
+            "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+            "/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-haslemere-surrey/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-herne-bay-kent/",
+            "/bike/triumph-street-twin-motorcycle-purchased-in-sevenoaks-kent/",
+            "/bike/yamaha-yzf-r125-motorcycle-purchased-in-worthing-sussex/",
+            "/bike/honda-x-adv-750-scooter-purchased-in-peacehaven-sussex/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 13,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/triumph-explorer-motorcycle-purchased-in-maidstone-kent/",
+            "/bike/triumph-street-twin-motorcycle-purchased-in-sevenoaks-kent/"
+          ],
+          "tiedBestPages": [
+            13,
+            16
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 15,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/15/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/15/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 15 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/triumph-speed-triple-motorcycle-purchased-in-broadstairs-kent/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-basingstoke-hampshire/",
+            "/bike/yamaha-yzf-r6-motorcycle-purchased-in-woking-surrey/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-haslemere-surrey/",
+            "/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+            "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+            "/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+            "/bike/honda-glr-125-motorcycle-purchased-in-aylesford-kent/",
+            "/bike/honda-cbf125-motorcycle-purchased-in-bognor-regis-sussex/",
+            "/bike/suzuki-gsxr-125-motorcycle-purchased-in-ramsgate-kent/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 16,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+            "/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/"
+          ],
+          "tiedBestPages": [
+            16
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 16,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/16/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/16/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 16 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/yamaha-yzf-r6-motorcycle-purchased-in-woking-surrey/",
+            "/bike/piaggio-mp3-300-scooter-purchased-in-haslemere-surrey/",
+            "/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+            "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+            "/bike/triumph-explorer-motorcycle-purchased-in-maidstone-kent/",
+            "/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+            "/bike/honda-glr-125-motorcycle-purchased-in-aylesford-kent/",
+            "/bike/suzuki-gsxr-125-motorcycle-purchased-in-ramsgate-kent/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-basingstoke-hampshire/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-eastleigh-hampshire/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 16,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/yamaha-xt-125-motorcycle-purchased-in-redhill-surrey/",
+            "/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/"
+          ],
+          "tiedBestPages": [
+            16
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 17,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/17/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/17/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 17 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/yamaha-xv950r-motorcycle-purchased-in-sunbury-on-thames-surrey/",
+            "/bike/honda-glr-125-motorcycle-purchased-in-aylesford-kent/",
+            "/bike/honda-cbf125-motorcycle-purchased-in-bognor-regis-sussex/",
+            "/bike/suzuki-gsxr-125-motorcycle-purchased-in-ramsgate-kent/",
+            "/bike/ktm-duke-125-motorcycle-purchased-in-basingstoke-hampshire/",
+            "/bike/peugeot-tweet-125-motorcycle-purchased-in-totton-hampshire/",
+            "/bike/honda-forza-750-scooter-purchased-in-croydon-london/",
+            "/bike/honda-crf1100-africa-twin-motorcycle-purchased-in-lancing-sussex/",
+            "/bike/honda-cbr1100-blackbird-motorcycle-purchased-in-eastbourne-sussex/",
+            "/bike/vespa-sprint-125-scooter-purchased-in-lancing-sussex/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 6,
+          "overlapCount": 3,
+          "matchingPaths": [
+            "/bike/honda-crf1100-africa-twin-motorcycle-purchased-in-lancing-sussex/",
+            "/bike/honda-forza-750-scooter-purchased-in-croydon-london/",
+            "/bike/honda-glr-125-motorcycle-purchased-in-aylesford-kent/"
+          ],
+          "tiedBestPages": [
+            6
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 3,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 18,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/18/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/18/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 18 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+            "/bike/honda-cbr1100-blackbird-motorcycle-purchased-in-eastbourne-sussex/",
+            "/bike/honda-nc750s-motorcycle-purchased-in-horsham-sussex/",
+            "/bike/royal-enfield-shotgun-650-motorcycle-purchased-in-reigate-surrey/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-uckfield-sussex/",
+            "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/",
+            "/bike/wk-bikes-scrambler-125-motorcycle-purchased-in-wandsworth-london/",
+            "/bike/peugeot-django-125-scooter-purchased-in-hove-sussex/",
+            "/bike/ducati-monster-s2r-1000-motorcycle-purchased-in-brighton-sussex/",
+            "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 14,
+          "overlapCount": 3,
+          "matchingPaths": [
+            "/bike/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+            "/bike/wk-bikes-scrambler-125-motorcycle-purchased-in-wandsworth-london/",
+            "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/"
+          ],
+          "tiedBestPages": [
+            14
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 3,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 19,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/19/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/19/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 19 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/ducati-supersport-950-motorcycle-purchased-in-hastings-sussex/",
+            "/bike/yamaha-mt-07-motorcycle-purchased-in-worthing-sussex/",
+            "/bike/honda-vfr-800-motorcycle-purchased-in-haslemere-surrey/",
+            "/bike/ajs-cadwell-125-motorcycle-purchased-in-pagham-hampshire/",
+            "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+            "/bike/ducati-monster-s2r-1000-motorcycle-purchased-in-brighton-sussex/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-ealing-london/",
+            "/bike/honda-sh-125-scooter-purchased-in-eastbourne-sussex/",
+            "/bike/aprilia-sr-125-gt-scooter-purchased-in-barnet-london/",
+            "/bike/kawasaki-vulcan-650-motorcycle-purchased-in-chichester-sussex/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 14,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/yamaha-mt-07-motorcycle-purchased-in-worthing-sussex/",
+            "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/"
+          ],
+          "tiedBestPages": [
+            1,
+            2,
+            7,
+            14
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "bike",
+          "page": 20,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/20/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/20/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Bikes Archive - Page 20 of 20 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/bike/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/",
+            "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+            "/bike/ducati-monster-s2r-1000-motorcycle-purchased-in-brighton-sussex/",
+            "/bike/honda-cb500x-motorcycle-purchased-in-ealing-london/",
+            "/bike/honda-sh-125-scooter-purchased-in-eastbourne-sussex/",
+            "/bike/aprilia-sr-125-gt-scooter-purchased-in-barnet-london/",
+            "/bike/royal-enfield-meteor-350-motorcycle-purchased-in-eastbourne-sussex/",
+            "/bike/ajs-cadwell-125-motorcycle-purchased-in-pagham-hampshire/",
+            "/bike/kawasaki-vulcan-650-motorcycle-purchased-in-chichester-sussex/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 1,
+          "overlapCount": 2,
+          "matchingPaths": [
+            "/bike/ajs-cadwell-125-motorcycle-purchased-in-pagham-hampshire/",
+            "/bike/aprilia-sr-125-gt-scooter-purchased-in-barnet-london/"
+          ],
+          "tiedBestPages": [
+            1
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 2,
+          "mappingReason": "maximum-record-overlap"
+        }
+      ],
+      "outOfBounds": {
+        "family": "bike",
+        "page": 21,
+        "sourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/21/",
+        "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/bike/page/21/",
+        "initialStatus": 404,
+        "status": 404,
+        "title": "Page not found - We Buy Any Bike – Bike Buyer UK",
+        "recordPaths": [],
+        "unknownBikePaths": [],
+        "initialLocation": null,
+        "finalStatus": 404
+      }
+    },
+    "blog": {
+      "oldLastPage": 4,
+      "targetLastPage": 4,
+      "preservedRecordCount": 37,
+      "observedUniqueRecords": 35,
+      "sourceListingOccurrences": 35,
+      "missingFromObservedListings": [
+        "/motorbike-valuation/",
+        "/sell-your-piaggio-mp3/"
+      ],
+      "targetOrderSha256": "77637a2e6683ed9e719884e76cb94fa3f87a943b2cabe9250ef00853dd548c1a",
+      "pages": [
+        {
+          "family": "blog",
+          "page": 1,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/1/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/blog/",
+          "initialStatus": 301,
+          "status": 200,
+          "title": "Blog - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/instant-free-motorbike-valuation-value-my-motorbike-free/",
+            "/get-the-best-deal-sell-my-motorbike-for-cash-today/",
+            "/sell-my-scooter-for-cash-today-quick-easy-service/",
+            "/sell-your-scooter-online-best-tips-for-selling-scooters-quickly/",
+            "/top-tips-for-buying-a-scooter-online-best-deals-advice/",
+            "/read-this-before-selling-we-want-your-motorbike-review/",
+            "/sell-my-motor-scooter-fast-easy-cash-today/",
+            "/the-best-tips-for-trading-in-a-motorcycle-maximize-your-trade-in-value/",
+            "/best-website-to-sell-motorcycle-for-cash-online/",
+            "/the-best-place-to-sell-a-motorcycle-online-top-recommendations/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 1,
+          "overlapCount": 4,
+          "matchingPaths": [
+            "/best-website-to-sell-motorcycle-for-cash-online/",
+            "/get-the-best-deal-sell-my-motorbike-for-cash-today/",
+            "/instant-free-motorbike-valuation-value-my-motorbike-free/",
+            "/read-this-before-selling-we-want-your-motorbike-review/"
+          ],
+          "tiedBestPages": [
+            2
+          ],
+          "initialLocation": "https://www.bikebuyeruk.co.uk/blog/",
+          "finalStatus": 200,
+          "maximumOverlapCount": 5,
+          "mappingReason": "source-canonical-root"
+        },
+        {
+          "family": "blog",
+          "page": 2,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/2/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/2/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Blog - Page 2 of 4 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/get-the-best-free-valuation-for-your-bike-value-my-bike-online/",
+            "/top-tips-for-using-autobike-trader-maximize-your-sales-and-buys/",
+            "/best-instant-free-motorbike-valuation-online/",
+            "/get-the-best-autotrader-bike-valuation-online-today/",
+            "/top-places-to-sell-my-motorbike-in-hampshire-get-the-best-deal-now/",
+            "/top-places-to-sell-my-motorbike-in-the-isle-of-wight-a-complete-guide/",
+            "/top-places-to-sell-my-motorbike-surrey-quick-and-easy-deals/",
+            "/best-ways-to-sell-my-motorbike-in-kent-quick-and-easy-tips/",
+            "/get-the-best-price-sell-my-motorbike-instant-valuation/",
+            "/sell-my-motorbike-berkshire-fast-easy-bike-selling/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 1,
+          "overlapCount": 5,
+          "matchingPaths": [
+            "/best-instant-free-motorbike-valuation-online/",
+            "/best-ways-to-sell-my-motorbike-in-kent-quick-and-easy-tips/",
+            "/get-the-best-autotrader-bike-valuation-online-today/",
+            "/get-the-best-free-valuation-for-your-bike-value-my-bike-online/",
+            "/get-the-best-price-sell-my-motorbike-instant-valuation/"
+          ],
+          "tiedBestPages": [
+            1
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 5,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "blog",
+          "page": 3,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/3/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/3/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Blog - Page 3 of 4 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/top-tips-to-sell-my-motorbike-in-oxfordshire-quick-easy-steps/",
+            "/sell-my-motorbike-west-sussex-fast-free-valuation/",
+            "/we-buy-bikes-fast-cash-offers-easy-selling/",
+            "/top-tips-to-sell-my-bike-buckinghamshire-get-the-best-deal/",
+            "/top-services-to-sell-my-motorbike-east-sussex-get-instant-quotes-today/",
+            "/sell-my-bike-bognor-regis-easy-top-paying-solutions/",
+            "/top-tips-for-sell-my-bike-chichester-get-the-best-deal-today/",
+            "/top-tips-to-sell-my-bike-hastings-hassle-free-valuation-cash-offers/",
+            "/sell-my-bike-crawley-best-value-quick-cash-options/",
+            "/top-tips-to-successfully-sell-my-bike-horsham/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 3,
+          "overlapCount": 6,
+          "matchingPaths": [
+            "/top-services-to-sell-my-motorbike-east-sussex-get-instant-quotes-today/",
+            "/top-tips-for-sell-my-bike-chichester-get-the-best-deal-today/",
+            "/top-tips-to-sell-my-bike-buckinghamshire-get-the-best-deal/",
+            "/top-tips-to-sell-my-bike-hastings-hassle-free-valuation-cash-offers/",
+            "/top-tips-to-sell-my-motorbike-in-oxfordshire-quick-easy-steps/",
+            "/top-tips-to-successfully-sell-my-bike-horsham/"
+          ],
+          "tiedBestPages": [
+            3
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 6,
+          "mappingReason": "maximum-record-overlap"
+        },
+        {
+          "family": "blog",
+          "page": 4,
+          "sourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/4/",
+          "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/4/",
+          "initialStatus": 200,
+          "status": 200,
+          "title": "Blog - Page 4 of 4 - We Buy Any Bike – Bike Buyer UK",
+          "recordPaths": [
+            "/get-top-offers-to-sell-my-bike-worthing-free-valuation-cash/",
+            "/sell-my-motorbike-london-fast-cash-free-valuation-today/",
+            "/top-tips-to-help-you-sell-my-bike-in-haywards-heath/",
+            "/sell-my-bike-eastbourne/",
+            "/sell-my-bike-brighton/"
+          ],
+          "unknownBikePaths": [],
+          "targetPage": 2,
+          "overlapCount": 3,
+          "matchingPaths": [
+            "/sell-my-bike-brighton/",
+            "/sell-my-bike-eastbourne/",
+            "/sell-my-motorbike-london-fast-cash-free-valuation-today/"
+          ],
+          "tiedBestPages": [
+            2
+          ],
+          "initialLocation": null,
+          "finalStatus": 200,
+          "maximumOverlapCount": 3,
+          "mappingReason": "maximum-record-overlap"
+        }
+      ],
+      "outOfBounds": {
+        "family": "blog",
+        "page": 5,
+        "sourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/5/",
+        "resolvedSourceUrl": "https://www.bikebuyeruk.co.uk/blog/page/5/",
+        "initialStatus": 404,
+        "status": 404,
+        "title": "Page not found - We Buy Any Bike – Bike Buyer UK",
+        "recordPaths": [],
+        "unknownBikePaths": [],
+        "initialLocation": null,
+        "finalStatus": 404
+      }
+    }
+  },
+  "sourceResponseCounts": {
+    "direct200": 22,
+    "initial301": 2,
+    "final200": 24
+  }
+}

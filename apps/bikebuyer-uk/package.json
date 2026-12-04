@@ -16,7 +16,8 @@
     "preflight:production": "node --import tsx scripts/production-preflight.mjs",
     "verify:source": "node scripts/verify-source.mjs",
     "test:comparison": "node scripts/run-visual-comparison.mjs",
-    "test:visual": "playwright test -c playwright.config.ts"
+    "test:visual": "playwright test -c playwright.config.ts",
+    "audit:seo": "node --conditions=react-server --import tsx scripts/audit-phase-one-seo.mjs"
   },
   "dependencies": {
     "heic-to": "1.6.6",
