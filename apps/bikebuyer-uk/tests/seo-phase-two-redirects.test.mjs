@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import fixture from './fixtures/phase-two-redirect-decisions-20261204.json' with {type:'json'};
+import finalDecisions from './fixtures/final-seo-decisions-20261204.json' with {type:'json'};
 import additions from '../data/bike-buyer/phase-two-redirects-20261204.json' with {type:'json'};
 import {bikeBuyerSourceRedirect,bikeBuyerPermanentRedirect,BIKE_BUYER_EXPLICIT_REDIRECT_PATHS} from '../src/content/bike-buyer-redirects.ts';
 import {MODEL_ARCHIVE_ALIASES,canonicalModelArchivePath,modelArchiveFamilyPaths} from '../src/content/bike-buyer-model-aliases.ts';
@@ -13,6 +14,7 @@ const byPath=new Map(pages.map(page=>[page.path,page]));
 const stage='https://bikebuyer-uk-production.vercel.app',production='https://www.bikebuyeruk.co.uk';
 const review={BBUK_PUBLIC_ORIGIN:stage,BBUK_PUBLIC_INDEXABLE:'false',VERCEL_ENV:'production'};
 const future={BBUK_PUBLIC_ORIGIN:production,BBUK_PUBLIC_INDEXABLE:'true',VERCEL_ENV:'production'};
+const historical=fixture.historical.map(row=>({...row,...finalDecisions.redirects.find(approved=>approved.from===row.from)}));
 const spellingPairs=[
  {from:'/bike-model/fat-sabbeth-125/',to:'/bike-model/fat-sabbath-125/',purchase:'/bike/mutt-fat-sabbeth-125-motorcycle-purchased-in-canterbury-kent/'},
  {from:'/bike-model/mastif-125/',to:'/bike-model/mastiff-125/',purchase:'/bike/mutt-mastif-125-motorcycle-purchased-in-gillingham-kent/'},
@@ -20,16 +22,15 @@ const spellingPairs=[
  {from:'/bike-model/guerella-450/',to:'/bike-model/guerrilla-450/',purchase:'/bike/royal-enfield-guerella-450-motorcycle-purchased-in-newhaven-sussex/'},
 ];
 
-test('all277 historical decisions resolve to276 exact permanent destinations and one explicitly pending source',()=>{
+test('all277 historical mappings resolve to approved permanent destinations while previous pending evidence is retained',()=>{
  assert.equal(fixture.historical.length,277);assert.equal(new Set(fixture.historical.map(row=>row.from)).size,277);
  assert.equal(fixture.pending.length,1);assert.equal(fixture.pending[0].from,'/sell-my-scooter/');
+ assert.equal(finalDecisions.redirects.length,1);assert.equal(finalDecisions.redirects[0].previousDecision,'pending-owner-destination');
  let implemented=0;
- for(const row of fixture.historical){
+ for(const row of historical){
   const query=new URLSearchParams('utm_source=phase-two&utm_campaign=historical&tag=one&tag=two&next=%2Fget-a-valuation%2F');
   const original=query.toString(),result=bikeBuyerPermanentRedirect(row.from,query);
-  if(row.decision==='pending-owner-destination'){
-   assert.equal(result,null,row.from);assert.equal(bikeBuyerSourceRedirect(row.from),null,row.from);continue;
-  }
+  assert.equal(row.decision,'implemented',row.from);
   implemented++;assert.ok(result,row.from);assert.equal(result.status,301);
   const actual=new URL(result.destination,stage);assert.equal(actual.pathname,row.to,row.from);
   assert.equal(actual.searchParams.get('utm_source'),'phase-two');assert.equal(actual.searchParams.get('utm_campaign'),'historical');
@@ -39,10 +40,10 @@ test('all277 historical decisions resolve to276 exact permanent destinations and
   assert.equal(bikeBuyerSourceRedirect(row.to),null,'no alias chain from '+row.from);
   assert.equal(bikeBuyerSourceRedirect(row.from.slice(0,-1)),row.to,'the pure resolver accepts the exact bare form');
  }
- assert.equal(implemented,276);
+ assert.equal(implemented,277);
 });
 
-test('all71 Phase1 rules retain their original path/query destination and304 explicit sources have no loops',()=>{
+test('all71 Phase1 rules retain their original path/query destination and305 explicit sources have no loops',()=>{
  assert.equal(fixture.baseline.phaseOneRules.length,71);
  const sources=new Set(fixture.baseline.phaseOneRules.map(row=>row.from));
  for(const row of fixture.baseline.phaseOneRules){
@@ -53,9 +54,9 @@ test('all71 Phase1 rules retain their original path/query destination and304 exp
   assert.equal(actual.searchParams.get('utm_source'),'preserved');assert.deepEqual(actual.searchParams.getAll('state'),['one','two']);
   assert.equal(bikeBuyerPermanentRedirect(actual.pathname,actual.searchParams),null,'no loop or chain from '+row.from);
  }
- for(const row of fixture.historical.filter(row=>row.decision==='implemented'))sources.add(row.from);
- assert.equal(sources.size,304);assert.ok(!sources.has('/sell-my-scooter/'));
- assert.equal(BIKE_BUYER_EXPLICIT_REDIRECT_PATHS.length,304);assert.deepEqual(new Set(BIKE_BUYER_EXPLICIT_REDIRECT_PATHS),sources);
+ for(const row of historical)sources.add(row.from);
+ assert.equal(sources.size,305);assert.ok(sources.has('/sell-my-scooter/'));
+ assert.equal(BIKE_BUYER_EXPLICIT_REDIRECT_PATHS.length,305);assert.deepEqual(new Set(BIKE_BUYER_EXPLICIT_REDIRECT_PATHS),sources);
 });
 
 test('229 new mappings are a unique exact whitelist, never a catch-all or an established source-page removal',()=>{
@@ -92,11 +93,11 @@ test('the12 manufacturer taxonomy aliases preserve their make collection intent 
   const purchases=sourceArchivePurchases(target,pages);assert.ok(purchases.length>0);
   assert.ok(purchases.every(page=>page.type==='purchase'));
  }
- assert.equal(bikeBuyerPermanentRedirect('/sell-my-scooter/'),null,'hold the genuinely ambiguous guide-versus-service destination');
+ assert.deepEqual(bikeBuyerPermanentRedirect('/sell-my-scooter/'),{destination:'/sell-your-scooter/',status:301},'owner approved the commercial destination; the established guide remains separate');
 });
 
 test('future website host and newly repaired HTML aliases combine in one301 without enabling the review host',()=>{
- for(const row of fixture.historical.filter(row=>row.decision==='implemented')){
+ for(const row of historical){
   for(const method of ['GET','HEAD']){
    const input=new URL(stage+row.from+'?utm_source=review&tag=one&tag=two');
    const staging=bikeBuyerWebsiteRedirect(input,method,review),cutover=bikeBuyerWebsiteRedirect(input,method,future);
@@ -105,7 +106,7 @@ test('future website host and newly repaired HTML aliases combine in one301 with
    assert.deepEqual(new URL(cutover.url).searchParams.getAll('tag'),['one','two']);
   }
  }
- assert.equal(bikeBuyerWebsiteRedirect(new URL(stage+'/sell-my-scooter/'),'GET',review),null);
+ assert.deepEqual(bikeBuyerWebsiteRedirect(new URL(stage+'/sell-my-scooter/'),'GET',review),{url:stage+'/sell-your-scooter/',status:301});
  for(const row of fixture.historical)for(const method of ['POST','PUT','PATCH','DELETE'])assert.equal(bikeBuyerWebsiteRedirect(new URL(stage+row.from),method,future),null);
 });
 

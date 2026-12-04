@@ -54,7 +54,11 @@ for(const viewport of viewports)test(`article whitespace links retain their orig
  for(const label of ['How quickly can you collect my AJS bike?','How do you pay for AJS motorcycles?'])await expect(article.getByRole('link',{name:label,exact:true})).toHaveAttribute('href','/faqs/payment-and-collection/');
  await expect(article.getByRole('link',{name:'We buy AJS motorcycles in any condition',exact:true})).toHaveAttribute('href','/faqs/problem-bikes/');
  await page.getByRole('heading',{name:'Selling Your AJS Motorcycle With Bike Buyer UK',exact:true}).scrollIntoViewIfNeeded();await page.screenshot({path:testInfo.outputPath(`ajs-restored-links-${viewport.width}.png`),animations:'disabled',caret:'initial',style:'nextjs-portal{display:none!important}'});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- for(const route of ['/get-the-best-autotrader-bike-valuation-online-today/','/instant-free-motorbike-valuation-value-my-motorbike-free/']){
-  expect((await page.goto(route,{waitUntil:'domcontentloaded'}))?.status()).toBe(200);const body=page.getByRole('article',{name:'Motorcycle buying information'});await expect(body.getByRole('link',{name:'Five easy steps to sell your motorcycle',exact:true})).toHaveAttribute('href','/faqs/selling-process/');await expect(body.getByRole('link',{name:'How do you pay for motorcycles?',exact:true})).toHaveAttribute('href','/faqs/payment-and-collection/');
+ for(const item of [
+  {route:'/get-the-best-autotrader-bike-valuation-online-today/',links:[['valuation and pricing FAQs','/faqs/valuations-and-pricing/'],['payment and collection information','/faqs/payment-and-collection/']]},
+  {route:'/instant-free-motorbike-valuation-value-my-motorbike-free/',links:[['Five easy steps to sell your motorcycle','/faqs/selling-process/'],['How do you pay for motorcycles?','/faqs/payment-and-collection/']]},
+ ]){
+  expect((await page.goto(item.route,{waitUntil:'domcontentloaded'}))?.status()).toBe(200);const body=page.getByRole('article',{name:'Motorcycle buying information'});
+  for(const [label,href]of item.links)await expect(body.getByRole('link',{name:label,exact:true})).toHaveAttribute('href',href);
  }
 });

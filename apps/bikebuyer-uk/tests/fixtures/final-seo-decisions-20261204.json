@@ -1,0 +1,17 @@
+{
+  "approvedAt": "2026-12-04",
+  "previousRelease": "6093c7739eb603400bede8c8ac6f977415134a7f",
+  "scope": "Explicit owner decisions after the Phase 2 review. Historical decision evidence remains unchanged in phase-two-redirect-decisions-20261204.json.",
+  "redirects": [
+    { "from": "/sell-my-scooter/", "to": "/sell-your-scooter/", "previousDecision": "pending-owner-destination", "decision": "implemented" }
+  ],
+  "approvedGalleryPaths": [
+    "/bike-model/honda/", "/bike-model/yamaha/", "/bike-model/sinnis/",
+    "/bike-model/cb125f/", "/bike-model/cb125r/", "/bike-model/cb500x/"
+  ],
+  "cleanPublicValuationPath": "/get-a-valuation/",
+  "futureBaseSitemapUrls": 319,
+  "explicitRedirectRules": 305,
+  "historicalRedirectMappings": 277,
+  "reviewIndexingEnabled": false
+}

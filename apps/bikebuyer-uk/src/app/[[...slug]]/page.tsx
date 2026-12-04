@@ -9,7 +9,7 @@ import {archivePageNumber} from '@/content/bike-buyer-source-archive';
 export const dynamic='force-dynamic';
 type Props={params:Promise<{slug?:string[]}>;searchParams:Promise<{page?:string}>};
 function routePath(slug:string[]=[]){return slug.length?`/${slug.join('/')}/`:'/';}
-export async function generateMetadata({params,searchParams}:Props):Promise<Metadata>{return designMetadata(routePath((await params).slug),Number((await searchParams).page)||1);}
+export async function generateMetadata({params,searchParams}:Props):Promise<Metadata>{const query=await searchParams;return designMetadata(routePath((await params).slug),Number(query.page)||1,query);}
 export default async function Page({params,searchParams}:Props){
  const path=routePath((await params).slug);
  const alias=bikeBuyerSourceRedirect(path);

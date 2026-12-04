@@ -47,10 +47,10 @@ test('effective SEO titles, canonical identity, future sitemap policy and all199
  const second=seo.designMetadata('/bike/',2),home=seo.designMetadata('/',999),company=seo.designMetadata('/about-us/company-information/');
  console.log(JSON.stringify({records,urls:sitemap().map(x=>x.url),robots:robots(),second:{title:second.title.absolute,canonical:second.alternates.canonical},home:{title:home.title.absolute,canonical:home.alternates.canonical},companyImage:company.openGraph.images[0]}));`;
  const run=extra=>JSON.parse(execFileSync(process.execPath,['--conditions=react-server','--import','tsx','--input-type=module','-e',code],{cwd:fileURLToPath(root),encoding:'utf8',env:{...process.env,...future,...extra}}));
- const result=run({});assert.equal(result.records.length,617);assert.equal(result.urls.length,312);assert.equal(new Set(result.urls).size,312);
+ const result=run({});assert.equal(result.records.length,617);assert.equal(result.urls.length,319);assert.equal(new Set(result.urls).size,319);
  for(const row of result.records){assert.equal(row.title,row.expectedTitle,row.path);assert.equal(row.og,row.title,row.path);assert.equal(row.twitter,row.title,row.path);assert.equal(row.canonical,canonical+row.path,row.path);assert.equal(row.robots.follow,true,row.path);}
  const purchases=result.records.filter(row=>row.type==='purchase');assert.equal(purchases.length,199);assert.ok(purchases.every(row=>row.eligible&&row.robots.index));
- assert.equal(result.records.filter(row=>row.eligible).length,312);assert.ok(result.urls.every(url=>url.startsWith(canonical+'/')));
+ assert.equal(result.records.filter(row=>row.eligible).length,319);assert.ok(result.urls.every(url=>url.startsWith(canonical+'/')));
  assert.equal(result.second.canonical,canonical+'/bike/?page=2');assert.match(result.second.title,/Page 2$/);assert.equal(result.home.canonical,canonical+'/');assert.doesNotMatch(result.home.title,/Page 999/);
  assert.deepEqual(result.robots.rules,{userAgent:'*',allow:'/',disallow:'/api/'});assert.equal(result.robots.sitemap,canonical+'/sitemap.xml');
  assert.equal(result.companyImage.width,1200);assert.equal(result.companyImage.height,630);assert.match(result.companyImage.url,/\/bike-buyer\/social-preview\.png$/);

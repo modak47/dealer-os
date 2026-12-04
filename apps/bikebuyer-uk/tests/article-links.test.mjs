@@ -26,5 +26,7 @@ test('editorial replacementLinks are matched without resurrecting removed source
 test('all617 effective pages retain their exact text and every previously matched article link',()=>{
  const code=`const {stagedPages}=require('./src/content/bike-buyer-staging.ts'),{preservedArticleBlocks}=require('./src/content/bike-buyer-preservation.ts'),{articleLinkMatches}=require('./src/content/bike-buyer-article-links.ts');let gained=0,lost=0,textChanged=0;for(const page of stagedPages)for(const block of preservedArticleBlocks(page)){const matches=articleLinkMatches(block);let rendered='',cursor=0;for(const m of matches){rendered+=block.text.slice(cursor,m.start)+m.text;cursor=m.end;}rendered+=block.text.slice(cursor);if(rendered!==block.text)textChanged++;cursor=0;const old=new Set();for(const[i,l]of(block.links??[]).entries()){const label=l.text.trim(),at=block.text.indexOf(label,cursor);if(!label||at<0)continue;old.add(i);cursor=at+label.length;}for(const i of old)if(!matches.some(m=>m.index===i))lost++;gained+=matches.filter(m=>!old.has(m.index)).length;}console.log(JSON.stringify({pages:stagedPages.length,gained,lost,textChanged}));`;
  const result=JSON.parse(execFileSync(process.execPath,['--import','tsx','-e',code],{cwd:fileURLToPath(new URL('../',import.meta.url)),encoding:'utf8'}));
- assert.deepEqual(result,{pages:617,gained:924,lost:0,textChanged:0});
+ // The approved Auto Trader replacement uses matching labels throughout;
+ // its six former whitespace-repair cases no longer belong to the source corpus.
+ assert.deepEqual(result,{pages:617,gained:918,lost:0,textChanged:0});
 });

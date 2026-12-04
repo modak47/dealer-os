@@ -4,7 +4,7 @@ import {bikeBuyerContact} from '@/content/bike-buyer-contact';
 import {bikeBuyerCompany} from '@/content/bike-buyer-legal';
 import {headers} from 'next/headers';
 import {siteIndexable,siteOrigin,siteCanonicalOrigin} from '@/content/site-deployment';
-import {indexableSourcePage} from '@/content/site-snapshot';
+import {indexableSourcePage,PUBLIC_VALUATION_PATH} from '@/content/site-snapshot';
 import type {PreviewSnapshot} from '@/content/cms-page-renderer';
 import {stagedPage} from '@/content/bike-buyer-staging';
 import additionalCopy from '../../../data/bike-buyer/design-source-pages.json';
@@ -17,12 +17,12 @@ import {bikeBuyerIcons} from '@/content/bike-buyer-icons';
 
 export function effectiveSeoTitle(path:string,pageNumber=1):string{
  const title=path==='/'?homepage.title:stagedPage(path)?.title??designPageTitle(path);
- return title+(path!=='/'&&pageNumber>1?` — Page ${pageNumber}`:'');
+ return title+(path!=='/'&&path!==PUBLIC_VALUATION_PATH&&pageNumber>1?` — Page ${pageNumber}`:'');
 }
 export function canonicalPageUrl(path:string,pageNumber=1):string{
- return siteCanonicalOrigin()+path+(path!=='/'&&pageNumber>1?`?page=${pageNumber}`:'');
+ return siteCanonicalOrigin()+path+(path!=='/'&&path!==PUBLIC_VALUATION_PATH&&pageNumber>1?`?page=${pageNumber}`:'');
 }
-export function designMetadata(path:string,pageNumber=1):Metadata {
+export function designMetadata(path:string,pageNumber=1,requestQuery:Readonly<Record<string,unknown>>={}):Metadata {
   const assetOrigin=siteOrigin();
   const source=stagedPage(path);
   const canonical=canonicalPageUrl(path,pageNumber),title=effectiveSeoTitle(path,pageNumber);
@@ -31,7 +31,9 @@ export function designMetadata(path:string,pageNumber=1):Metadata {
   const selectedImage=stagedImage??hero;
   const primaryUrl=new URL(selectedImage?.src??'/bike-buyer/social-preview.png',assetOrigin).href;
   const description=path==='/'?homepage.seo.description:source?.seo?.description || [...originalCopy,...additionalCopy].find(r=>r.path===path)?.description || '';
-  return {title:{absolute:title},description,openGraph:{title,description,url:canonical,siteName:'Bike Buyer UK',locale:'en_GB',type:'website',images:[{url:primaryUrl,width:selectedImage?.width??1200,height:selectedImage?.height??630,alt:selectedImage?.alt??'Bike Buyer UK — personal motorcycle offers, free mainland collection and payment before loading'}]},twitter:{card:'summary_large_image',title,description,images:[primaryUrl]},robots:{index:siteIndexable()&&indexableSourcePage(path),follow:true,noarchive:true},icons:bikeBuyerIcons,alternates:{canonical}};
+  // Only the clean public entry is eligible; query values are never copied into SEO output.
+  const cleanPublicRequest=path!==PUBLIC_VALUATION_PATH||Object.keys(requestQuery).length===0;
+  return {title:{absolute:title},description,openGraph:{title,description,url:canonical,siteName:'Bike Buyer UK',locale:'en_GB',type:'website',images:[{url:primaryUrl,width:selectedImage?.width??1200,height:selectedImage?.height??630,alt:selectedImage?.alt??'Bike Buyer UK — personal motorcycle offers, free mainland collection and payment before loading'}]},twitter:{card:'summary_large_image',title,description,images:[primaryUrl]},robots:{index:siteIndexable()&&indexableSourcePage(path)&&cleanPublicRequest,follow:true,noarchive:true},icons:bikeBuyerIcons,alternates:{canonical}};
 }
 /** Intended-page SEO for private inspection only. No offers, ratings or invented address. */
 export async function PreviewSeo({path,title,page,breadcrumbs,pageNumber=1}:{path:string;title?:string;page?:PreviewSnapshot;breadcrumbs?:Crumb[];pageNumber?:number}) {

@@ -1752,9 +1752,9 @@
       "normalization": "lf",
       "sha256": "04526696e81cae77fb9a7a9de3a28ba3f90b7f3eda30cf990e3d6ddc4ef512b8",
       "approvedException": {
-        "sha256": "c325b8ee4a658db54f5d6d9cee466cfc571e4a0972159c3e20652a0c9a44e789",
-        "kind": "owner-approved-phase-two-implementation",
-        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Add only verified exact historical aliases and four model spelling pairs while retaining every Phase 1 redirect and API, signed-request and image boundaries; unresolved scooter alias remains pending.",
+        "sha256": "8f3e69fc09b7e902ae0e413316eccc256172bdad1a0e31b6590c5fddb702f9cf",
+        "kind": "owner-approved-final-seo-decisions",
+        "reason": "Explicit owner request 4 December 2026, Final SEO Decisions and Pre-Launch Preparation: Implement the explicitly approved exact scooter alias to the existing commercial scooter buying hub, retaining all prior exact redirects, query preservation and API/image boundaries.",
         "originalSha256": "04526696e81cae77fb9a7a9de3a28ba3f90b7f3eda30cf990e3d6ddc4ef512b8"
       },
       "previousApprovedExceptions": [
@@ -1762,6 +1762,12 @@
           "kind": "owner-approved-phase-one-seo",
           "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
           "sha256": "aa8d749083594faa60a0068c077763ed308a1a1152fd55f0e7db98eb99e66a33"
+        },
+        {
+          "sha256": "c325b8ee4a658db54f5d6d9cee466cfc571e4a0972159c3e20652a0c9a44e789",
+          "kind": "owner-approved-phase-two-implementation",
+          "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Add only verified exact historical aliases and four model spelling pairs while retaining every Phase 1 redirect and API, signed-request and image boundaries; unresolved scooter alias remains pending.",
+          "originalSha256": "04526696e81cae77fb9a7a9de3a28ba3f90b7f3eda30cf990e3d6ddc4ef512b8"
         }
       ]
     },
@@ -1770,9 +1776,9 @@
       "normalization": "lf",
       "sha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e",
       "approvedException": {
-        "sha256": "7915b600bf7f9ddb4d75ac2c3121185dcf955fa3fbcdbfd368ec593038be1e60",
-        "kind": "owner-approved-phase-two-implementation",
-        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Apply the approved guarded Phase 2 factual content overlay after Phase 1 and before existing editorial media; original snapshots are immutable.",
+        "sha256": "4db3583d77b650ae838e6fcdf69fb8558125e18d466eaf9d998649df186c96b4",
+        "kind": "owner-approved-final-seo-decisions",
+        "reason": "Explicit owner request 4 December 2026, Final SEO Decisions and Pre-Launch Preparation: Apply the final approved Auto Trader replacement and scooter crosslinks plus six factual gallery descriptions after the preserved Phase 2 corrections, before original editorial-image assignment. Original snapshots and purchase records remain untouched.",
         "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
       },
       "previousApprovedExceptions": [
@@ -1791,6 +1797,12 @@
           "kind": "owner-approved-phase-one-seo",
           "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
           "sha256": "3c52311eee8147dd81f675395b576fe6c6dbd165e9c28aad4c003719e63ac001"
+        },
+        {
+          "sha256": "7915b600bf7f9ddb4d75ac2c3121185dcf955fa3fbcdbfd368ec593038be1e60",
+          "kind": "owner-approved-phase-two-implementation",
+          "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Apply the approved guarded Phase 2 factual content overlay after Phase 1 and before existing editorial media; original snapshots are immutable.",
+          "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
         }
       ],
       "approvedExceptionHistory": [

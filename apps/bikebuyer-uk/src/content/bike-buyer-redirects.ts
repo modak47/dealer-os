@@ -3,9 +3,11 @@ import aliases from '../../data/bike-buyer/source-redirects.json' with {type:'js
 import phaseTwo from '../../data/bike-buyer/phase-two-redirects-20261204.json' with {type:'json'};
 import {MODEL_ARCHIVE_ALIASES} from './bike-buyer-model-aliases.ts';
 import {canonicalInternalPath} from './brand-links.ts';
+/** Owner approved the commercial scooter destination on 4 December 2026. */
+const launchApprovedRedirects=[{from:'/sell-my-scooter/',to:'/sell-your-scooter/'}];
 /** Exact reviewed aliases only; a duplicate source fails closed rather than silently choosing a target. */
 const sourceRedirects=new Map<string,string|null>();
-for(const {from,to}of [...aliases,...editorial,...MODEL_ARCHIVE_ALIASES,...phaseTwo])sourceRedirects.set(from,sourceRedirects.has(from)?null:to);
+for(const {from,to}of [...aliases,...editorial,...MODEL_ARCHIVE_ALIASES,...phaseTwo,...launchApprovedRedirects])sourceRedirects.set(from,sourceRedirects.has(from)?null:to);
 /** Source-observed aliases and explicitly reviewed equivalents; destination publication is checked by each caller. */
 export function bikeBuyerSourceRedirect(path:string){const normalized=canonicalInternalPath(path),to=sourceRedirects.get(normalized);return typeof to==='string'&&/^\/(?:[a-z0-9-]+\/)*$/.test(to)&&to!==normalized?to:null;}
 
@@ -26,7 +28,7 @@ export const LEGACY_ARCHIVE_PAGE_MAP:Readonly<Record<'/bike/'|'/blog/',Readonly<
 /** The three child sitemap filenames are the WordPress source's advertised sitemap families. */
 export const LEGACY_SITEMAP_PATHS=Object.freeze(['/sitemap_index.xml','/post-sitemap.xml','/page-sitemap.xml','/bike-sitemap.xml'] as const);
 
-/** Canonical spellings of the304 exact migration sources, before general host/query normalization.
+/** Canonical spellings of the305 exact migration sources, before general host/query normalization.
  * Derived only from small approved alias tables and the original pagination bounds. */
 export const BIKE_BUYER_EXPLICIT_REDIRECT_PATHS=Object.freeze([
  ...sourceRedirects.keys(),

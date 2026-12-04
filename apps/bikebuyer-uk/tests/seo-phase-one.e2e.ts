@@ -11,10 +11,22 @@ test('review deployment retains noindex, crawler-readable public pages and an em
 });
 
 test('legacy paths, model aliases and homepage pagination return real301 responses',async({request,baseURL})=>{
- for(const [from,to]of [['/contact-us/','/about-us/contact-us/'],['/bike/page/2/','/bike/?page=2'],['/bike/page/18/','/bike/?page=14'],['/bike/page/20/','/bike/'],['/blog/page/4/','/blog/?page=2'],['/bike-model/yzf-r6-2/','/bike-model/yzf-r6/'],['/sitemap_index.xml','/sitemap.xml'],['/?page=999&utm_source=review','/?utm_source=review']]){
+ for(const [from,to]of [['/contact-us/','/about-us/contact-us/'],['/sell-my-scooter/?utm_source=approved&tag=one&tag=two','/sell-your-scooter/?utm_source=approved&tag=one&tag=two'],['/bike/page/2/','/bike/?page=2'],['/bike/page/18/','/bike/?page=14'],['/bike/page/20/','/bike/'],['/blog/page/4/','/blog/?page=2'],['/bike-model/yzf-r6-2/','/bike-model/yzf-r6/'],['/sitemap_index.xml','/sitemap.xml'],['/?page=999&utm_source=review','/?utm_source=review']]){
   const response=await request.get(from,{maxRedirects:0});expect(response.status(),from).toBe(301);const target=new URL(response.headers().location,baseURL);expect(target.pathname+target.search,from).toBe(to);
  }
  for(const path of ['/bike/page/21/','/blog/page/5/','/this-does-not-exist/'])expect((await request.get(path,{maxRedirects:0})).status(),path).toBe(404);
+});
+
+test('valuation query variants keep a clean SEO identity without exposing query markers in public metadata or structured data',async({request})=>{
+ const marker='SYNTHETIC_PRIVATE_QUERY_601';
+ for(const query of ['',`?token=${marker}&receipt=${marker}`,`?page=1&saved=${marker}`]){
+  const response=await request.get('/get-a-valuation/'+query);expect(response.status()).toBe(200);const html=await response.text();
+  expect(html).toMatch(/<meta name="robots" content="noindex, follow/);expect(html).toContain(`<link rel="canonical" href="${canonical}/get-a-valuation/"`);
+  const publicMetadata=html.match(/<(?:meta|link)\b[^>]*>/g)?.join('')??'';expect(publicMetadata).not.toContain(marker);
+  const graphScripts=[...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(match=>match[1]);expect(graphScripts.length).toBeGreaterThan(0);expect(graphScripts.join('')).not.toContain(marker);
+  for(const content of graphScripts){const graph=JSON.parse(content)['@graph'];const document=graph.find((node:{'@type':string})=>node['@type']==='WebPage');if(document){expect(document.url).toBe(canonical+'/get-a-valuation/');expect(document.name).not.toContain('Page 2');}}
+ }
+ const invalid=await request.get(`/get-a-valuation/?page=2&saved=${marker}`);expect(invalid.status()).toBe(404);expect(await invalid.text()).toMatch(/<meta name="robots" content="noindex/);
 });
 
 test('paginated JSON-LD matches canonical URL and all metadata uses effective titles',async({page})=>{

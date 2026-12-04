@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
-import {SOURCE_TAXONOMY_PATHS,taxonomySeoPolicy} from '../src/content/bike-buyer-seo-route-policy.ts';
+import {SOURCE_TAXONOMY_PATHS,APPROVED_GALLERY_INDEX_PATHS,taxonomySeoPolicy} from '../src/content/bike-buyer-seo-route-policy.ts';
 import {MODEL_ARCHIVE_ALIASES,DEFERRED_MODEL_ARCHIVE_ALIASES,canonicalModelArchivePath,modelArchiveFamilyPaths} from '../src/content/bike-buyer-model-aliases.ts';
 import {sourceArchivePurchases,sourceRelations} from '../src/content/bike-buyer-source-archive.ts';
 import {bikeBuyerSourceRedirect,bikeBuyerPermanentRedirect,LEGACY_PAGINATION_BOUNDS,LEGACY_OLD_PAGINATION_BOUNDS,LEGACY_ARCHIVE_PAGE_MAP,LEGACY_SITEMAP_PATHS} from '../src/content/bike-buyer-redirects.ts';
@@ -14,10 +14,13 @@ const legacyEvidence=JSON.parse(fs.readFileSync(new URL('./fixtures/legacy-archi
 const members=page=>sourceRelations(page).filter(link=>link.relationship==='source-archive-purchase').map(link=>link.pageId).sort();
 const normalized=value=>value.toLowerCase().replace(/[^a-z0-9]/g,'');
 
-test('304 saved taxonomy routes retain noindex-follow while commercial landings stay outside this policy',()=>{
+test('304 saved taxonomy routes have only six exact owner-approved indexing exceptions',()=>{
  assert.equal(SOURCE_TAXONOMY_PATHS.length,304);assert.equal(new Set(SOURCE_TAXONOMY_PATHS).size,304);
  assert.deepEqual(new Set(SOURCE_TAXONOMY_PATHS),new Set(pages.filter(page=>page.sourceArchive).map(page=>page.path)));
- for(const path of ['/bike-model/honda/','/bike-model/yamaha/','/bike-model/triumph/','/bike-place/brighton/','/bike-place/london/'])assert.deepEqual(taxonomySeoPolicy(path),{index:false,follow:true,reason:'source-taxonomy-awaiting-review'});
+ assert.equal(APPROVED_GALLERY_INDEX_PATHS.length,6);
+ for(const path of APPROVED_GALLERY_INDEX_PATHS)assert.deepEqual(taxonomySeoPolicy(path),{index:true,follow:true,reason:'owner-approved-source-gallery'});
+ for(const path of SOURCE_TAXONOMY_PATHS.filter(path=>!APPROVED_GALLERY_INDEX_PATHS.includes(path)))assert.deepEqual(taxonomySeoPolicy(path),{index:false,follow:true,reason:'source-taxonomy-awaiting-review'});
+ assert.equal(SOURCE_TAXONOMY_PATHS.filter(path=>!taxonomySeoPolicy(path).index).length,298);
  for(const path of ['/','/bike/','/blog/','/sell-your-honda-motorcycle/','/sell-my-bike-in-brighton/','/about-us/areas-we-serve/','/get-a-valuation/','/not-an-existing-route/'])assert.equal(taxonomySeoPolicy(path),null,path);
  for(const path of SOURCE_TAXONOMY_PATHS)assert.equal(taxonomySeoPolicy(path).follow,true,path);
 });
