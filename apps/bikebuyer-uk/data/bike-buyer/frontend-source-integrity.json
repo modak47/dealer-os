@@ -1576,9 +1576,9 @@
       "normalization": "lf",
       "sha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801",
       "approvedException": {
-        "sha256": "4ae2d30a862daf94ccdcb58886eb977efe6290b4246a3a6fea93b6af6c69a1a0",
-        "kind": "owner-approved-phase-two-implementation",
-        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Natural purchase names and collection locations, deduplicated display destinations, compact verified gallery navigation, and explanatory text below the unchanged valuation form. Original source paths and photograph associations retained.",
+        "sha256": "48c1ffe9e98b2b71c2396da9bc1cf50b8fe6afb24bfe2b5386c06c5184171273",
+        "kind": "owner-approved-final-article-mobile-stability",
+        "reason": "Explicit owner request 4 December 2026, final mobile/performance acceptance: Keep the approved Auto Trader H1 exact while rendering its four mobile phrase lines consistently before and after the font loads. The route and exact heading condition restrict this to the approved article; other pages, metadata and valuation rendering are unchanged.",
         "originalSha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
       },
       "priorApprovedExceptions": [
@@ -1606,6 +1606,12 @@
           "kind": "owner-approved-phase-one-seo",
           "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
           "sha256": "063c54846654dae18fa79eb117f1958a516715f8b3b35794b105006c28c4a6de"
+        },
+        {
+          "sha256": "4ae2d30a862daf94ccdcb58886eb977efe6290b4246a3a6fea93b6af6c69a1a0",
+          "kind": "owner-approved-phase-two-implementation",
+          "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Natural purchase names and collection locations, deduplicated display destinations, compact verified gallery navigation, and explanatory text below the unchanged valuation form. Original source paths and photograph associations retained.",
+          "originalSha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
         }
       ]
     },
@@ -1647,11 +1653,19 @@
       "normalization": "lf",
       "sha256": "64f495484fd273389207ba408d4b6d1677e75c15e3d1102d322bd9851b3275f6",
       "approvedException": {
-        "sha256": "aa511753398ccb0042badfe22aa9ae3600abb2682ef09fe8e64ce9e69f06726e",
-        "kind": "owner-approved-phase-two-implementation",
-        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Style the new collection-location line with existing spacing and subdued colour; Phase 1 fonts and design tokens remain unchanged.",
+        "sha256": "a15f0a9a3f9be4f3198badbfa17de0fb93c5eae9e0d28a4b812fabb1f15e5d53",
+        "kind": "owner-approved-final-article-mobile-stability",
+        "reason": "Explicit owner request 4 December 2026, final mobile/performance acceptance: Add only the article heading selector and mobile whitespace handling for natural phrase breaks in its single text node. Desktop whitespace, global fonts, font metrics, design tokens, images, caching, APIs and DealerOS remain unchanged. This fixes the measured four-to-three-line font swap.",
         "originalSha256": "64f495484fd273389207ba408d4b6d1677e75c15e3d1102d322bd9851b3275f6"
-      }
+      },
+      "previousApprovedExceptions": [
+        {
+          "sha256": "aa511753398ccb0042badfe22aa9ae3600abb2682ef09fe8e64ce9e69f06726e",
+          "kind": "owner-approved-phase-two-implementation",
+          "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Style the new collection-location line with existing spacing and subdued colour; Phase 1 fonts and design tokens remain unchanged.",
+          "originalSha256": "64f495484fd273389207ba408d4b6d1677e75c15e3d1102d322bd9851b3275f6"
+        }
+      ]
     },
     {
       "path": "src/components/valuation/PhotoUploader.tsx",

@@ -15,6 +15,7 @@ import {sourceArchivePurchases} from '@/content/bike-buyer-source-archive';
 import {purchaseDisplay} from '@/content/bike-buyer-purchase-display';
 import {uniquePurchaseNavigationLinks,verifiedPurchaseNavigation} from '@/content/bike-buyer-purchase-navigation';
 import {articleLinkMatches} from '@/content/bike-buyer-article-links';
+import {AUTO_TRADER_ARTICLE_PATH,AUTO_TRADER_ARTICLE_H1} from '@/content/bike-buyer-launch-content';
 import type {HomepageContext} from './HomepageTemplate';
 import {PreviewHeader,PreviewFooter} from './BrandFrame';
 import {PreviewSeo} from './PreviewSeo';
@@ -58,10 +59,14 @@ export function StagedPageTemplate({page,context:c,pageNumber=1}:{page:PreviewSn
  const navigation=verifiedPurchaseNavigation(page,catalog),navigationLinks=navigation.links.filter(link=>target(link.pageId,c));
  const purchase=page.type==='purchase'?purchaseDisplay(page):null;
  const visibleBlocks=preservedArticleBlocks(page);
+ // Keep this approved long heading on the same mobile phrase lines in the
+ // fallback and loaded fonts; every other heading retains its natural wrapping.
+ const articleHeadingPhrases=['Auto Trader','Bike Valuation:','How Much Is My','Motorbike Worth?'];
+ const articleHeadingText=page.path===AUTO_TRADER_ARTICLE_PATH&&page.h1===AUTO_TRADER_ARTICLE_H1&&articleHeadingPhrases.join(' ')===page.h1?articleHeadingPhrases.join('\n'):null;
  const renderBlocks=()=>visibleBlocks.map((b,i)=>{const tag=['p','h2','h3','h4','li'].includes(b.tag)?b.tag:'p';return createElement(tag==='li'?'ul':tag,{key:i},tag==='li'?<li>{linkedText(b,c)}</li>:linkedText(b,c));});
  return <div className={s.site} data-brand="bike-buyer-uk"><PreviewHeader base={base} context={c}/><main id="bike-main"><PreviewSeo path={page.path} title={page.title} page={page} breadcrumbs={crumbs} pageNumber={current}/>
  {page.type==='valuation'?<><ValuationJourney heading={page.h1} intro={typeof fields.intro==='string'?fields.intro:undefined} privacyUrl={privacy} termsUrl={terms} contactUrl={target('/about-us/contact-us/',c)} faqUrl={target('/faqs/',c)}/>{visibleBlocks.length>0&&<section className={`${d.container} ${d.content}`} aria-label="About your motorcycle valuation"><article>{renderBlocks()}</article></section>}</>:<>
- <header className={d.intro}><div className={d.container}><nav aria-label="Breadcrumb">{crumbs.map((crumb,i)=><span key={crumb.path}>{i>0&&<span aria-hidden="true"> / </span>}{i<crumbs.length-1&&target(crumb.path,c)?<a href={target(crumb.path,c)!}>{crumb.label}</a>:<span aria-current="page">{crumb.label}</span>}</span>)}</nav><h1>{page.h1}</h1>{page.type==='purchase'?<p>A motorcycle bought by Bike Buyer UK.</p>:page.type!=='legal'&&<p>Personal offers. Free mainland collection. Payment before loading.</p>}{valuation&&page.type!=='legal'&&<a href={valuation} className={`${s.button} bbuk-primary`}>Request a personal valuation →</a>}</div></header>
+ <header className={d.intro}><div className={d.container}><nav aria-label="Breadcrumb">{crumbs.map((crumb,i)=><span key={crumb.path}>{i>0&&<span aria-hidden="true"> / </span>}{i<crumbs.length-1&&target(crumb.path,c)?<a href={target(crumb.path,c)!}>{crumb.label}</a>:<span aria-current="page">{crumb.label}</span>}</span>)}</nav><h1 className={articleHeadingText?d.articleHeading:undefined}>{articleHeadingText??page.h1}</h1>{page.type==='purchase'?<p>A motorcycle bought by Bike Buyer UK.</p>:page.type!=='legal'&&<p>Personal offers. Free mainland collection. Payment before loading.</p>}{valuation&&page.type!=='legal'&&<a href={valuation} className={`${s.button} bbuk-primary`}>Request a personal valuation →</a>}</div></header>
  {page.path==='/about-us/contact-us/'&&<section className={`${d.container} ${d.contactActions}`} aria-label="Contact Bike Buyer UK"><ContactDetails/></section>}
  {page.path==='/faqs/'&&<section className={`${d.container} ${d.helpTopics}`} aria-label="FAQ topics"><h2>Find answers about selling your motorcycle</h2><div>{helpTopics.filter(t=>target(t.path,c)).map(t=><a key={t.path} href={target(t.path,c)!}>{t.label} →</a>)}</div></section>}
  {(visibleBlocks.length>0||image||related.length>0)&&<div className={`${d.container} ${d.content}`}>
