@@ -9,7 +9,8 @@ import type {PreviewSnapshot} from '../src/content/cms-page-renderer';
 const sizes=[{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844}];
 const hero=(page:Page)=>page.getByRole('region',{name:'Motorcycle photographs',exact:true});
 const active=(page:Page)=>hero(page).locator('img:not([aria-hidden="true"])');
-const heroAssets=['stock-triumph-brighton','stock-honda-cm125','stock-ktm-duke390','stock-kawasaki-forest','stock-kawasaki-street'].map(id=>assets.find(asset=>asset.id===id)!);
+const originalTriumph=originalMedia.find(asset=>asset.id==='hero-triumph-street-twin-photo')!;
+const heroAssets=[{...originalTriumph,alt:'Red Triumph Street Twin photographed beside a flint wall',caption:'Purchase archive: Triumph Street Twin.'},...['stock-triumph-brighton','stock-honda-cm125','stock-ktm-duke390','stock-kawasaki-forest','stock-kawasaki-street'].map(id=>assets.find(asset=>asset.id===id)!)];
 const titles=heroAssets.map(asset=>asset.alt);
 const originalProcess=originalHome.modules.find(module=>module.type==='bb-process')!.fields.items! as {imageId:string;alt:string;pageId:string}[];
 type ArticleImage={src:string;width:number;height:number;alt:string;caption?:string};
@@ -49,7 +50,7 @@ for(const size of sizes)test(`all hero photos, form continuity and editorial sec
  await page.goto('/');await ready(page);await decode(page);
  const registration=page.getByLabel('Your registration number').first();await registration.fill('AB12 CDE');
  const height=(await hero(page).boundingBox())!.height;
- for(let index=0;index<5;index++){
+ for(let index=0;index<heroAssets.length;index++){
   await expect(active(page)).toHaveAttribute('alt',titles[index]);await decode(page);
   await expect(hero(page).locator('figcaption')).toHaveText(heroAssets[index].caption);
   await expect(registration).toHaveValue('AB12 CDE');expect(Math.abs((await hero(page).boundingBox())!.height-height)).toBeLessThan(1);
@@ -61,7 +62,7 @@ for(const size of sizes)test(`all hero photos, form continuity and editorial sec
   await photoCapture(page,info.outputPath(`hero-${size.width}-${index+1}.png`));
   await hero(page).getByRole('button',{name:'Next motorcycle photograph'}).click();
  }
- await expect(active(page)).toHaveAttribute('alt',titles[0]);await hero(page).getByRole('button',{name:'Previous motorcycle photograph'}).click();await expect(active(page)).toHaveAttribute('alt',titles[4]);
+ await expect(active(page)).toHaveAttribute('alt',titles[0]);await hero(page).getByRole('button',{name:'Previous motorcycle photograph'}).click();await expect(active(page)).toHaveAttribute('alt',titles.at(-1)!);
  const process=page.locator('#how-it-works');await expect(process.locator('img')).toHaveCount(3);await expect(process.locator('figcaption')).toHaveCount(0);
  for(const [index,item]of originalProcess.entries()){
   const photo=originalMedia.find(asset=>asset.id===item.imageId)!;

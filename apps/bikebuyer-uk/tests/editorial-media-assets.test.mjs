@@ -134,6 +134,26 @@ test('real guide and collection metadata use the assigned original photo and tru
  }
 });
 
+test('the original Triumph leads the six-photo hero and supplies matching homepage metadata',()=>{
+ const original=read('media-provenance').find(asset=>asset.id==='hero-triumph-street-twin-photo');
+ assert.equal(original.generated,false);assert.equal(original.usage,'source-photograph');
+ assert.equal(sha256(fs.readFileSync(new URL('public'+original.path,root))),original.sha256);
+ const result=applicationResult([
+  "import {createRequire} from 'node:module';const require=createRequire(import.meta.url);const headerModule=require.resolve('next/headers');require(headerModule);require.cache[headerModule].exports={headers:async()=>new Headers({'x-nonce':'hero-test'})};globalThis.React=require('react');",
+  "const sourceImport=await import('./src/content/site-snapshot.ts');const source=sourceImport.default??sourceImport;const seoImport=await import('./src/components/bike-buyer/PreviewSeo.tsx');const seo=seoImport.default??seoImport;",
+  "const photoImport=await import('./src/content/bike-buyer-photography.ts');const photos=photoImport.default??photoImport;const page=source.sourcePage('/');const element=await seo.PreviewSeo({path:'/',page});console.log(JSON.stringify({photos:photos.heroPhotos,metadata:seo.designMetadata('/'),graph:JSON.parse(element.props.dangerouslySetInnerHTML.__html)['@graph']}));",
+ ].join('\n'),{server:true});
+ assert.deepEqual(result.photos.map(photo=>photo.id),['hero-triumph-street-twin-photo','stock-triumph-brighton','stock-honda-cm125','stock-ktm-duke390','stock-kawasaki-forest','stock-kawasaki-street']);
+ assert.equal(new Set(result.photos.map(photo=>photo.src)).size,6);
+ const expected={id:original.id,src:original.path,width:1440,height:1080,alt:'Red Triumph Street Twin photographed beside a flint wall',caption:'Purchase archive: Triumph Street Twin.'};
+ assert.deepEqual(result.photos[0],expected);
+ const url='https://bikebuyer-uk-production.vercel.app'+original.path;
+ assert.deepEqual(result.metadata.openGraph.images[0],{url,width:1440,height:1080,alt:expected.alt});
+ assert.deepEqual(result.metadata.twitter.images,[url]);
+ const schema=result.graph.find(node=>node['@type']==='WebPage').primaryImageOfPage;
+ assert.equal(schema.url,url);assert.equal(schema.width,1440);assert.equal(schema.height,1080);assert.equal(schema.caption,expected.caption);
+});
+
 test('the public registry and public filenames contain no private van material or fabricated purchase claims',()=>{
  for(const asset of assets){
   assert.doesNotMatch(JSON.stringify(asset),/(?:grey|gray)[-_ ]?van|private[-_/ ]preview/i);
