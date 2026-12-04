@@ -65,3 +65,41 @@ export function homepagePurchaseCards(pages:readonly PreviewSnapshot[],media:rea
  const rank=new Map(featured.map((record,index)=>[record.pageId,index]));
  return cards.sort((a,b)=>(rank.get(a.pageId)??featured.length)-(rank.get(b.pageId)??featured.length));
 }
+
+const repeatedHomepagePurchases=[
+ '/bike/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/',
+ '/bike/ducati-monster-s2r-1000-motorcycle-purchased-in-brighton-sussex/',
+ '/bike/bmw-r1200gs-motorcycle-purchased-in-brighton-sussex/',
+ '/bike/triumph-street-twin-motorcycle-purchased-in-hythe-hampshire-hampshire/',
+] as const;
+function purchaseOrderHash(value:string):number{
+ let hash=2166136261;
+ for(const character of value)hash=Math.imul(hash^character.charCodeAt(0),16777619);
+ return hash>>>0;
+}
+const comparePurchaseCards=(a:HomepagePurchaseCard,b:HomepagePurchaseCard)=>
+ purchaseOrderHash(a.pageId)-purchaseOrderHash(b.pageId)||a.pageId.localeCompare(b.pageId,'en')||a.id.localeCompare(b.id,'en');
+
+/** Reorder existing cards only: mix confirmed makes and defer the four bikes
+ * already shown above. All card objects, featured assets and factual links stay intact. */
+export function mixHomepagePurchaseCards(cards:readonly HomepagePurchaseCard[]):HomepagePurchaseCard[]{
+ const tailRank=new Map<string,number>(repeatedHomepagePurchases.map((path,index)=>[path,index]));
+ const groups=new Map<string,HomepagePurchaseCard[]>(),unknown:HomepagePurchaseCard[]=[],tail:HomepagePurchaseCard[]=[];
+ for(const card of cards){
+  if(tailRank.has(card.pageId)){tail.push(card);continue;}
+  const make=card.makeLabel?key(card.makeLabel):'';
+  if(!make){unknown.push(card);continue;}
+  if(!groups.has(make))groups.set(make,[]);
+  groups.get(make)!.push(card);
+ }
+ const makes=[...groups.keys()].sort((a,b)=>purchaseOrderHash(a)-purchaseOrderHash(b)||a.localeCompare(b,'en'));
+ for(const group of groups.values())group.sort(comparePurchaseCards);
+ const mixed:HomepagePurchaseCard[]=[];
+ const rounds=Math.max(0,...[...groups.values()].map(group=>group.length));
+ for(let round=0;round<rounds;round++)for(const make of makes){
+  const card=groups.get(make)![round];if(card)mixed.push(card);
+ }
+ unknown.sort(comparePurchaseCards);
+ tail.sort((a,b)=>tailRank.get(a.pageId)!-tailRank.get(b.pageId)!||comparePurchaseCards(a,b));
+ return [...mixed,...unknown,...tail];
+}

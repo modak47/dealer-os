@@ -1493,9 +1493,9 @@
       "normalization": "lf",
       "sha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb",
       "approvedException": {
-        "sha256": "6f22ec60b242e2f2a56935f0e89a3f21e54443ac49d8b4d27a18f3abb30ef7f5",
-        "kind": "owner-selected-licensed-photographs",
-        "reason": "Explicit owner request 3 December 2026: Show the six owner-selected, licensed real stock bike photographs in the homepage editorial slots and five wide photographs in an accessible rotating hero, retaining the previous purchase carousel and accessibility changes.",
+        "sha256": "aa292111ef5f35b491288b95aa0ba86c7b3f2f4c29262ff0943077160401875b",
+        "kind": "owner-requested-carousel-order-and-controls",
+        "reason": "Explicit owner request 4 December 2026: mix the existing 199 purchase cards by confirmed make, moving the three process bikes and original Triumph behind the remaining records so the opening group is different; retain native figure semantics for review slides instead of an invalid group-role override. All original cards, photographs, facts, links and source JSON remain unchanged.",
         "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
       },
       "previousApprovedExceptions": [
@@ -1509,6 +1509,12 @@
           "sha256": "73d267dc047a778eb0e4a719c98bdb4816a30c13f1d2191c7eabad621abc65e3",
           "kind": "owner-requested-purchase-carousel",
           "reason": "Explicit owner request 3 December 2026: rotate the bought-bike homepage cards through all 199 genuine purchase records, preserving the initial featured cards, card design, source images and page links; add accessible manual and pause controls. Retains the previously approved accessible Google rating name.",
+          "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
+        },
+        {
+          "sha256": "6f22ec60b242e2f2a56935f0e89a3f21e54443ac49d8b4d27a18f3abb30ef7f5",
+          "kind": "owner-selected-licensed-photographs",
+          "reason": "Explicit owner request 3 December 2026: Show the six owner-selected, licensed real stock bike photographs in the homepage editorial slots and five wide photographs in an accessible rotating hero, retaining the previous purchase carousel and accessibility changes.",
           "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
         }
       ]
@@ -1551,7 +1557,13 @@
     {
       "path": "src/components/bike-buyer/ReviewCarousel.tsx",
       "normalization": "lf",
-      "sha256": "ab9bf9c2a1579d37c47b0251bb1a9e6bf08fd3f260e8dcafef080bc2644040b6"
+      "sha256": "ab9bf9c2a1579d37c47b0251bb1a9e6bf08fd3f260e8dcafef080bc2644040b6",
+      "approvedException": {
+        "sha256": "1626d48d11c55505a756d275fdf7e1131cae9b0b697f9ad7fc10de117aeebfc0",
+        "kind": "owner-requested-carousel-order-and-controls",
+        "reason": "Explicit owner request 4 December 2026: replace prominent review playback text/buttons with quiet icon controls and a screen-reader-only position counter; preserve review content, links and navigation while keeping keyboard focus paused until explicit playback and preventing touch-hover playback stalls.",
+        "originalSha256": "ab9bf9c2a1579d37c47b0251bb1a9e6bf08fd3f260e8dcafef080bc2644040b6"
+      }
     },
     {
       "path": "src/components/bike-buyer/StagedPageTemplate.tsx",

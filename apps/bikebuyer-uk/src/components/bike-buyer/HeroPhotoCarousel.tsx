@@ -4,10 +4,9 @@ import Image from 'next/image';
 import {useCallback,useEffect,useId,useReducer,useRef,useState} from 'react';
 import s from './homepage-template.module.css';
 import styles from './hero-photo-carousel.module.css';
+import {CarouselControlIcon} from './CarouselControlIcon';
 
 export type HeroPhoto={id:string;src:string;width:number;height:number;alt:string;caption:string};
-
-const icon=(kind:'play'|'pause'|'previous'|'next')=><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">{kind==='pause'?<><path d="M8 5v14M16 5v14"/></>:kind==='play'?<path d="m8 5 11 7-11 7Z" fill="currentColor" stroke="none"/>:kind==='next'?<path d="m9 5 7 7-7 7"/>:<path d="m15 5-7 7 7 7"/>}</svg>;
 
 type PhotoRequest={position:number;requestId:number;reason:'automatic'|'manual'|'recovery'};
 type ActivePhoto={position:number;requestId:number;ready:boolean};
@@ -111,7 +110,6 @@ function HeroPhotoSequence({photos}:{photos:readonly HeroPhoto[]}){
  function move(direction:number){stopPlayback();dispatch({type:'advance',direction,automatic:false});}
  const active=state.active?photos[state.active.position]:null;
  const visible=[...(state.active?[{...state.active,hidden:false}]:[]),...(state.pending?[{...state.pending,hidden:true}]:[])];
- const available=state.count-state.failed.length;
  return <div ref={root} className={`${s.heroArt} ${styles.root}`} role="region" aria-roledescription="carousel" aria-label="Motorcycle photographs"
   onPointerEnter={event=>{if(event.pointerType==='mouse')updateEnvironment({hovered:true});}}
   onPointerLeave={event=>{if(event.pointerType==='mouse')updateEnvironment({hovered:false});}} onFocusCapture={stopPlayback}>
@@ -127,11 +125,12 @@ function HeroPhotoSequence({photos}:{photos:readonly HeroPhoto[]}){
    </div>}
   </figure>
   {photos.length>1&&state.active&&<div className={styles.controls}>
-   <span aria-live={environment.playing?'off':'polite'} aria-label={`Photo ${state.active.position+1} of ${photos.length}`}>{state.active.position+1} / {photos.length}</span>
+   <span className={styles.status} aria-live={environment.playing?'off':'polite'} aria-label={`Photo ${state.active.position+1} of ${photos.length}`}>{state.active.position+1} / {photos.length}</span>
+   <span className={styles.status} id={photoId+'-keys'}>Use the left and right arrow keys to browse motorcycle photographs.</span>
    <button type="button" title={environment.playing?'Pause photos':'Play photos'} aria-label={environment.playing?'Pause motorcycle photo rotation':'Play motorcycle photo rotation'} aria-controls={photoId}
-    onPointerDown={()=>{pointerWasPlaying.current=environmentRef.current.playing;}} onClick={event=>{interacted.current=true;updateEnvironment({playing:event.detail>0?!pointerWasPlaying.current:!environmentRef.current.playing});}}>{icon(environment.playing?'pause':'play')}</button>
-   <button type="button" title="Previous photo" aria-label="Previous motorcycle photograph" aria-controls={photoId} disabled={state.pending!==null||available<2} onClick={()=>move(-1)}>{icon('previous')}</button>
-   <button type="button" title="Next photo" aria-label="Next motorcycle photograph" aria-controls={photoId} disabled={state.pending!==null||available<2} onClick={()=>move(1)}>{icon('next')}</button>
+    aria-describedby={photoId+'-keys'} aria-keyshortcuts="ArrowLeft ArrowRight"
+    onKeyDown={event=>{if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();move(event.key==='ArrowLeft'?-1:1);}}}
+    onPointerDown={()=>{pointerWasPlaying.current=environmentRef.current.playing;}} onClick={event=>{interacted.current=true;updateEnvironment({playing:event.detail>0?!pointerWasPlaying.current:!environmentRef.current.playing});}}><CarouselControlIcon kind={environment.playing?'pause':'play'}/></button>
   </div>}
  </div>;
 }

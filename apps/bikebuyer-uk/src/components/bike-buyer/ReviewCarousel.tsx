@@ -1,18 +1,20 @@
 'use client';
 
-import {useEffect,useRef,useState,type ReactNode} from 'react';
+import {useCallback,useEffect,useRef,useState,type ReactNode} from 'react';
 import s from './homepage-template.module.css';
+import controls from './carousel-controls.module.css';
+import {CarouselControlIcon} from './CarouselControlIcon';
 
 export function ReviewCarousel({children,count}:{children:ReactNode;count:number}) {
+ const root=useRef<HTMLDivElement>(null),pointerWasPlaying=useRef(false),interacted=useRef(false);
  const viewport=useRef<HTMLDivElement>(null);
  const [playing,setPlaying]=useState(false);
  const [hovered,setHovered]=useState(false);
- const [focused,setFocused]=useState(false);
  const [inView,setInView]=useState(false);
  const [position,setPosition]=useState(1);
  useEffect(()=>{
   const preference=matchMedia('(prefers-reduced-motion: reduce)');
-  const frame=requestAnimationFrame(()=>setPlaying(!preference.matches));
+  const frame=requestAnimationFrame(()=>setPlaying(!preference.matches&&!interacted.current&&!root.current?.contains(document.activeElement)));
   const change=()=>{if(preference.matches)setPlaying(false);};
   preference.addEventListener('change',change);
   const observer=new IntersectionObserver(([entry])=>setInView(entry.isIntersecting),{threshold:0.15});
@@ -26,14 +28,22 @@ export function ReviewCarousel({children,count}:{children:ReactNode;count:number
   el.addEventListener('scroll',fit,{passive:true});fit();
   return()=>{observer.disconnect();el.removeEventListener('scroll',fit);};
  },[count]);
- function move(direction:number){const el=viewport.current;if(!el)return;const gap=24;const card=el.firstElementChild as HTMLElement|null;const step=(card?.offsetWidth??el.clientWidth)+gap;const end=el.scrollWidth-el.clientWidth;let left=el.scrollLeft+direction*step;if(left>end+2)left=0;if(left< -2)left=end;el.scrollTo({left,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
+ const move=useCallback((direction:number)=>{const el=viewport.current;if(!el)return;const gap=24;const card=el.firstElementChild as HTMLElement|null;const step=(card?.offsetWidth??el.clientWidth)+gap;const end=el.scrollWidth-el.clientWidth;let left=el.scrollLeft+direction*step;if(left>end+2)left=0;if(left< -2)left=end;el.scrollTo({left,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});},[]);
  useEffect(()=>{
-  if(!playing||hovered||focused||!inView||count<2)return;
+  if(!playing||hovered||!inView||count<2)return;
   const timer=setInterval(()=>{if(!document.hidden)move(1);},7000);
   return()=>clearInterval(timer);
- },[playing,hovered,focused,inView,count]);
- return <div className={s.reviewCarousel} role="region" aria-roledescription="carousel" aria-label="Customer reviews" onMouseEnter={()=>setHovered(true)} onMouseLeave={()=>setHovered(false)} onFocusCapture={()=>setFocused(true)} onBlurCapture={e=>{if(!e.currentTarget.contains(e.relatedTarget))setFocused(false);}}>
-  <div className={s.carouselControls}><span aria-live="off">Review {position} of {count}</span><button type="button" onClick={()=>setPlaying(p=>!p)} aria-pressed={playing}>{playing?'Pause rotation':'Play rotation'}</button><button type="button" aria-label="Previous review" onClick={()=>{setPlaying(false);move(-1);}}>←</button><button type="button" aria-label="Next review" onClick={()=>{setPlaying(false);move(1);}}>→</button></div>
+ },[playing,hovered,inView,count,move]);
+ function stopPlayback(){interacted.current=true;setPlaying(false);}
+ return <div ref={root} className={s.reviewCarousel} role="region" aria-roledescription="carousel" aria-label="Customer reviews" onPointerEnter={event=>{if(event.pointerType==='mouse')setHovered(true);}} onPointerLeave={event=>{if(event.pointerType==='mouse')setHovered(false);}} onFocusCapture={stopPlayback}>
+  <div className={`${controls.controls} ${controls.review}`}>
+   <span className={controls.status} aria-live={playing?'off':'polite'} aria-atomic="true">Review {position} of {count}</span>
+   <div className={controls.buttons}>
+    <button type="button" className={controls.button} aria-controls="google-review-slides" aria-label={playing?'Pause rotation':'Play rotation'} title={playing?'Pause rotation':'Play rotation'} onPointerDown={()=>{pointerWasPlaying.current=playing;}} onClick={event=>{interacted.current=true;setPlaying(event.detail>0?!pointerWasPlaying.current:!playing);}}><CarouselControlIcon kind={playing?'pause':'play'}/></button>
+    <button type="button" className={controls.button} aria-controls="google-review-slides" aria-label="Previous review" title="Previous review" onClick={()=>{stopPlayback();move(-1);}}><CarouselControlIcon kind="previous"/></button>
+    <button type="button" className={controls.button} aria-controls="google-review-slides" aria-label="Next review" title="Next review" onClick={()=>{stopPlayback();move(1);}}><CarouselControlIcon kind="next"/></button>
+   </div>
+  </div>
   <div id="google-review-slides" ref={viewport} className={`${s.reviewGrid} ${s.reviewTrack}`} tabIndex={0} aria-label="Scroll through customer reviews" aria-live="off" onScroll={()=>{const el=viewport.current;const card=el?.firstElementChild as HTMLElement|null;if(el&&card)setPosition(Math.min(count,Math.round(el.scrollLeft/(card.offsetWidth+24))+1));}}>{children}</div>
  </div>;
 }

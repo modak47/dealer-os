@@ -32,6 +32,13 @@ async function expectTruthfulPhoto(figure:ReturnType<Page['locator']>,page:Page,
 }
 async function ready(page:Page){await page.evaluate(async()=>{await document.fonts.ready;});await expect(active(page)).toHaveAttribute('alt',titles[0]);await expect(hero(page).getByRole('button',{name:'Play motorcycle photo rotation'})).toBeAttached();}
 async function decode(page:Page){await active(page).evaluate(async node=>{await(node as HTMLImageElement).decode();});}
+async function browseHero(page:Page,direction=1){
+ const control=hero(page).getByRole('button',{name:/^(?:Play|Pause) motorcycle photo rotation$/});
+ await control.focus();await page.keyboard.press(direction<0?'ArrowLeft':'ArrowRight');
+}
+async function expectClipped(locator:ReturnType<Page['locator']>){
+ expect(await locator.evaluate(node=>{const rect=node.getBoundingClientRect(),style=getComputedStyle(node);return rect.width<=1&&rect.height<=1&&style.clip!=='auto';})).toBe(true);
+}
 async function decodePageImages(page:Page){
  // Scroll lazy images into view as a visitor would. Mutating loading before
  // React hydrates changes the server DOM and creates a test-induced mismatch.
@@ -53,6 +60,9 @@ for(const size of sizes)test(`all hero photos, form continuity and editorial sec
  for(let index=0;index<heroAssets.length;index++){
   await expect(active(page)).toHaveAttribute('alt',titles[index]);await decode(page);
   await expect(hero(page).locator('figcaption')).toHaveText(heroAssets[index].caption);
+  await expectClipped(hero(page).locator('figcaption'));
+  await expectClipped(hero(page).getByLabel(`Photo ${index+1} of ${heroAssets.length}`,{exact:true}));
+  await expect(hero(page).getByRole('button')).toHaveCount(1);
   await expect(registration).toHaveValue('AB12 CDE');expect(Math.abs((await hero(page).boundingBox())!.height-height)).toBeLessThan(1);
   await hero(page).scrollIntoViewIfNeeded();
   for(const control of await hero(page).getByRole('button').all()){
@@ -60,9 +70,9 @@ for(const size of sizes)test(`all hero photos, form continuity and editorial sec
    expect(await control.evaluate(node=>{const r=node.getBoundingClientRect();return node.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));})).toBe(true);
   }
   await photoCapture(page,info.outputPath(`hero-${size.width}-${index+1}.png`));
-  await hero(page).getByRole('button',{name:'Next motorcycle photograph'}).click();
+  await browseHero(page);
  }
- await expect(active(page)).toHaveAttribute('alt',titles[0]);await hero(page).getByRole('button',{name:'Previous motorcycle photograph'}).click();await expect(active(page)).toHaveAttribute('alt',titles.at(-1)!);
+ await expect(active(page)).toHaveAttribute('alt',titles[0]);await browseHero(page,-1);await expect(active(page)).toHaveAttribute('alt',titles.at(-1)!);
  const process=page.locator('#how-it-works');await expect(process.locator('img')).toHaveCount(3);await expect(process.locator('figcaption')).toHaveCount(0);
  for(const [index,item]of originalProcess.entries()){
   const photo=originalMedia.find(asset=>asset.id===item.imageId)!;
@@ -139,9 +149,9 @@ test('hero autoplay pauses on keyboard and form focus, hover and reduced motion'
 
 test('a failed incoming photo keeps the current photo and leaves manual controls usable',async({page})=>{
  await page.route('**/_next/image/**',route=>{const src=new URL(route.request().url()).searchParams.get('url')||'';return src===heroAssets[1].path?route.fulfill({status:404,body:'synthetic image failure'}):route.continue();});
- await page.goto('/');await ready(page);await decode(page);await hero(page).getByRole('button',{name:'Next motorcycle photograph'}).click();
- await expect(hero(page).getByRole('button',{name:'Next motorcycle photograph'})).toBeEnabled();await expect(active(page)).toHaveAttribute('alt',titles[0]);await decode(page);
- await hero(page).getByRole('button',{name:'Next motorcycle photograph'}).click();await expect(active(page)).toHaveAttribute('alt',titles[2]);await decode(page);
+ await page.goto('/');await ready(page);await decode(page);await browseHero(page);
+ await expect(hero(page).locator('img[aria-hidden="true"]')).toHaveCount(0);await expect(active(page)).toHaveAttribute('alt',titles[0]);await decode(page);
+ await browseHero(page);await expect(active(page)).toHaveAttribute('alt',titles[2]);await decode(page);
 });
 
 test('a failed first photo recovers while paused; total image failure can be retried without affecting the form',async({page})=>{
@@ -160,5 +170,5 @@ test('form focus cancels an in-flight automatic photo, while a requested manual 
  await page.goto('/');await decode(page);await hero(page).scrollIntoViewIfNeeded();await page.mouse.move(1,1);await seen;
  const registration=page.getByLabel('Your registration number').first();await registration.fill('AB12 CDE');await expect(hero(page).getByRole('button',{name:'Play motorcycle photo rotation'})).toBeAttached();
  release();await page.clock.install();await page.clock.fastForward(19000);await expect(active(page)).toHaveAttribute('alt',titles[0]);await expect(registration).toHaveValue('AB12 CDE');
- await hero(page).getByRole('button',{name:'Next motorcycle photograph'}).click();await registration.focus();await expect(active(page)).toHaveAttribute('alt',titles[1]);await expect(registration).toHaveValue('AB12 CDE');
+ await browseHero(page);await registration.focus();await expect(active(page)).toHaveAttribute('alt',titles[1]);await expect(registration).toHaveValue('AB12 CDE');
 });

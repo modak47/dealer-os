@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {homepagePurchaseCards} from '../src/content/homepage-purchase-cards.ts';
+import {homepagePurchaseCards,mixHomepagePurchaseCards} from '../src/content/homepage-purchase-cards.ts';
 import {archiveRecords,selectArchiveRecords} from '../src/content/bike-buyer-archive.ts';
 const root=new URL('../',import.meta.url);
 const read=name=>JSON.parse(fs.readFileSync(new URL(`data/bike-buyer/${name}.json`,root),'utf8'));
@@ -51,4 +51,51 @@ test('the helper does not mutate its inputs, duplicate purchases or invent fallb
  const missingImage={...original,modules:original.modules.map(module=>module.type==='bb-article'?{...module,fields:{...module.fields,image:undefined}}:module)};assert.deepEqual(homepagePurchaseCards([missingImage],media),[]);
  const foreign={...featured[0],brandId:'other-brand'},unknown={...featured[0],pageId:'/bike/not-a-real-purchase/'};
  const cards=homepagePurchaseCards(pages,media,[foreign,unknown]);assert.deepEqual(cards.map(card=>card.pageId),purchases.map(page=>page.path));assert.ok(!cards.some(card=>card.pageId===unknown.pageId));
+});
+
+test('mixed carousel opens with three confirmed different makes and defers the four already-shown purchases',()=>{
+ const cards=homepagePurchaseCards(pages,media,featured),mixed=mixHomepagePurchaseCards(cards);
+ const deferred=[
+  '/bike/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/',
+  '/bike/ducati-monster-s2r-1000-motorcycle-purchased-in-brighton-sussex/',
+  '/bike/bmw-r1200gs-motorcycle-purchased-in-brighton-sussex/',
+  '/bike/triumph-street-twin-motorcycle-purchased-in-hythe-hampshire-hampshire/',
+ ];
+ assert.equal(mixed.length,199);assert.ok(mixed.slice(0,3).every(card=>card.makeLabel));
+ assert.equal(new Set(mixed.slice(0,3).map(card=>card.makeLabel.toLocaleLowerCase('en-GB'))).size,3);
+ assert.ok(mixed.slice(0,195).every(card=>!deferred.includes(card.pageId)));
+ assert.deepEqual(mixed.slice(-4).map(card=>card.pageId),deferred);
+ for(const make of ['Honda','Ducati','BMW','Triumph'])
+  assert.ok(mixed.slice(0,195).some(card=>card.makeLabel===make),'other '+make+' purchases remain eligible');
+});
+
+test('mixing is a full199-card permutation that retains every original object, featured photograph and factual link',()=>{
+ const cards=homepagePurchaseCards(pages,media,featured),mixed=mixHomepagePurchaseCards(cards);
+ assert.equal(new Set(mixed.map(card=>card.pageId)).size,199);
+ assert.deepEqual(mixed.map(card=>card.pageId).sort(),cards.map(card=>card.pageId).sort());
+ for(const card of mixed)assert.strictEqual(card,cards.find(source=>source.pageId===card.pageId));
+ for(const record of featured){
+  const original=cards.find(card=>card.pageId===record.pageId),moved=mixed.find(card=>card.pageId===record.pageId);
+  assert.strictEqual(moved,original);assert.equal(moved.image.src,media.find(asset=>asset.id===record.image).path);
+ }
+});
+
+test('mixed order is immutable, repeatable, idempotent and independent of input ordering',()=>{
+ const cards=homepagePurchaseCards(pages,media,featured),before=JSON.stringify(cards);
+ const mixed=mixHomepagePurchaseCards(cards);
+ assert.deepEqual(mixHomepagePurchaseCards(cards),mixed);
+ assert.deepEqual(mixHomepagePurchaseCards([...cards].reverse()),mixed);
+ assert.deepEqual(mixHomepagePurchaseCards(mixed),mixed);
+ assert.equal(JSON.stringify(cards),before);
+ assert.notStrictEqual(mixed,cards);
+});
+
+test('small catalogues and unknown makes retain all supplied cards without inventing a make or dropping deferred bikes',()=>{
+ const cards=homepagePurchaseCards(pages,media,featured);
+ assert.deepEqual(mixHomepagePurchaseCards([]),[]);
+ assert.strictEqual(mixHomepagePurchaseCards([cards[0]])[0],cards[0]);
+ const unknown={...cards.find(card=>card.makeLabel==='AJS'),makeLabel:null,makePageId:null};
+ const sample=[cards[0],unknown,cards.find(card=>card.makeLabel==='Yamaha')],mixed=mixHomepagePurchaseCards(sample);
+ assert.equal(mixed.length,sample.length);for(const card of sample)assert.ok(mixed.includes(card));
+ assert.strictEqual(mixed.find(card=>card.pageId===unknown.pageId),unknown);assert.equal(unknown.makeLabel,null);
 });

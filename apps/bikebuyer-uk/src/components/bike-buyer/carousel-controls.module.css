@@ -1,0 +1,8 @@
+.controls{position:relative;display:flex;align-items:center;justify-content:flex-end;min-height:44px}
+.purchase{margin-bottom:18px}
+.review{margin-top:24px}
+.buttons{display:flex;align-items:center;gap:2px;flex-shrink:0}
+.button{display:inline-flex;align-items:center;justify-content:center;width:44px;min-width:44px;height:44px;min-height:44px;padding:8px;border:0;border-radius:50%;background:transparent;color:var(--muted,#5f6875);cursor:pointer}
+.button:hover{background:#0809080a;color:var(--ink,#080908)}
+.button.button:focus-visible{outline:3px solid #008000;outline-offset:3px}
+.status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
