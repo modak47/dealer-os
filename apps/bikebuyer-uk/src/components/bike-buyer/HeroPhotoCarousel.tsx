@@ -17,8 +17,9 @@ type PhotoAction=
  |{type:'failed';position:number;requestId:number}
  |{type:'cancel-automatic'}
  |{type:'retry'};
-type Environment={playing:boolean;hovered:boolean;inView:boolean;pageVisible:boolean};
-const canAutoplay=(environment:Environment)=>environment.playing&&!environment.hovered&&environment.inView&&environment.pageVisible;
+type Environment={playing:boolean;inView:boolean;pageVisible:boolean};
+const canAutoplay=(environment:Environment)=>environment.playing&&environment.inView&&environment.pageVisible;
+const PHOTO_INTERVAL_MS=6000;
 
 function initialPhotos(count:number):PhotoState{
  return {count,sequence:0,active:count?{position:0,requestId:0,ready:false}:null,pending:null,failed:[]};
@@ -70,10 +71,12 @@ export function HeroPhotoCarousel({photos}:{photos:readonly HeroPhoto[]}){
 function HeroPhotoSequence({photos}:{photos:readonly HeroPhoto[]}){
  const root=useRef<HTMLDivElement>(null),pointerWasPlaying=useRef(false),interacted=useRef(false),photoId=useId();
  const [state,dispatch]=useReducer(photoReducer,photos.length,initialPhotos);
- const [environment,setEnvironment]=useState<Environment>({playing:false,hovered:false,inView:false,pageVisible:true});
+ const [environment,setEnvironment]=useState<Environment>({playing:false,inView:false,pageVisible:true});
  const environmentRef=useRef(environment);
  const updateEnvironment=useCallback((patch:Partial<Environment>)=>{
-  const next={...environmentRef.current,...patch};environmentRef.current=next;setEnvironment(next);
+  const current=environmentRef.current,next={...current,...patch};
+  if(next.playing===current.playing&&next.inView===current.inView&&next.pageVisible===current.pageVisible)return;
+  environmentRef.current=next;setEnvironment(next);
   // This dispatch precedes any later load callback, even before React paints.
   if(!canAutoplay(next))dispatch({type:'cancel-automatic'});
  },[]);
@@ -102,17 +105,16 @@ function HeroPhotoSequence({photos}:{photos:readonly HeroPhoto[]}){
   const timer=setTimeout(()=>dispatch({type:'failed',position:pendingPosition,requestId:pendingRequestId}),15000);
   return()=>clearTimeout(timer);
  },[pendingPosition,pendingRequestId]);
+ const autoplay=canAutoplay(environment);
  useEffect(()=>{
-  if(!canAutoplay(environment)||!state.active?.ready||state.pending||state.count-state.failed.length<2)return;
-  const timer=setTimeout(()=>{if(canAutoplay(environmentRef.current))dispatch({type:'advance',direction:1,automatic:true});},9000);
+  if(!autoplay||!state.active?.ready||state.pending||state.count-state.failed.length<2)return;
+  const timer=setTimeout(()=>{if(canAutoplay(environmentRef.current))dispatch({type:'advance',direction:1,automatic:true});},PHOTO_INTERVAL_MS);
   return()=>clearTimeout(timer);
- },[environment,state.active,state.pending,state.count,state.failed]);
+ },[autoplay,state.active,state.pending,state.count,state.failed]);
  function move(direction:number){stopPlayback();dispatch({type:'advance',direction,automatic:false});}
  const active=state.active?photos[state.active.position]:null;
  const visible=[...(state.active?[{...state.active,hidden:false}]:[]),...(state.pending?[{...state.pending,hidden:true}]:[])];
- return <div ref={root} className={`${s.heroArt} ${styles.root}`} role="region" aria-roledescription="carousel" aria-label="Motorcycle photographs"
-  onPointerEnter={event=>{if(event.pointerType==='mouse')updateEnvironment({hovered:true});}}
-  onPointerLeave={event=>{if(event.pointerType==='mouse')updateEnvironment({hovered:false});}} onFocusCapture={stopPlayback}>
+ return <div ref={root} className={`${s.heroArt} ${styles.root}`} role="region" aria-roledescription="carousel" aria-label="Motorcycle photographs" onFocusCapture={stopPlayback}>
   <figure id={photoId} className={styles.frame} aria-live="off">
    {visible.map(request=>{const photo=photos[request.position];return <Image key={`${photo.id}:${request.requestId}`} src={photo.src} width={photo.width} height={photo.height}
     alt={request.hidden?'':photo.alt} aria-hidden={request.hidden?true:undefined} className={`${s.heroBike} ${request.hidden?styles.pending:''}`}

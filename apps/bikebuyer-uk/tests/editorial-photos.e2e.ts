@@ -136,15 +136,32 @@ for(const size of sizes)test(`all 37 guide cards stay distinct across pagination
  expect(seenPhotos.size).toBe(37);expect(seenGuides.size).toBe(37);expect(errors).toEqual([]);
 });
 
-test('hero autoplay pauses on keyboard and form focus, hover and reduced motion',async({page})=>{
+for(const size of sizes)test(`hero starts within one interval while hovered at ${size.width}x${size.height}`,async({page},info)=>{
+ await page.setViewportSize(size);await page.emulateMedia({reducedMotion:'no-preference'});await mockFormApi(page);
+ const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));page.on('console',message=>{if(message.type()==='error')errors.push(message.text());});
+ await page.goto('/');await decode(page);await expect(hero(page).getByRole('button',{name:'Pause motorcycle photo rotation'})).toBeAttached();
+ await hero(page).hover();await page.evaluate(()=>new Promise<void>(resolve=>requestAnimationFrame(()=>resolve())));
+ const initialHeight=(await hero(page).boundingBox())!.height,started=Date.now();
+ // Repeated unchanged browser notifications must not restart the dwell timer.
+ for(let index=0;index<5;index++){await page.waitForTimeout(1000);await page.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')));}
+ await expect(active(page)).toHaveAttribute('alt',titles[1],{timeout:Math.max(1,9500-(Date.now()-started))});
+ const elapsed=Date.now()-started;expect(elapsed).toBeGreaterThanOrEqual(5500);expect(elapsed).toBeLessThan(9500);
+ await expect(hero(page).getByRole('button',{name:'Pause motorcycle photo rotation'})).toBeAttached();
+ expect(Math.abs((await hero(page).boundingBox())!.height-initialHeight)).toBeLessThan(1);
+ await expect(page.getByLabel('Your registration number').first()).toHaveValue('');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);expect(errors).toEqual([]);
+ await photoCapture(page,info.outputPath(`hover-rotation-${size.width}.png`));
+});
+
+test('hero autoplay pauses on keyboard and form focus and reduced motion, but not hover',async({page})=>{
  await page.emulateMedia({reducedMotion:'no-preference'});await mockFormApi(page);await page.goto('/');await expect(hero(page).getByRole('button',{name:'Pause motorcycle photo rotation'})).toBeAttached();await decode(page);
  await hero(page).scrollIntoViewIfNeeded();await page.mouse.move(1,1);await expect(active(page)).toHaveAttribute('alt',titles[1],{timeout:14000});await page.clock.install();
  await hero(page).getByRole('button',{name:'Pause motorcycle photo rotation'}).focus();await expect(hero(page).getByRole('button',{name:'Play motorcycle photo rotation'})).toBeFocused();await page.clock.fastForward(19000);await expect(active(page)).toHaveAttribute('alt',titles[1]);
- await page.keyboard.press('Enter');await page.clock.fastForward(9100);await expect(active(page)).toHaveAttribute('alt',titles[2]);
+ await page.keyboard.press('Enter');await page.clock.fastForward(6100);await expect(active(page)).toHaveAttribute('alt',titles[2]);
  await page.getByLabel('Your registration number').first().focus();await expect(hero(page).getByRole('button',{name:'Play motorcycle photo rotation'})).toBeAttached();await page.clock.fastForward(19000);await expect(active(page)).toHaveAttribute('alt',titles[2]);
- await hero(page).getByRole('button',{name:'Play motorcycle photo rotation'}).click();await page.mouse.move(1,1);await page.clock.fastForward(9100);await expect(active(page)).toHaveAttribute('alt',titles[3]);
- await hero(page).hover();await page.clock.fastForward(19000);await expect(active(page)).toHaveAttribute('alt',titles[3]);
- await page.emulateMedia({reducedMotion:'reduce'});await expect(hero(page).getByRole('button',{name:'Play motorcycle photo rotation'})).toBeAttached();await page.mouse.move(1,1);await page.clock.fastForward(19000);await expect(active(page)).toHaveAttribute('alt',titles[3]);
+ await hero(page).getByRole('button',{name:'Play motorcycle photo rotation'}).click();await page.mouse.move(1,1);await page.clock.fastForward(6100);await expect(active(page)).toHaveAttribute('alt',titles[3]);
+ await hero(page).hover();await page.clock.fastForward(6100);await expect(active(page)).toHaveAttribute('alt',titles[4]);
+ await page.emulateMedia({reducedMotion:'reduce'});await expect(hero(page).getByRole('button',{name:'Play motorcycle photo rotation'})).toBeAttached();await page.mouse.move(1,1);await page.clock.fastForward(19000);await expect(active(page)).toHaveAttribute('alt',titles[4]);
 });
 
 test('a failed incoming photo keeps the current photo and leaves manual controls usable',async({page})=>{
