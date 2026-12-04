@@ -1,6 +1,6 @@
 # BikeBuyer UK Phase 1 SEO and migration readiness
 
-Prepared 4 December 2026. This records the approved code changes and a future cutover runbook. It does **not** execute or authorize a domain, DNS, billing, production-environment or account change. Local validation is complete; the post-deployment verification artifact records the final hosted checks and deployment identity.
+Prepared 4 December 2026. This records the approved code changes and a future cutover runbook. It does **not** execute or authorize a domain, DNS, billing, production-environment or account change. Local and review-host validation are complete; the [results report](SEO-PHASE1-RESULTS.md) and private verification artifacts record the final hosted checks and deployment identity.
 
 ## Current state and scope
 
@@ -138,13 +138,14 @@ The annotated tag records that deployment and that the existing public domain wa
 | Focused route-policy + archive-integrity suite | **14 passed** (`node --test tests/seo-route-policy.test.mjs tests/archive-integrity.test.mjs`), including source page-one canonical precedence |
 | Lint and TypeScript | **Passed** after the final source and browser-test corrections |
 | Full unit suite | **133 passed**, final frozen source (`npm test`) |
-| Local read-only HTTP crawl | **746 checks passed before the page-one correction**; local audit finished `2026-12-04T14:12:04.575Z`; final hosted audit pending |
+| Read-only HTTP crawl | **746 hosted checks passed on the final release**, audit finished `2026-12-04T14:33:04.972Z`: 604 source HTTP 200, 13 source HTTP 301, 65 pagination URLs, 71 reviewed redirects; no invalid metadata, broken internal links or served-source orphans |
 | Existing public taxonomy robots | **304/304 HTTP 200 and noindex**, read-only |
 | Historical pagination evidence | **22 direct HTTP 200 + two canonical HTTP 301**; all 24 final HTTP 200; next out-of-bounds pages HTTP 404 |
 | Original source preservation | 617 records / 199 purchases retained; original snapshot hash remains pinned |
 | Local visual regression and human comparison | **Passed at 1440×900, 1280×800, 768×1024 and 390×844**; enquiry/photo/receipt, contact, archive, font, metadata and regional states checked. One redirect test harness issue was corrected and rerun successfully; the optional HTTP sweep is covered by the full audit. |
 | Final source/build verification | **Passed**: 331 pinned files, 617 records, 17 approved exceptions, no failures; optimized production build and TypeScript passed |
-| Hosted post-deployment crawl/behavior checks and release deployment ID | **Pending release-owner completion** |
+| Hosted visual and behavior checks | **Passed**: 16 states / 20 screenshots at all four viewports, eight axe scans, no console/network errors; canonical/robots/page-two schema/image decoding checks passed. Existing synthetic delivered receipt returned HTTP 200 without a new enquiry. |
+| Verified application deployment | `dpl_C188vNMHrCsCjA6rMWcA3A4kJPT3`, code commit `a073fa85c8ee21ae758b4455b4751c220515c2e3`, READY and assigned to the review alias; subsequent documentation-only release identity is recorded in the private final verification artifact |
 | Domain/DNS/billing/environment/GSC/analytics cutover | **Not executed** |
 
-The release owner will append the final validation results and deployed commit/ID. This note does not claim those pending checks passed.
+No public-domain cutover was performed. The report distinguishes hosted acceptance from the future custom-domain acceptance and records the remaining Search Console, measurement, backup and release prerequisites.
