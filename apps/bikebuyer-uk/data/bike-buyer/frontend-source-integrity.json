@@ -1703,9 +1703,9 @@
       "normalization": "lf",
       "sha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e",
       "approvedException": {
-        "sha256": "642803c54cb39147edf7ecabb4cbc1031abed9049c03dee57dd908981c8dc333",
-        "kind": "owner-selected-licensed-photographs",
-        "reason": "Explicit owner request 3 December 2026: Apply the approved licensed stock photograph presentation overlays after existing reviewed content/legal overlays, preserving all frozen original source JSON and purchase records.",
+        "sha256": "ba6cda33a4cca2d8f37a4af979f1a6202810dd9fbb1a43a6dbc2526733a0100d",
+        "kind": "owner-requested-distinct-real-photos",
+        "reason": "Explicit owner request resumed 4 December 2026: replace repetitive guide/editorial photo hashing with deterministic, distinct photographs from the genuine purchase archive and the six approved stock photographs; preserve all original purchase images and source content, and restore the original homepage process pictures through the presentation overlay.",
         "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
       },
       "previousApprovedExceptions": [
@@ -1713,6 +1713,12 @@
           "sha256": "828f936bd763aedcf01d38f908caf591265ab1177e7634009820431955740a69",
           "reason": "Explicit owner request on 3 December 2026: address the remaining audit findings using all199 existing purchase records, remove936 genuinely empty purchase sections, restore ten legitimate internal links with canonical paths, repair404 brand contrast, and compose the reviewed legal/content presentation overlays without changing the frozen source JSON or weakening tenant/route checks.",
           "authorization": "User authorized all remaining audit corrections; original source hash and asset snapshots remain unchanged."
+        },
+        {
+          "sha256": "642803c54cb39147edf7ecabb4cbc1031abed9049c03dee57dd908981c8dc333",
+          "kind": "owner-selected-licensed-photographs",
+          "reason": "Explicit owner request 3 December 2026: Apply the approved licensed stock photograph presentation overlays after existing reviewed content/legal overlays, preserving all frozen original source JSON and purchase records.",
+          "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
         }
       ]
     },

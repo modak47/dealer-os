@@ -3,9 +3,10 @@ import type {PreviewSnapshot} from './cms-page-renderer';
 import {applyLegalPageContent} from './bike-buyer-legal.ts';
 import {applyAuditContentCorrections} from './bike-buyer-content-corrections.ts';
 import editorialMedia from '../../data/bike-buyer/editorial-media-20261203.json';
-import {withEditorialImages,type EditorialImageAsset} from './bike-buyer-editorial-images.ts';
+import sourcePins from '../../data/bike-buyer/frontend-source-integrity.json';
+import {withDistinctEditorialImages,type EditorialImageAsset} from './bike-buyer-editorial-images.ts';
 /** Effective presentation overlays; the original 617 source snapshots stay byte-pinned. */
-export const stagedPages=applyAuditContentCorrections((snapshots as unknown as PreviewSnapshot[]).map(applyLegalPageContent)).map(page=>withEditorialImages(page,editorialMedia as readonly EditorialImageAsset[]));
+export const stagedPages=withDistinctEditorialImages(applyAuditContentCorrections((snapshots as unknown as PreviewSnapshot[]).map(applyLegalPageContent)),editorialMedia as readonly EditorialImageAsset[],sourcePins.files);
 export const stagedPage=(path:string)=>stagedPages.find(p=>p.path===path);
 export function explicitRelations(page:PreviewSnapshot){const links=page.modules.find(m=>m.type==='links')?.fields.items;return Array.isArray(links)?links as {pageId:string;label:string;relationship?:string}[]:[];}
 export function relatedPurchases(page:PreviewSnapshot){return stagedPages.filter(p=>p.type==='purchase'&&p.path!==page.path&&explicitRelations(p).some(l=>l.pageId===page.path));}

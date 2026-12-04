@@ -60,32 +60,52 @@ test('all11 frozen source JSON files and all199 original purchase photographs re
  }
 });
 
-test('the real adapter exposes75 licensed article images and7 homepage slots while preserving199 purchase records',()=>{
+test('the real adapter has75 distinct images,37 unique guide photos and the original homepage process module',()=>{
  const pages=applicationResult("const imported=await import('./src/content/site-snapshot.ts');const source=imported.default??imported;console.log(JSON.stringify(source.sourcePages));");
  assert.equal(pages.length,617);assert.equal(new Set(pages.map(page=>page.path)).size,617);
- const byPath=new Map(pages.map(page=>[page.path,page])),registryPaths=new Set(assets.map(asset=>asset.path)),inner=pages.filter(eligible);
- assert.equal(inner.length,75);assert.equal(inner.filter(page=>registryPaths.has(image(page)?.src)).length,75);
- assert.equal(pages.filter(page=>registryPaths.has(image(page)?.src)).length,75);
+ const byPath=new Map(pages.map(page=>[page.path,page])),inner=pages.filter(eligible),guides=inner.filter(page=>page.type==='guide');
+ const sourcePurchases=new Map(raw.filter(page=>page.type==='purchase').map(page=>[page.path,page]));
+ const pins=read('frontend-source-integrity').files,originalMedia=read('media-provenance');
+ const processSources=new Set(home.modules.find(section=>section.type==='bb-process').fields.items.map(item=>originalMedia.find(asset=>asset.id===item.imageId).archivePageId));
+ assert.equal(inner.length,75);assert.equal(new Set(inner.map(page=>image(page).src)).size,75);
+ assert.equal(inner.filter(page=>image(page).sourcePageId).length,69);
+ assert.equal(inner.filter(page=>assets.some(asset=>asset.path===image(page).src)).length,6);
+ assert.equal(guides.length,37);assert.equal(new Set(guides.map(page=>image(page).src)).size,37);
+ const hashes=[];
  for(const page of inner){
-  const assigned=image(page),asset=assets.find(item=>item.path===assigned.src);
-  assert.deepEqual(assigned,{src:asset.path,width:asset.width,height:asset.height,alt:asset.alt,caption:asset.caption},page.path);
+  const assigned=image(page);
+  if(assigned.sourcePageId){
+   const source=sourcePurchases.get(assigned.sourcePageId);assert.ok(source,page.path+' recorded source');
+   assert.ok(!processSources.has(source.path),'process purchase identities stay reserved');
+   const original=image(source);
+   for(const key of ['src','width','height'])assert.equal(assigned[key],original[key],page.path+' '+key);
+   const model=source.h1.match(/^(.+?) (?:motorcycle|scooter) purchased in /i)[1];
+   assert.equal(assigned.caption,'Purchase archive: '+model+'.');
+   assert.equal(assigned.alt,model+' from the Bike Buyer UK purchase archive');
+   const hash=pins.find(pin=>pin.path==='public'+original.src).sha256;assert.equal(assigned.sourceImageSha256,hash);hashes.push(hash);
+  }else{
+   const asset=assets.find(item=>item.path===assigned.src);assert.ok(asset,page.path);
+   assert.deepEqual(assigned,{src:asset.path,width:asset.width,height:asset.height,alt:asset.alt,caption:asset.caption});hashes.push(asset.sha256);
+  }
+ }
+ assert.equal(new Set(hashes).size,75,'all75 rendered assignments have different pinned image bytes');
+ for(let start=0;start<guides.length;start+=12){
+  const cards=guides.slice(start,start+12);assert.equal(new Set(cards.map(page=>image(page).src)).size,cards.length);
+  assert.ok(cards.every(page=>image(page).sourcePageId),'every blog card has an actual purchase source');
  }
  for(const page of raw.filter(page=>page.type==='purchase')){
   const effective=byPath.get(page.path);assert.ok(effective,page.path);assert.deepEqual(image(effective),image(page),page.path);
   for(const field of ['path','type','h1','title'])assert.equal(effective[field],page[field],page.path+' '+field);
  }
- const effectiveHome=byPath.get('/'),assigned=[];
- const expected={'bb-process':['stock-honda-cm125','stock-ktm-duke390','stock-kawasaki-street'],'bb-guides':['stock-triumph-brighton','stock-yamaha-sports','stock-kawasaki-forest']};
- for(const [type,ids]of Object.entries(expected)){
-  const sectionModule=effectiveHome.modules.find(item=>item.type===type);assert.deepEqual(sectionModule.fields.items.map(item=>item.imageId),ids);
-  for(const item of sectionModule.fields.items){assigned.push(item.imageId);assert.equal(item.alt,assets.find(asset=>asset.id===item.imageId).alt);}
- }
- const team=effectiveHome.modules.find(section=>section.type==='bb-team');assigned.push(team.fields.imageId);
- assert.equal(team.fields.imageId,'stock-triumph-brighton');assert.equal(assigned.length,7);assert.equal(new Set(assigned).size,6);
+ const effectiveHome=byPath.get('/');
+ assert.deepEqual(effectiveHome.modules.find(section=>section.type==='bb-process'),home.modules.find(section=>section.type==='bb-process'));
+ assert.deepEqual(effectiveHome.modules.find(section=>section.type==='bb-guides').fields.items.map(item=>item.imageId),
+  ['stock-triumph-brighton','stock-yamaha-sports','stock-kawasaki-forest']);
+ assert.equal(effectiveHome.modules.find(section=>section.type==='bb-team').fields.imageId,'stock-triumph-brighton');
  for(const type of ['bb-hero','bb-purchases'])assert.deepEqual(effectiveHome.modules.find(section=>section.type===type),home.modules.find(section=>section.type===type));
 });
 
-test('real guide and collection metadata use the same licensed photo and credit as their effective pages',()=>{
+test('real guide and collection metadata use the assigned original photo and truthful source caption',()=>{
  const paths=['/motorbike-valuation/','/faqs/payment-and-collection/'];
  const code=[
   "import {createRequire} from 'node:module';const require=createRequire(import.meta.url);",
@@ -97,16 +117,20 @@ test('real guide and collection metadata use the same licensed photo and credit 
  ].join('\n');
  const result=applicationResult(code,{server:true});assert.deepEqual(result.map(record=>record.path),paths);
  for(const record of result){
-  const asset=assets.find(item=>item.path===record.image.src);assert.ok(asset,record.path);
-  const expectedUrl='https://bikebuyer-uk-production.vercel.app'+asset.path;
-  assert.deepEqual(record.metadata.openGraph.images[0],{url:expectedUrl,width:asset.width,height:asset.height,alt:asset.alt});
+  const assigned=record.image,source=raw.find(page=>page.path===assigned.sourcePageId);
+  const stock=assets.find(asset=>asset.path===assigned.src);
+  assert.ok(source?.type==='purchase'||stock,record.path+' real photograph provenance');
+  const expectedUrl='https://bikebuyer-uk-production.vercel.app'+assigned.src;
+  assert.deepEqual(record.metadata.openGraph.images[0],{url:expectedUrl,width:assigned.width,height:assigned.height,alt:assigned.alt});
   assert.deepEqual(record.metadata.twitter.images,[expectedUrl]);
   const schema=record.graph.find(item=>item['@type']==='WebPage').primaryImageOfPage;
-  assert.equal(schema.url,expectedUrl);assert.equal(schema.width,asset.width);assert.equal(schema.height,asset.height);
-  assert.equal(schema.caption,asset.caption);assert.equal(record.image.caption,asset.caption);
-  assert.match(schema.caption,/^Stock photograph:/);assert.equal(asset.sourcePageId,undefined);
-  assert.doesNotMatch(schema.caption,/our purchase archive|our staff|our van|video still/i);
-  assert.equal(record.metadata.robots.index,false);
+  assert.equal(schema.url,expectedUrl);assert.equal(schema.width,assigned.width);assert.equal(schema.height,assigned.height);
+  assert.equal(schema.caption,assigned.caption);
+  if(source){
+   assert.equal(assigned.src,image(source).src);const model=source.h1.match(/^(.+?) (?:motorcycle|scooter) purchased in /i)[1];
+   assert.equal(schema.caption,'Purchase archive: '+model+'.');
+  }else assert.equal(schema.caption,stock.caption);
+  assert.doesNotMatch(schema.caption,/our staff|our van|video still/i);assert.equal(record.metadata.robots.index,false);
  }
 });
 

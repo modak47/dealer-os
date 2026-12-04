@@ -25,6 +25,14 @@ async function settle(page:Page){
  await page.evaluate(()=>window.scrollTo(0,0));
  await expect(page.locator('h1')).toHaveCount(1);
 }
+async function markEditorialPhotosForComparison(page:Page){
+ await page.locator('main figure').evaluateAll(figures=>{
+  for(const figure of figures){
+   const caption=figure.querySelector('figcaption')?.textContent??'';
+   if(/^(?:Stock photograph|Purchase archive):/.test(caption))figure.setAttribute('data-comparison-editorial-photo','true');
+  }
+ });
+}
 async function formStep(page:Page,step:number){
  if(step===0)return;
  if(await page.getByLabel('Make *',{exact:true}).evaluate(element=>element.tagName)==='SELECT')await chooseBike(page);else{await page.getByLabel('Make *',{exact:true}).fill('Honda');await page.getByLabel('Model *',{exact:true}).fill('CB500');}
@@ -51,8 +59,9 @@ async function captureAndCompare(page:Page,testInfo:TestInfo,name:string,route:s
  // original references intact and compare the surrounding original template;
  // editorial-photos.e2e.ts captures the changed regions unmasked at every size.
  const photoComparisonStyle=route==='/'
-  ?'[class*="heroArt"],#how-it-works img,#guides img,#about img{visibility:hidden!important}#how-it-works figcaption,#guides figcaption,#about figcaption{display:none!important}'
-  :'article[aria-label="Motorcycle buying information"]>figure:has(img[src*="selected-2026-12-03"]),main article figure:has(img[src*="selected-2026-12-03"]){display:none!important}';
+  ?'[class*="heroArt"],#guides img,#about img{visibility:hidden!important}#guides figcaption,#about figcaption{display:none!important}'
+  :'figure[data-comparison-editorial-photo="true"]{display:none!important}';
+ if(baselineOrigin&&route!=='/')await markEditorialPhotosForComparison(page);
  const comparisonStyle=screenshotStyle+(baselineOrigin?'nav[aria-label="Quick contact"]{visibility:hidden!important}body footer::after{display:none!important}'+(route==='/'?'section[class*="purchases"]{display:none!important}':'')+photoComparisonStyle:'');
  const actual=await page.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:comparisonStyle});
  await fs.writeFile(testInfo.outputPath(name+'-actual.png'),actual);
@@ -66,6 +75,7 @@ async function captureAndCompare(page:Page,testInfo:TestInfo,name:string,route:s
   await baseline.goto(baselineOrigin+baselinePrefix+(route==='/'?'':route));
   if(step!==undefined)await formStep(baseline,step);
   await settle(baseline);
+  if(route!=='/')await markEditorialPhotosForComparison(baseline);
   const reference=await baseline.screenshot({fullPage:true,animations:'disabled',caret:'initial',style:comparisonStyle});
   await testInfo.attach(name+'-RC701d1b4',{body:reference,contentType:'image/png'});
   // Fresh captures of the preserved RC server are comparison inputs, never
