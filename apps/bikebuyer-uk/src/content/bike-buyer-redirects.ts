@@ -1,9 +1,13 @@
 import editorial from '../../data/bike-buyer/editorial-redirects.json' with {type:'json'};
 import aliases from '../../data/bike-buyer/source-redirects.json' with {type:'json'};
+import phaseTwo from '../../data/bike-buyer/phase-two-redirects-20261204.json' with {type:'json'};
 import {MODEL_ARCHIVE_ALIASES} from './bike-buyer-model-aliases.ts';
 import {canonicalInternalPath} from './brand-links.ts';
+/** Exact reviewed aliases only; a duplicate source fails closed rather than silently choosing a target. */
+const sourceRedirects=new Map<string,string|null>();
+for(const {from,to}of [...aliases,...editorial,...MODEL_ARCHIVE_ALIASES,...phaseTwo])sourceRedirects.set(from,sourceRedirects.has(from)?null:to);
 /** Source-observed aliases and explicitly reviewed equivalents; destination publication is checked by each caller. */
-export function bikeBuyerSourceRedirect(path:string){const normalized=canonicalInternalPath(path);const matches=[...aliases,...editorial,...MODEL_ARCHIVE_ALIASES].filter(r=>r.from===normalized);if(matches.length!==1)return null;const to=matches[0].to;return /^\/(?:[a-z0-9-]+\/)*$/.test(to)&&to!==normalized?to:null;}
+export function bikeBuyerSourceRedirect(path:string){const normalized=canonicalInternalPath(path),to=sourceRedirects.get(normalized);return typeof to==='string'&&/^\/(?:[a-z0-9-]+\/)*$/.test(to)&&to!==normalized?to:null;}
 
 /** Current12-per-page destination bounds, pinned to199 purchases and37 guides by tests. */
 export const LEGACY_PAGINATION_BOUNDS=Object.freeze({
@@ -21,6 +25,14 @@ export const LEGACY_ARCHIVE_PAGE_MAP:Readonly<Record<'/bike/'|'/blog/',Readonly<
 });
 /** The three child sitemap filenames are the WordPress source's advertised sitemap families. */
 export const LEGACY_SITEMAP_PATHS=Object.freeze(['/sitemap_index.xml','/post-sitemap.xml','/page-sitemap.xml','/bike-sitemap.xml'] as const);
+
+/** Canonical spellings of the304 exact migration sources, before general host/query normalization.
+ * Derived only from small approved alias tables and the original pagination bounds. */
+export const BIKE_BUYER_EXPLICIT_REDIRECT_PATHS=Object.freeze([
+ ...sourceRedirects.keys(),
+ ...LEGACY_SITEMAP_PATHS,
+ ...Object.entries(LEGACY_OLD_PAGINATION_BOUNDS).flatMap(([base,count])=>Array.from({length:count},(_,index)=>`${base}page/${index+1}/`)),
+]);
 
 /** Pure destination resolution; callers emit HTTP301 and decide canonical host independently.
  * Query parameters survive aliases; legacy page numbers replace only the page query. */

@@ -1,0 +1,22 @@
+{
+  "source": "Owner-supplied blue and green BBUK square JPEG, 4 December 2026",
+  "sourceFile": "bbuk-square-source.jpg",
+  "sourceSha256": "38829b21f396d242166f7243840095004bd81332d4ed3343b9935661a0ff5994",
+  "sourceWidth": 256,
+  "sourceHeight": 256,
+  "outputSizes": [
+    16,
+    32,
+    48,
+    96,
+    180,
+    192
+  ],
+  "icoFrames": [
+    16,
+    32,
+    48
+  ],
+  "upscaled": false,
+  "wordmarkAndSocialImageChanged": false
+}

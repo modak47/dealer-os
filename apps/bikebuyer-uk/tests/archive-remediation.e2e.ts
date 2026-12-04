@@ -1,7 +1,7 @@
 import {test,expect,type Page} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 const viewports=[{width:1440,height:900},{width:1280,height:800},{width:768,height:1024},{width:390,height:844}];
-const originalArchive=(page:Page)=>page.locator('section').filter({has:page.getByRole('heading',{name:'Browse the original purchase archive',exact:true})});
+const originalArchive=(page:Page)=>page.locator('section').filter({has:page.getByRole('heading',{name:'Motorcycles and scooters we’ve bought',exact:true})});
 const links=[
  ['/sell-my-bike-brighton/','We Buy Any Bike Brighton','/sell-my-bike-in-brighton/'],
  ['/sell-your-aprilia-motorcycle/','dedicated Aprilia Scooters page','/sell-your-aprilia-scooter/'],
@@ -35,7 +35,7 @@ for(const viewport of viewports)test(`complete archives, empty sections, crossli
   await settle(page);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:testInfo.outputPath(`${item.name}-${viewport.width}.png`),fullPage:true,animations:'disabled',caret:'initial',style:'nextjs-portal{display:none!important}'});
  }
  expect(new Set(hondaPages.flat()).size).toBe(36);
- expect((await page.goto('/bike/?page=17',{waitUntil:'domcontentloaded'}))?.status()).toBe(200);await expect(page.getByRole('navigation',{name:'Pagination'})).toContainText('Page 17 of 17');await expect(page.locator('section').filter({has:page.getByRole('heading',{name:'Browse the purchase archive',exact:true})}).locator('article')).toHaveCount(7);
+ expect((await page.goto('/bike/?page=17',{waitUntil:'domcontentloaded'}))?.status()).toBe(200);await expect(page.getByRole('navigation',{name:'Pagination'})).toContainText('Page 17 of 17');await expect(originalArchive(page).locator('article')).toHaveCount(7);
  for(const url of ['/bike-model/honda/?page=6','/bike-model/triumph/?page=2','/bike/?page=18','/bike-model/honda/?page=0','/bike-model/honda/?page=garbage'])expect((await page.goto(url,{waitUntil:'domcontentloaded'}))?.status()).toBe(404);
  expect((await page.goto('/sell-your-indian-motorcycle/',{waitUntil:'domcontentloaded'}))?.status()).toBe(200);await expect(page.getByRole('heading',{name:'Related motorcycle purchases',exact:true})).toHaveCount(0);await expect(page.locator('main h1')).toHaveText('Sell Your Indian Motorcycle');await settle(page);await page.screenshot({path:testInfo.outputPath(`empty-category-${viewport.width}.png`),fullPage:true,animations:'disabled',caret:'initial',style:'nextjs-portal{display:none!important}'});
  await page.goto('/bike/ajs-cadwell-125-motorcycle-purchased-in-pagham-hampshire/',{waitUntil:'domcontentloaded'});const article=page.getByRole('article',{name:'Motorcycle buying information'});await expect(article.getByRole('heading',{name:'More Motorcycle Purchases in West Sussex'})).toHaveCount(0);expect(await article.locator('h2,h3,h4').evaluateAll(nodes=>nodes.some(node=>node.nextElementSibling?.matches(node.tagName)))).toBe(false);await expect(article.locator('p').first()).toContainText('AJS Cadwell');await settle(page);await page.screenshot({path:testInfo.outputPath(`purchase-sections-${viewport.width}.png`),fullPage:true,animations:'disabled',caret:'initial',style:'nextjs-portal{display:none!important}'});

@@ -4,6 +4,11 @@ import {modelArchiveFamilyPaths} from './bike-buyer-model-aliases.ts';
 type Relation={pageId:string;label:string;relationship?:string};
 const sourceOrigin='https://www.bikebuyeruk.co.uk';
 const sourceHosts=new Set(['www.bikebuyeruk.co.uk','bikebuyeruk.co.uk']);
+/** Reviewed pilot identities stay stable when their customer-facing H1 changes. */
+export function sourceArchiveMakeName(page:PreviewSnapshot):string|undefined{
+ const reviewed:Record<string,string>={'/bike-model/honda/':'Honda','/bike-model/yamaha/':'Yamaha','/bike-model/sinnis/':'Sinnis'};
+ return reviewed[page.path]??page.h1.match(/^(.+) models we have purchased$/)?.[1];
+}
 export function archivePageNumber(value:string|string[]|undefined):number{
  if(value===undefined)return 1;
  if(typeof value!=='string'||!/^\d+$/.test(value))return Number.NaN;
@@ -25,7 +30,7 @@ export function sourceArchivePurchases(page:PreviewSnapshot,catalog:readonly Pre
  const explicit=new Set(catalog.filter(record=>family.has(record.path)).flatMap(record=>sourceRelations(record))
   .concat(sourceRelations(page)).filter(link=>link.relationship==='source-archive-purchase').map(link=>link.pageId));
  const slug=page.path.match(/^\/bike-model\/([a-z0-9-]+)\/$/)?.[1];
- const make=page.h1.match(/^(.+) models we have purchased$/)?.[1];
+ const make=sourceArchiveMakeName(page);
  const manufacturerPaths=new Set(slug?catalog.filter(record=>record.type==='manufacturer'&&new RegExp(`^/sell-your-${slug}-(?:motorcycle|scooter)/$`).test(record.path)).map(record=>record.path):[]);
  return catalog.filter(record=>{
   if(record.type!=='purchase')return false;

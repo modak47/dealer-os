@@ -1,0 +1,1965 @@
+{
+  "source": "Bike-Buyer-UK-URL-Workbook.xlsx, Redirects B9:C285; original SHA-256 b736bfc2f4ef1577ef8ebb790e4bfd6c7b076b5dedc4b5c07f8100f91dbbc658",
+  "checkedAt": "2026-12-04",
+  "baseline": {
+    "commit": "d3acb43a67967143e5f696ae64c7079ec1011f16",
+    "phaseOneRules": [
+      {
+        "from": "/our-unique-approach/",
+        "to": "/about-us/our-unique-approach/"
+      },
+      {
+        "from": "/contact-us/",
+        "to": "/about-us/contact-us/"
+      },
+      {
+        "from": "/payment-and-collection/",
+        "to": "/faqs/payment-and-collection/"
+      },
+      {
+        "from": "/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/",
+        "to": "/bike/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/"
+      },
+      {
+        "from": "/aprilia-sr-50-scooter-purchased-in-croydon-london/",
+        "to": "/bike/aprilia-sr-50-scooter-purchased-in-croydon-london/"
+      },
+      {
+        "from": "/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+        "to": "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/"
+      },
+      {
+        "from": "/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/",
+        "to": "/bike/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/"
+      },
+      {
+        "from": "/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+        "to": "/bike/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/"
+      },
+      {
+        "from": "/honda-cb125f-motorcycle-purchased-in-totton-hampshire/",
+        "to": "/bike/honda-cb125f-motorcycle-purchased-in-totton-hampshire/"
+      },
+      {
+        "from": "/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+        "to": "/bike/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/"
+      },
+      {
+        "from": "/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/",
+        "to": "/bike/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/"
+      },
+      {
+        "from": "/honda-cbr600rr-motorcycle-purchased-in-southall-london/",
+        "to": "/bike/honda-cbr600rr-motorcycle-purchased-in-southall-london/"
+      },
+      {
+        "from": "/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+        "to": "/bike/honda-nc750x-motorcycle-purchased-in-dover-kent/"
+      },
+      {
+        "from": "/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/",
+        "to": "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/"
+      },
+      {
+        "from": "/honda-pcx-125-scooter-purchased-in-snodland-kent/",
+        "to": "/bike/honda-pcx-125-scooter-purchased-in-snodland-kent/"
+      },
+      {
+        "from": "/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+        "to": "/bike/ktm-rc-125-motorcycle-purchased-in-dartford-kent/"
+      },
+      {
+        "from": "/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/",
+        "to": "/bike/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/"
+      },
+      {
+        "from": "/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+        "to": "/bike/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/"
+      },
+      {
+        "from": "/peugeot-django-125-scooter-purchased-in-hove-sussex/",
+        "to": "/bike/peugeot-django-125-scooter-purchased-in-hove-sussex/"
+      },
+      {
+        "from": "/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/",
+        "to": "/bike/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/"
+      },
+      {
+        "from": "/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/",
+        "to": "/bike/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/"
+      },
+      {
+        "from": "/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/",
+        "to": "/bike/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/"
+      },
+      {
+        "from": "/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/",
+        "to": "/bike/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/"
+      },
+      {
+        "from": "/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+        "to": "/bike/vespa-sprint-125-scooter-purchased-in-lancing-sussex/"
+      },
+      {
+        "from": "/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/",
+        "to": "/bike/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/"
+      },
+      {
+        "from": "/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/",
+        "to": "/bike/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/"
+      },
+      {
+        "from": "/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/",
+        "to": "/bike/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/"
+      },
+      {
+        "from": "/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/",
+        "to": "/bike/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/"
+      },
+      {
+        "from": "/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+        "to": "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/"
+      },
+      {
+        "from": "/five-easy-steps/",
+        "to": "/faqs/selling-process/"
+      },
+      {
+        "from": "/bike-model/bn125/",
+        "to": "/bike-model/bn-125/"
+      },
+      {
+        "from": "/bike-model/er6-f/",
+        "to": "/bike-model/er-6f/"
+      },
+      {
+        "from": "/bike-model/er6-n/",
+        "to": "/bike-model/er-6n/"
+      },
+      {
+        "from": "/bike-model/g310r/",
+        "to": "/bike-model/g-310-r/"
+      },
+      {
+        "from": "/bike-model/goldstar-650/",
+        "to": "/bike-model/gold-star-650/"
+      },
+      {
+        "from": "/bike-model/gsxr-125/",
+        "to": "/bike-model/gsx-r125/"
+      },
+      {
+        "from": "/bike-model/gsxr-600/",
+        "to": "/bike-model/gsx-r600/"
+      },
+      {
+        "from": "/bike-model/gsxs-125/",
+        "to": "/bike-model/gsx-s125/"
+      },
+      {
+        "from": "/bike-model/v11-lemans/",
+        "to": "/bike-model/v11-le-mans/"
+      },
+      {
+        "from": "/bike-model/z-125-monkey/",
+        "to": "/bike-model/z125-monkey/"
+      },
+      {
+        "from": "/bike-model/mt-125-2/",
+        "to": "/bike-model/mt-125/"
+      },
+      {
+        "from": "/bike-model/yzf-r125-2/",
+        "to": "/bike-model/yzf-r125/"
+      },
+      {
+        "from": "/bike-model/yzf-r6-2/",
+        "to": "/bike-model/yzf-r6/"
+      },
+      {
+        "from": "/sitemap_index.xml",
+        "to": "/sitemap.xml"
+      },
+      {
+        "from": "/post-sitemap.xml",
+        "to": "/sitemap.xml"
+      },
+      {
+        "from": "/page-sitemap.xml",
+        "to": "/sitemap.xml"
+      },
+      {
+        "from": "/bike-sitemap.xml",
+        "to": "/sitemap.xml"
+      },
+      {
+        "from": "/bike/page/1/",
+        "to": "/bike/"
+      },
+      {
+        "from": "/bike/page/2/",
+        "to": "/bike/?page=2"
+      },
+      {
+        "from": "/bike/page/3/",
+        "to": "/bike/?page=16"
+      },
+      {
+        "from": "/bike/page/4/",
+        "to": "/bike/?page=9"
+      },
+      {
+        "from": "/bike/page/5/",
+        "to": "/bike/?page=4"
+      },
+      {
+        "from": "/bike/page/6/",
+        "to": "/bike/?page=8"
+      },
+      {
+        "from": "/bike/page/7/",
+        "to": "/bike/?page=4"
+      },
+      {
+        "from": "/bike/page/8/",
+        "to": "/bike/?page=12"
+      },
+      {
+        "from": "/bike/page/9/",
+        "to": "/bike/?page=9"
+      },
+      {
+        "from": "/bike/page/10/",
+        "to": "/bike/?page=9"
+      },
+      {
+        "from": "/bike/page/11/",
+        "to": "/bike/?page=10"
+      },
+      {
+        "from": "/bike/page/12/",
+        "to": "/bike/?page=10"
+      },
+      {
+        "from": "/bike/page/13/",
+        "to": "/bike/?page=15"
+      },
+      {
+        "from": "/bike/page/14/",
+        "to": "/bike/?page=13"
+      },
+      {
+        "from": "/bike/page/15/",
+        "to": "/bike/?page=16"
+      },
+      {
+        "from": "/bike/page/16/",
+        "to": "/bike/?page=16"
+      },
+      {
+        "from": "/bike/page/17/",
+        "to": "/bike/?page=6"
+      },
+      {
+        "from": "/bike/page/18/",
+        "to": "/bike/?page=14"
+      },
+      {
+        "from": "/bike/page/19/",
+        "to": "/bike/?page=14"
+      },
+      {
+        "from": "/bike/page/20/",
+        "to": "/bike/"
+      },
+      {
+        "from": "/blog/page/1/",
+        "to": "/blog/"
+      },
+      {
+        "from": "/blog/page/2/",
+        "to": "/blog/"
+      },
+      {
+        "from": "/blog/page/3/",
+        "to": "/blog/?page=3"
+      },
+      {
+        "from": "/blog/page/4/",
+        "to": "/blog/?page=2"
+      }
+    ]
+  },
+  "historical": [
+    {
+      "row": 9,
+      "from": "/our-unique-approach/",
+      "to": "/about-us/our-unique-approach/",
+      "decision": "implemented"
+    },
+    {
+      "row": 10,
+      "from": "/contact-us/",
+      "to": "/about-us/contact-us/",
+      "decision": "implemented"
+    },
+    {
+      "row": 11,
+      "from": "/payment-and-collection/",
+      "to": "/faqs/payment-and-collection/",
+      "decision": "implemented"
+    },
+    {
+      "row": 12,
+      "from": "/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/",
+      "to": "/bike/aprilia-sx-125-motorcycle-purchased-in-folkestone-kent/",
+      "decision": "implemented"
+    },
+    {
+      "row": 13,
+      "from": "/aprilia-sr-50-scooter-purchased-in-croydon-london/",
+      "to": "/bike/aprilia-sr-50-scooter-purchased-in-croydon-london/",
+      "decision": "implemented"
+    },
+    {
+      "row": 14,
+      "from": "/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+      "to": "/bike/bmw-c400-gt-scooter-purchased-in-worthing-sussex/",
+      "decision": "implemented"
+    },
+    {
+      "row": 15,
+      "from": "/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/",
+      "to": "/bike/bmw-g310r-motorcycle-purchased-in-sittingbourne-kent/",
+      "decision": "implemented"
+    },
+    {
+      "row": 16,
+      "from": "/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+      "to": "/bike/bsa-goldstar-650-motorcycle-purchased-in-tonbridge-kent/",
+      "decision": "implemented"
+    },
+    {
+      "row": 17,
+      "from": "/honda-cb125f-motorcycle-purchased-in-totton-hampshire/",
+      "to": "/bike/honda-cb125f-motorcycle-purchased-in-totton-hampshire/",
+      "decision": "implemented"
+    },
+    {
+      "row": 18,
+      "from": "/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+      "to": "/bike/honda-cb750-hornet-motorcycle-purchased-in-lymington-hampshire/",
+      "decision": "implemented"
+    },
+    {
+      "row": 19,
+      "from": "/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/",
+      "to": "/bike/honda-cb1000r-motorcycle-purchased-in-guildford-surrey/",
+      "decision": "implemented"
+    },
+    {
+      "row": 20,
+      "from": "/honda-cbr600rr-motorcycle-purchased-in-southall-london/",
+      "to": "/bike/honda-cbr600rr-motorcycle-purchased-in-southall-london/",
+      "decision": "implemented"
+    },
+    {
+      "row": 21,
+      "from": "/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+      "to": "/bike/honda-nc750x-motorcycle-purchased-in-dover-kent/",
+      "decision": "implemented"
+    },
+    {
+      "row": 22,
+      "from": "/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/",
+      "to": "/bike/husqvarna-svartpilen-125-motorcycle-purchased-in-bromley-london/",
+      "decision": "implemented"
+    },
+    {
+      "row": 23,
+      "from": "/honda-pcx-125-scooter-purchased-in-snodland-kent/",
+      "to": "/bike/honda-pcx-125-scooter-purchased-in-snodland-kent/",
+      "decision": "implemented"
+    },
+    {
+      "row": 24,
+      "from": "/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+      "to": "/bike/ktm-rc-125-motorcycle-purchased-in-dartford-kent/",
+      "decision": "implemented"
+    },
+    {
+      "row": 25,
+      "from": "/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/",
+      "to": "/bike/kawasaki-z125-motorcycle-purchased-in-caterham-surrey/",
+      "decision": "implemented"
+    },
+    {
+      "row": 26,
+      "from": "/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+      "to": "/bike/kawasaki-ninja-650-motorcycle-purchased-in-lee-on-the-solent-hampshire/",
+      "decision": "implemented"
+    },
+    {
+      "row": 27,
+      "from": "/peugeot-django-125-scooter-purchased-in-hove-sussex/",
+      "to": "/bike/peugeot-django-125-scooter-purchased-in-hove-sussex/",
+      "decision": "implemented"
+    },
+    {
+      "row": 28,
+      "from": "/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/",
+      "to": "/bike/mutt-mongrel-125-motorcycle-purchased-in-frimley-surrey/",
+      "decision": "implemented"
+    },
+    {
+      "row": 29,
+      "from": "/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/",
+      "to": "/bike/suzuki-gsxs-125-motorcycle-purchased-in-kings-hill-kent/",
+      "decision": "implemented"
+    },
+    {
+      "row": 30,
+      "from": "/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/",
+      "to": "/bike/suzuki-gsxr-600-motorcycle-purchased-in-islington-london/",
+      "decision": "implemented"
+    },
+    {
+      "row": 31,
+      "from": "/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/",
+      "to": "/bike/triumph-tiger-sport-660-motorcycle-purchased-in-battle-sussex/",
+      "decision": "implemented"
+    },
+    {
+      "row": 32,
+      "from": "/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+      "to": "/bike/vespa-sprint-125-scooter-purchased-in-lancing-sussex/",
+      "decision": "implemented"
+    },
+    {
+      "row": 33,
+      "from": "/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/",
+      "to": "/bike/yamaha-mt-125-motorcycle-purchased-in-lymington-hampshire/",
+      "decision": "implemented"
+    },
+    {
+      "row": 34,
+      "from": "/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/",
+      "to": "/bike/yamaha-yzf-r125-motorcycle-purchased-in-lewes-sussex/",
+      "decision": "implemented"
+    },
+    {
+      "row": 35,
+      "from": "/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/",
+      "to": "/bike/yamaha-mt-09-motorcycle-purchased-in-haslemere-surrey/",
+      "decision": "implemented"
+    },
+    {
+      "row": 36,
+      "from": "/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/",
+      "to": "/bike/yamaha-yzf-r6-motorcycle-purchased-in-orpington-kent/",
+      "decision": "implemented"
+    },
+    {
+      "row": 37,
+      "from": "/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+      "to": "/bike/yamaha-nmax-125-scooter-purchased-in-chelsea-london/",
+      "decision": "implemented"
+    },
+    {
+      "row": 38,
+      "from": "/bike_category/adventure/",
+      "to": "/bike-category/adventure/",
+      "decision": "implemented"
+    },
+    {
+      "row": 39,
+      "from": "/bike_category/cruiser/",
+      "to": "/bike-category/cruiser/",
+      "decision": "implemented"
+    },
+    {
+      "row": 40,
+      "from": "/bike_category/learner-commuter/",
+      "to": "/bike-category/learner-commuter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 41,
+      "from": "/bike_category/learner-sportsbike/",
+      "to": "/bike-category/learner-sportsbike/",
+      "decision": "implemented"
+    },
+    {
+      "row": 42,
+      "from": "/bike_category/maxi-scooter/",
+      "to": "/bike-category/maxi-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 43,
+      "from": "/bike_category/modern-classic/",
+      "to": "/bike-category/modern-classic/",
+      "decision": "implemented"
+    },
+    {
+      "row": 44,
+      "from": "/bike_category/naked-performance/",
+      "to": "/bike-category/naked-performance/",
+      "decision": "implemented"
+    },
+    {
+      "row": 45,
+      "from": "/bike_category/naked/",
+      "to": "/bike-category/naked/",
+      "decision": "implemented"
+    },
+    {
+      "row": 46,
+      "from": "/bike_category/scooter/",
+      "to": "/bike-category/scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 47,
+      "from": "/bike_category/scrambler/",
+      "to": "/bike-category/scrambler/",
+      "decision": "implemented"
+    },
+    {
+      "row": 48,
+      "from": "/bike_category/sportsbike/",
+      "to": "/bike-category/sportsbike/",
+      "decision": "implemented"
+    },
+    {
+      "row": 49,
+      "from": "/bike_category/touring/",
+      "to": "/bike-category/touring/",
+      "decision": "implemented"
+    },
+    {
+      "row": 50,
+      "from": "/bike_model/883-sportster-iron/",
+      "to": "/bike-model/883-sportster-iron/",
+      "decision": "implemented"
+    },
+    {
+      "row": 51,
+      "from": "/bike_model/adv-350/",
+      "to": "/bike-model/adv-350/",
+      "decision": "implemented"
+    },
+    {
+      "row": 52,
+      "from": "/bike_model/ajs/",
+      "to": "/bike-model/ajs/",
+      "decision": "implemented"
+    },
+    {
+      "row": 53,
+      "from": "/bike_model/akuma-125/",
+      "to": "/bike-model/akuma-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 54,
+      "from": "/bike_model/apache-125/",
+      "to": "/bike-model/apache-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 55,
+      "from": "/bike_model/aprilia/",
+      "to": "/bike-model/aprilia/",
+      "decision": "implemented"
+    },
+    {
+      "row": 56,
+      "from": "/bike_model/bandit-650/",
+      "to": "/bike-model/bandit-650/",
+      "decision": "implemented"
+    },
+    {
+      "row": 57,
+      "from": "/bike_model/benelli/",
+      "to": "/bike-model/benelli/",
+      "decision": "implemented"
+    },
+    {
+      "row": 58,
+      "from": "/bike_model/bmw/",
+      "to": "/bike-model/bmw/",
+      "decision": "implemented"
+    },
+    {
+      "row": 59,
+      "from": "/bike_model/bn-125/",
+      "to": "/bike-model/bn-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 60,
+      "from": "/bike_model/bn125/",
+      "to": "/bike-model/bn-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 61,
+      "from": "/bike_model/bobber/",
+      "to": "/bike-model/bobber/",
+      "decision": "implemented"
+    },
+    {
+      "row": 62,
+      "from": "/bike_model/bonneville-865/",
+      "to": "/bike-model/bonneville-865/",
+      "decision": "implemented"
+    },
+    {
+      "row": 63,
+      "from": "/bike_model/bsa/",
+      "to": "/bike-model/bsa/",
+      "decision": "implemented"
+    },
+    {
+      "row": 64,
+      "from": "/bike_model/c-400-gt/",
+      "to": "/bike-model/c-400-gt/",
+      "decision": "implemented"
+    },
+    {
+      "row": 65,
+      "from": "/bike_model/caballero-scrambler-125/",
+      "to": "/bike-model/caballero-scrambler-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 66,
+      "from": "/bike_model/cadwell-125/",
+      "to": "/bike-model/cadwell-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 67,
+      "from": "/bike_model/cb1000r/",
+      "to": "/bike-model/cb1000r/",
+      "decision": "implemented"
+    },
+    {
+      "row": 68,
+      "from": "/bike_model/cb125f/",
+      "to": "/bike-model/cb125f/",
+      "decision": "implemented"
+    },
+    {
+      "row": 69,
+      "from": "/bike_model/cb125r/",
+      "to": "/bike-model/cb125r/",
+      "decision": "implemented"
+    },
+    {
+      "row": 70,
+      "from": "/bike_model/cb500f/",
+      "to": "/bike-model/cb500f/",
+      "decision": "implemented"
+    },
+    {
+      "row": 71,
+      "from": "/bike_model/cb500x/",
+      "to": "/bike-model/cb500x/",
+      "decision": "implemented"
+    },
+    {
+      "row": 72,
+      "from": "/bike_model/cb600/",
+      "to": "/bike-model/cb600/",
+      "decision": "implemented"
+    },
+    {
+      "row": 73,
+      "from": "/bike_model/cb650r/",
+      "to": "/bike-model/cb650r/",
+      "decision": "implemented"
+    },
+    {
+      "row": 74,
+      "from": "/bike_model/cb750-hornet/",
+      "to": "/bike-model/cb750-hornet/",
+      "decision": "implemented"
+    },
+    {
+      "row": 75,
+      "from": "/bike_model/cbf-125/",
+      "to": "/bike-model/cbf-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 76,
+      "from": "/bike_model/cbr-125/",
+      "to": "/bike-model/cbr-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 77,
+      "from": "/bike_model/cbr1000rr/",
+      "to": "/bike-model/cbr1000rr/",
+      "decision": "implemented"
+    },
+    {
+      "row": 78,
+      "from": "/bike_model/cbr1100-blackbird/",
+      "to": "/bike-model/cbr1100-blackbird/",
+      "decision": "implemented"
+    },
+    {
+      "row": 79,
+      "from": "/bike_model/cbr600rr/",
+      "to": "/bike-model/cbr600rr/",
+      "decision": "implemented"
+    },
+    {
+      "row": 80,
+      "from": "/bike_model/ccm/",
+      "to": "/bike-model/ccm/",
+      "decision": "implemented"
+    },
+    {
+      "row": 81,
+      "from": "/bike_model/cmx-500-rebel/",
+      "to": "/bike-model/cmx-500-rebel/",
+      "decision": "implemented"
+    },
+    {
+      "row": 82,
+      "from": "/bike_model/crf-300l/",
+      "to": "/bike-model/crf-300l/",
+      "decision": "implemented"
+    },
+    {
+      "row": 83,
+      "from": "/bike_model/crf1000-africa-twin/",
+      "to": "/bike-model/crf1000-africa-twin/",
+      "decision": "implemented"
+    },
+    {
+      "row": 84,
+      "from": "/bike_model/crf1100-africa-twin/",
+      "to": "/bike-model/crf1100-africa-twin/",
+      "decision": "implemented"
+    },
+    {
+      "row": 85,
+      "from": "/bike_model/django-125/",
+      "to": "/bike-model/django-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 86,
+      "from": "/bike_model/ducati/",
+      "to": "/bike-model/ducati/",
+      "decision": "implemented"
+    },
+    {
+      "row": 87,
+      "from": "/bike_model/duke-125/",
+      "to": "/bike-model/duke-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 88,
+      "from": "/bike_model/duke-690/",
+      "to": "/bike-model/duke-690/",
+      "decision": "implemented"
+    },
+    {
+      "row": 89,
+      "from": "/bike_model/dyna-fat-bob/",
+      "to": "/bike-model/dyna-fat-bob/",
+      "decision": "implemented"
+    },
+    {
+      "row": 90,
+      "from": "/bike_model/er-6f/",
+      "to": "/bike-model/er-6f/",
+      "decision": "implemented"
+    },
+    {
+      "row": 91,
+      "from": "/bike_model/er-6n/",
+      "to": "/bike-model/er-6n/",
+      "decision": "implemented"
+    },
+    {
+      "row": 92,
+      "from": "/bike_model/er6-f/",
+      "to": "/bike-model/er-6f/",
+      "decision": "implemented"
+    },
+    {
+      "row": 93,
+      "from": "/bike_model/er6-n/",
+      "to": "/bike-model/er-6n/",
+      "decision": "implemented"
+    },
+    {
+      "row": 94,
+      "from": "/bike_model/explorer/",
+      "to": "/bike-model/explorer/",
+      "decision": "implemented"
+    },
+    {
+      "row": 95,
+      "from": "/bike_model/fantic/",
+      "to": "/bike-model/fantic/",
+      "decision": "implemented"
+    },
+    {
+      "row": 96,
+      "from": "/bike_model/fat-sabbath-125/",
+      "to": "/bike-model/fat-sabbath-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 97,
+      "from": "/bike_model/fat-sabbeth-125/",
+      "to": "/bike-model/fat-sabbath-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 98,
+      "from": "/bike_model/forza-750/",
+      "to": "/bike-model/forza-750/",
+      "decision": "implemented"
+    },
+    {
+      "row": 99,
+      "from": "/bike_model/fz1n/",
+      "to": "/bike-model/fz1n/",
+      "decision": "implemented"
+    },
+    {
+      "row": 100,
+      "from": "/bike_model/g-310-r/",
+      "to": "/bike-model/g-310-r/",
+      "decision": "implemented"
+    },
+    {
+      "row": 101,
+      "from": "/bike_model/g310r/",
+      "to": "/bike-model/g-310-r/",
+      "decision": "implemented"
+    },
+    {
+      "row": 102,
+      "from": "/bike_model/gl1800-goldwing/",
+      "to": "/bike-model/gl1800-goldwing/",
+      "decision": "implemented"
+    },
+    {
+      "row": 103,
+      "from": "/bike_model/glr-125/",
+      "to": "/bike-model/glr-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 104,
+      "from": "/bike_model/gold-star-650/",
+      "to": "/bike-model/gold-star-650/",
+      "decision": "implemented"
+    },
+    {
+      "row": 105,
+      "from": "/bike_model/goldstar-650/",
+      "to": "/bike-model/gold-star-650/",
+      "decision": "implemented"
+    },
+    {
+      "row": 106,
+      "from": "/bike_model/gpx-125/",
+      "to": "/bike-model/gpx-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 107,
+      "from": "/bike_model/gsx-r125/",
+      "to": "/bike-model/gsx-r125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 108,
+      "from": "/bike_model/gsx-r600/",
+      "to": "/bike-model/gsx-r600/",
+      "decision": "implemented"
+    },
+    {
+      "row": 109,
+      "from": "/bike_model/gsx-s125/",
+      "to": "/bike-model/gsx-s125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 110,
+      "from": "/bike_model/gsxr-125/",
+      "to": "/bike-model/gsx-r125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 111,
+      "from": "/bike_model/gsxr-600/",
+      "to": "/bike-model/gsx-r600/",
+      "decision": "implemented"
+    },
+    {
+      "row": 112,
+      "from": "/bike_model/gsxs-125/",
+      "to": "/bike-model/gsx-s125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 113,
+      "from": "/bike_model/gt-continental-535/",
+      "to": "/bike-model/gt-continental-535/",
+      "decision": "implemented"
+    },
+    {
+      "row": 114,
+      "from": "/bike_model/gt-continetal-535/",
+      "to": "/bike-model/gt-continental-535/",
+      "decision": "implemented"
+    },
+    {
+      "row": 115,
+      "from": "/bike_model/gts-125/",
+      "to": "/bike-model/gts-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 116,
+      "from": "/bike_model/gts-300/",
+      "to": "/bike-model/gts-300/",
+      "decision": "implemented"
+    },
+    {
+      "row": 117,
+      "from": "/bike_model/guerella-450/",
+      "to": "/bike-model/guerrilla-450/",
+      "decision": "implemented"
+    },
+    {
+      "row": 118,
+      "from": "/bike_model/guerrilla-450/",
+      "to": "/bike-model/guerrilla-450/",
+      "decision": "implemented"
+    },
+    {
+      "row": 119,
+      "from": "/bike_model/gv125-aquila/",
+      "to": "/bike-model/gv125-aquila/",
+      "decision": "implemented"
+    },
+    {
+      "row": 120,
+      "from": "/bike_model/harley-davidson/",
+      "to": "/bike-model/harley-davidson/",
+      "decision": "implemented"
+    },
+    {
+      "row": 121,
+      "from": "/bike_model/himalayan/",
+      "to": "/bike-model/himalayan/",
+      "decision": "implemented"
+    },
+    {
+      "row": 122,
+      "from": "/bike_model/honda/",
+      "to": "/bike-model/honda/",
+      "decision": "implemented"
+    },
+    {
+      "row": 123,
+      "from": "/bike_model/hoodlum-125/",
+      "to": "/bike-model/hoodlum-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 124,
+      "from": "/bike_model/hunter-350/",
+      "to": "/bike-model/hunter-350/",
+      "decision": "implemented"
+    },
+    {
+      "row": 125,
+      "from": "/bike_model/husqvarna/",
+      "to": "/bike-model/husqvarna/",
+      "decision": "implemented"
+    },
+    {
+      "row": 126,
+      "from": "/bike_model/hyosung/",
+      "to": "/bike-model/hyosung/",
+      "decision": "implemented"
+    },
+    {
+      "row": 127,
+      "from": "/bike_model/interceptor-650/",
+      "to": "/bike-model/interceptor-650/",
+      "decision": "implemented"
+    },
+    {
+      "row": 128,
+      "from": "/bike_model/kawasaki/",
+      "to": "/bike-model/kawasaki/",
+      "decision": "implemented"
+    },
+    {
+      "row": 129,
+      "from": "/bike_model/klx-250/",
+      "to": "/bike-model/klx-250/",
+      "decision": "implemented"
+    },
+    {
+      "row": 130,
+      "from": "/bike_model/ktm/",
+      "to": "/bike-model/ktm/",
+      "decision": "implemented"
+    },
+    {
+      "row": 131,
+      "from": "/bike_model/majesty-250/",
+      "to": "/bike-model/majesty-250/",
+      "decision": "implemented"
+    },
+    {
+      "row": 132,
+      "from": "/bike_model/mastif-125/",
+      "to": "/bike-model/mastiff-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 133,
+      "from": "/bike_model/mastiff-125/",
+      "to": "/bike-model/mastiff-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 134,
+      "from": "/bike_model/meteor-350/",
+      "to": "/bike-model/meteor-350/",
+      "decision": "implemented"
+    },
+    {
+      "row": 135,
+      "from": "/bike_model/mongrel-125/",
+      "to": "/bike-model/mongrel-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 136,
+      "from": "/bike_model/monster-s2r-1000/",
+      "to": "/bike-model/monster-s2r-1000/",
+      "decision": "implemented"
+    },
+    {
+      "row": 137,
+      "from": "/bike_model/moto-guzzi/",
+      "to": "/bike-model/moto-guzzi/",
+      "decision": "implemented"
+    },
+    {
+      "row": 138,
+      "from": "/bike_model/mp3-300/",
+      "to": "/bike-model/mp3-300/",
+      "decision": "implemented"
+    },
+    {
+      "row": 139,
+      "from": "/bike_model/mp3-500/",
+      "to": "/bike-model/mp3-500/",
+      "decision": "implemented"
+    },
+    {
+      "row": 140,
+      "from": "/bike_model/msx-125-grom/",
+      "to": "/bike-model/msx-125-grom/",
+      "decision": "implemented"
+    },
+    {
+      "row": 141,
+      "from": "/bike_model/msx-125/",
+      "to": "/bike-model/msx-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 142,
+      "from": "/bike_model/mt-07/",
+      "to": "/bike-model/mt-07/",
+      "decision": "implemented"
+    },
+    {
+      "row": 143,
+      "from": "/bike_model/mt-09/",
+      "to": "/bike-model/mt-09/",
+      "decision": "implemented"
+    },
+    {
+      "row": 144,
+      "from": "/bike_model/mt-125-2/",
+      "to": "/bike-model/mt-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 145,
+      "from": "/bike_model/mt-125/",
+      "to": "/bike-model/mt-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 146,
+      "from": "/bike_model/mutt/",
+      "to": "/bike-model/mutt/",
+      "decision": "implemented"
+    },
+    {
+      "row": 147,
+      "from": "/bike_model/nc750s/",
+      "to": "/bike-model/nc750s/",
+      "decision": "implemented"
+    },
+    {
+      "row": 148,
+      "from": "/bike_model/nc750x-dct/",
+      "to": "/bike-model/nc750x-dct/",
+      "decision": "implemented"
+    },
+    {
+      "row": 149,
+      "from": "/bike_model/nc750x/",
+      "to": "/bike-model/nc750x/",
+      "decision": "implemented"
+    },
+    {
+      "row": 150,
+      "from": "/bike_model/ninja-650/",
+      "to": "/bike-model/ninja-650/",
+      "decision": "implemented"
+    },
+    {
+      "row": 151,
+      "from": "/bike_model/nmax-125/",
+      "to": "/bike-model/nmax-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 152,
+      "from": "/bike_model/nss125-forza/",
+      "to": "/bike-model/nss125-forza/",
+      "decision": "implemented"
+    },
+    {
+      "row": 153,
+      "from": "/bike_model/pcx-125/",
+      "to": "/bike-model/pcx-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 154,
+      "from": "/bike_model/peugeot/",
+      "to": "/bike-model/peugeot/",
+      "decision": "implemented"
+    },
+    {
+      "row": 155,
+      "from": "/bike_model/piaggio/",
+      "to": "/bike-model/piaggio/",
+      "decision": "implemented"
+    },
+    {
+      "row": 156,
+      "from": "/bike_model/pm-01/",
+      "to": "/bike-model/pm-01/",
+      "decision": "implemented"
+    },
+    {
+      "row": 157,
+      "from": "/bike_model/r1200gs/",
+      "to": "/bike-model/r1200gs/",
+      "decision": "implemented"
+    },
+    {
+      "row": 158,
+      "from": "/bike_model/r1200rt/",
+      "to": "/bike-model/r1200rt/",
+      "decision": "implemented"
+    },
+    {
+      "row": 159,
+      "from": "/bike_model/r30/",
+      "to": "/bike-model/r30/",
+      "decision": "implemented"
+    },
+    {
+      "row": 160,
+      "from": "/bike_model/rc-125/",
+      "to": "/bike-model/rc-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 161,
+      "from": "/bike_model/royal-enfield/",
+      "to": "/bike-model/royal-enfield/",
+      "decision": "implemented"
+    },
+    {
+      "row": 162,
+      "from": "/bike_model/rvf-400/",
+      "to": "/bike-model/rvf-400/",
+      "decision": "implemented"
+    },
+    {
+      "row": 163,
+      "from": "/bike_model/s1000r/",
+      "to": "/bike-model/s1000r/",
+      "decision": "implemented"
+    },
+    {
+      "row": 164,
+      "from": "/bike_model/scrambler-125/",
+      "to": "/bike-model/scrambler-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 165,
+      "from": "/bike_model/scrambler-800-icon/",
+      "to": "/bike-model/scrambler-800-icon/",
+      "decision": "implemented"
+    },
+    {
+      "row": 166,
+      "from": "/bike_model/scrambler-800/",
+      "to": "/bike-model/scrambler-800/",
+      "decision": "implemented"
+    },
+    {
+      "row": 167,
+      "from": "/bike_model/sh-125/",
+      "to": "/bike-model/sh-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 168,
+      "from": "/bike_model/sh300/",
+      "to": "/bike-model/sh300/",
+      "decision": "implemented"
+    },
+    {
+      "row": 169,
+      "from": "/bike_model/shotgun-650/",
+      "to": "/bike-model/shotgun-650/",
+      "decision": "implemented"
+    },
+    {
+      "row": 170,
+      "from": "/bike_model/sinnis/",
+      "to": "/bike-model/sinnis/",
+      "decision": "implemented"
+    },
+    {
+      "row": 171,
+      "from": "/bike_model/speed-triple/",
+      "to": "/bike-model/speed-triple/",
+      "decision": "implemented"
+    },
+    {
+      "row": 172,
+      "from": "/bike_model/speedfight-125/",
+      "to": "/bike-model/speedfight-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 173,
+      "from": "/bike_model/sprint-125/",
+      "to": "/bike-model/sprint-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 174,
+      "from": "/bike_model/sr-125-gt/",
+      "to": "/bike-model/sr-125-gt/",
+      "decision": "implemented"
+    },
+    {
+      "row": 175,
+      "from": "/bike_model/sr-50/",
+      "to": "/bike-model/sr-50/",
+      "decision": "implemented"
+    },
+    {
+      "row": 176,
+      "from": "/bike_model/street-750/",
+      "to": "/bike-model/street-750/",
+      "decision": "implemented"
+    },
+    {
+      "row": 177,
+      "from": "/bike_model/street-triple/",
+      "to": "/bike-model/street-triple/",
+      "decision": "implemented"
+    },
+    {
+      "row": 178,
+      "from": "/bike_model/street-twin/",
+      "to": "/bike-model/street-twin/",
+      "decision": "implemented"
+    },
+    {
+      "row": 179,
+      "from": "/bike_model/supersport-950/",
+      "to": "/bike-model/supersport-950/",
+      "decision": "implemented"
+    },
+    {
+      "row": 180,
+      "from": "/bike_model/suzuki/",
+      "to": "/bike-model/suzuki/",
+      "decision": "implemented"
+    },
+    {
+      "row": 181,
+      "from": "/bike_model/svartpilen-125/",
+      "to": "/bike-model/svartpilen-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 182,
+      "from": "/bike_model/sx-125/",
+      "to": "/bike-model/sx-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 183,
+      "from": "/bike_model/terrain-125/",
+      "to": "/bike-model/terrain-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 184,
+      "from": "/bike_model/tiger-sport-660/",
+      "to": "/bike-model/tiger-sport-660/",
+      "decision": "implemented"
+    },
+    {
+      "row": 185,
+      "from": "/bike_model/tmax-560/",
+      "to": "/bike-model/tmax-560/",
+      "decision": "implemented"
+    },
+    {
+      "row": 186,
+      "from": "/bike_model/tracer-700/",
+      "to": "/bike-model/tracer-700/",
+      "decision": "implemented"
+    },
+    {
+      "row": 187,
+      "from": "/bike_model/tricity-125/",
+      "to": "/bike-model/tricity-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 188,
+      "from": "/bike_model/tricity-300/",
+      "to": "/bike-model/tricity-300/",
+      "decision": "implemented"
+    },
+    {
+      "row": 189,
+      "from": "/bike_model/triumph/",
+      "to": "/bike-model/triumph/",
+      "decision": "implemented"
+    },
+    {
+      "row": 190,
+      "from": "/bike_model/tweet-125/",
+      "to": "/bike-model/tweet-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 191,
+      "from": "/bike_model/uk110-address/",
+      "to": "/bike-model/uk110-address/",
+      "decision": "implemented"
+    },
+    {
+      "row": 192,
+      "from": "/bike_model/v11-le-mans/",
+      "to": "/bike-model/v11-le-mans/",
+      "decision": "implemented"
+    },
+    {
+      "row": 193,
+      "from": "/bike_model/v11-lemans/",
+      "to": "/bike-model/v11-le-mans/",
+      "decision": "implemented"
+    },
+    {
+      "row": 194,
+      "from": "/bike_model/v7-racer/",
+      "to": "/bike-model/v7-racer/",
+      "decision": "implemented"
+    },
+    {
+      "row": 195,
+      "from": "/bike_model/vespa/",
+      "to": "/bike-model/vespa/",
+      "decision": "implemented"
+    },
+    {
+      "row": 196,
+      "from": "/bike_model/vfr-800/",
+      "to": "/bike-model/vfr-800/",
+      "decision": "implemented"
+    },
+    {
+      "row": 197,
+      "from": "/bike_model/vitpilen-401/",
+      "to": "/bike-model/vitpilen-401/",
+      "decision": "implemented"
+    },
+    {
+      "row": 198,
+      "from": "/bike_model/vtx-1800/",
+      "to": "/bike-model/vtx-1800/",
+      "decision": "implemented"
+    },
+    {
+      "row": 199,
+      "from": "/bike_model/vulcan-650/",
+      "to": "/bike-model/vulcan-650/",
+      "decision": "implemented"
+    },
+    {
+      "row": 200,
+      "from": "/bike_model/w800/",
+      "to": "/bike-model/w800/",
+      "decision": "implemented"
+    },
+    {
+      "row": 201,
+      "from": "/bike_model/wk-bikes/",
+      "to": "/bike-model/wk-bikes/",
+      "decision": "implemented"
+    },
+    {
+      "row": 202,
+      "from": "/bike_model/x-adv-750/",
+      "to": "/bike-model/x-adv-750/",
+      "decision": "implemented"
+    },
+    {
+      "row": 203,
+      "from": "/bike_model/xmax-125/",
+      "to": "/bike-model/xmax-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 204,
+      "from": "/bike_model/xmax-250/",
+      "to": "/bike-model/xmax-250/",
+      "decision": "implemented"
+    },
+    {
+      "row": 205,
+      "from": "/bike_model/xsr-125/",
+      "to": "/bike-model/xsr-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 206,
+      "from": "/bike_model/xsr-700-kenny-roberts/",
+      "to": "/bike-model/xsr-700-kenny-roberts/",
+      "decision": "implemented"
+    },
+    {
+      "row": 207,
+      "from": "/bike_model/xsr-700/",
+      "to": "/bike-model/xsr-700/",
+      "decision": "implemented"
+    },
+    {
+      "row": 208,
+      "from": "/bike_model/xt-125/",
+      "to": "/bike-model/xt-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 209,
+      "from": "/bike_model/xv950r/",
+      "to": "/bike-model/xv950r/",
+      "decision": "implemented"
+    },
+    {
+      "row": 210,
+      "from": "/bike_model/yamaha/",
+      "to": "/bike-model/yamaha/",
+      "decision": "implemented"
+    },
+    {
+      "row": 211,
+      "from": "/bike_model/ybr-125-custom/",
+      "to": "/bike-model/ybr-125-custom/",
+      "decision": "implemented"
+    },
+    {
+      "row": 212,
+      "from": "/bike_model/ybr-125/",
+      "to": "/bike-model/ybr-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 213,
+      "from": "/bike_model/ys-125/",
+      "to": "/bike-model/ys-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 214,
+      "from": "/bike_model/yzf-r125-2/",
+      "to": "/bike-model/yzf-r125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 215,
+      "from": "/bike_model/yzf-r125/",
+      "to": "/bike-model/yzf-r125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 216,
+      "from": "/bike_model/yzf-r6-2/",
+      "to": "/bike-model/yzf-r6/",
+      "decision": "implemented"
+    },
+    {
+      "row": 217,
+      "from": "/bike_model/yzf-r6/",
+      "to": "/bike-model/yzf-r6/",
+      "decision": "implemented"
+    },
+    {
+      "row": 218,
+      "from": "/bike_model/z-125-monkey/",
+      "to": "/bike-model/z125-monkey/",
+      "decision": "implemented"
+    },
+    {
+      "row": 219,
+      "from": "/bike_model/z1000sx/",
+      "to": "/bike-model/z1000sx/",
+      "decision": "implemented"
+    },
+    {
+      "row": 220,
+      "from": "/bike_model/z125-monkey/",
+      "to": "/bike-model/z125-monkey/",
+      "decision": "implemented"
+    },
+    {
+      "row": 221,
+      "from": "/bike_model/z125/",
+      "to": "/bike-model/z125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 222,
+      "from": "/sell-my-aprilia-motorcycle/",
+      "to": "/sell-your-aprilia-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 223,
+      "from": "/sell-my-aprilia-scooter/",
+      "to": "/sell-your-aprilia-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 224,
+      "from": "/sell-my-bmw-motorcycle/",
+      "to": "/sell-your-bmw-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 225,
+      "from": "/sell-my-bmw-scooter/",
+      "to": "/sell-your-bmw-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 226,
+      "from": "/sell-my-bsa-motorcycle/",
+      "to": "/sell-your-bsa-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 227,
+      "from": "/sell-my-ducati-motorcycle/",
+      "to": "/sell-your-ducati-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 228,
+      "from": "/sell-my-harley-davidson-motorcycle/",
+      "to": "/sell-your-harley-davidson-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 229,
+      "from": "/sell-my-honda-motorcycle/",
+      "to": "/sell-your-honda-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 230,
+      "from": "/sell-my-honda-scooter/",
+      "to": "/sell-your-honda-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 231,
+      "from": "/sell-my-husqvarna-motorcycle/",
+      "to": "/sell-your-husqvarna-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 232,
+      "from": "/sell-my-indian-motorcycle/",
+      "to": "/sell-your-indian-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 233,
+      "from": "/sell-my-kawasaki-motorcycle/",
+      "to": "/sell-your-kawasaki-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 234,
+      "from": "/sell-my-kawasaki-scooter/",
+      "to": "/sell-your-kawasaki-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 235,
+      "from": "/sell-my-ktm-motorcycle/",
+      "to": "/sell-your-ktm-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 236,
+      "from": "/sell-my-lambretta-scooter/",
+      "to": "/sell-your-lambretta-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 237,
+      "from": "/sell-my-moto-guzzi-motorcycle/",
+      "to": "/sell-your-moto-guzzi-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 238,
+      "from": "/sell-my-motorcycle/",
+      "to": "/sell-your-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 239,
+      "from": "/sell-my-mutt-motorcycle/",
+      "to": "/sell-your-mutt-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 240,
+      "from": "/sell-my-peugeot-motorcycle/",
+      "to": "/sell-your-peugeot-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 241,
+      "from": "/sell-my-peugeot-scooter/",
+      "to": "/sell-your-peugeot-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 242,
+      "from": "/sell-my-piaggio-scooter/",
+      "to": "/sell-your-piaggio-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 243,
+      "from": "/sell-my-royal-enfield-motorcycle/",
+      "to": "/sell-your-royal-enfield-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 244,
+      "from": "/sell-my-scooter/",
+      "to": "/sell-your-scooter/",
+      "decision": "pending-owner-destination"
+    },
+    {
+      "row": 245,
+      "from": "/sell-my-suzuki-motorcycle/",
+      "to": "/sell-your-suzuki-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 246,
+      "from": "/sell-my-suzuki-scooter/",
+      "to": "/sell-your-suzuki-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 247,
+      "from": "/sell-my-triumph-motorcycle/",
+      "to": "/sell-your-triumph-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 248,
+      "from": "/sell-my-vespa-scooter/",
+      "to": "/sell-your-vespa-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 249,
+      "from": "/sell-my-yamaha-motorcycle/",
+      "to": "/sell-your-yamaha-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 250,
+      "from": "/sell-my-yamaha-scooter/",
+      "to": "/sell-your-yamaha-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 251,
+      "from": "/bikebuyerukwebuyanybikesellyourmotorbike/",
+      "to": "/get-a-valuation/",
+      "decision": "implemented"
+    },
+    {
+      "row": 252,
+      "from": "/bike-model/bn125/",
+      "to": "/bike-model/bn-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 253,
+      "from": "/bike-model/g310r/",
+      "to": "/bike-model/g-310-r/",
+      "decision": "implemented"
+    },
+    {
+      "row": 254,
+      "from": "/bike-model/goldstar-650/",
+      "to": "/bike-model/gold-star-650/",
+      "decision": "implemented"
+    },
+    {
+      "row": 255,
+      "from": "/bike-model/z-125-monkey/",
+      "to": "/bike-model/z125-monkey/",
+      "decision": "implemented"
+    },
+    {
+      "row": 256,
+      "from": "/bike-model/er6-f/",
+      "to": "/bike-model/er-6f/",
+      "decision": "implemented"
+    },
+    {
+      "row": 257,
+      "from": "/bike-model/er6-n/",
+      "to": "/bike-model/er-6n/",
+      "decision": "implemented"
+    },
+    {
+      "row": 258,
+      "from": "/bike-model/v11-lemans/",
+      "to": "/bike-model/v11-le-mans/",
+      "decision": "implemented"
+    },
+    {
+      "row": 259,
+      "from": "/bike-model/fat-sabbeth-125/",
+      "to": "/bike-model/fat-sabbath-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 260,
+      "from": "/bike-model/mastif-125/",
+      "to": "/bike-model/mastiff-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 261,
+      "from": "/bike-model/gt-continetal-535/",
+      "to": "/bike-model/gt-continental-535/",
+      "decision": "implemented"
+    },
+    {
+      "row": 262,
+      "from": "/bike-model/guerella-450/",
+      "to": "/bike-model/guerrilla-450/",
+      "decision": "implemented"
+    },
+    {
+      "row": 263,
+      "from": "/bike-model/gsxr-125/",
+      "to": "/bike-model/gsx-r125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 264,
+      "from": "/bike-model/gsxr-600/",
+      "to": "/bike-model/gsx-r600/",
+      "decision": "implemented"
+    },
+    {
+      "row": 265,
+      "from": "/bike-model/gsxs-125/",
+      "to": "/bike-model/gsx-s125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 266,
+      "from": "/bike-model/mt-125-2/",
+      "to": "/bike-model/mt-125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 267,
+      "from": "/bike-model/yzf-r125-2/",
+      "to": "/bike-model/yzf-r125/",
+      "decision": "implemented"
+    },
+    {
+      "row": 268,
+      "from": "/bike-model/yzf-r6-2/",
+      "to": "/bike-model/yzf-r6/",
+      "decision": "implemented"
+    },
+    {
+      "row": 269,
+      "from": "/bike-make/bmw/",
+      "to": "/bike-model/bmw/",
+      "decision": "implemented"
+    },
+    {
+      "row": 270,
+      "from": "/bike-make/ajs/",
+      "to": "/bike-model/ajs/",
+      "decision": "implemented"
+    },
+    {
+      "row": 271,
+      "from": "/bike_make/harley-davidson/",
+      "to": "/bike-model/harley-davidson/",
+      "decision": "implemented"
+    },
+    {
+      "row": 272,
+      "from": "/bike_make/sinnis/",
+      "to": "/bike-model/sinnis/",
+      "decision": "implemented"
+    },
+    {
+      "row": 273,
+      "from": "/bike_make/aprilia/",
+      "to": "/bike-model/aprilia/",
+      "decision": "implemented"
+    },
+    {
+      "row": 274,
+      "from": "/bike-make/mutt/",
+      "to": "/bike-model/mutt/",
+      "decision": "implemented"
+    },
+    {
+      "row": 275,
+      "from": "/bike-make/fantic/",
+      "to": "/bike-model/fantic/",
+      "decision": "implemented"
+    },
+    {
+      "row": 276,
+      "from": "/bike_make/ccm/",
+      "to": "/bike-model/ccm/",
+      "decision": "implemented"
+    },
+    {
+      "row": 277,
+      "from": "/bike-make/suzuki/",
+      "to": "/bike-model/suzuki/",
+      "decision": "implemented"
+    },
+    {
+      "row": 278,
+      "from": "/bike-make/sinnis/",
+      "to": "/bike-model/sinnis/",
+      "decision": "implemented"
+    },
+    {
+      "row": 279,
+      "from": "/bike_make/moto-guzzi/",
+      "to": "/bike-model/moto-guzzi/",
+      "decision": "implemented"
+    },
+    {
+      "row": 280,
+      "from": "/bike-make/harley-davidson/",
+      "to": "/bike-model/harley-davidson/",
+      "decision": "implemented"
+    },
+    {
+      "row": 281,
+      "from": "/sell-your-scooter/sell-my-suzuki-scooter/",
+      "to": "/sell-your-suzuki-scooter/",
+      "decision": "implemented"
+    },
+    {
+      "row": 282,
+      "from": "/get-the-best-autotrader-valuation-online-today/",
+      "to": "/get-the-best-autotrader-bike-valuation-online-today/",
+      "decision": "implemented"
+    },
+    {
+      "row": 283,
+      "from": "/bike_type/motorcycle/",
+      "to": "/bike-type/motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 284,
+      "from": "/sell-your-honda/",
+      "to": "/sell-your-honda-motorcycle/",
+      "decision": "implemented"
+    },
+    {
+      "row": 285,
+      "from": "/five-easy-steps/",
+      "to": "/faqs/selling-process/",
+      "decision": "implemented"
+    }
+  ],
+  "pending": [
+    {
+      "from": "/sell-my-scooter/",
+      "proposed": "/sell-your-scooter/",
+      "existingPublicDestination": "/sell-my-scooter-for-cash-today-quick-easy-service/",
+      "reason": "Both the established selling guide and commercial scooter hub are plausible destinations; the historical evidence does not establish which should receive this alias."
+    }
+  ]
+}

@@ -1,0 +1,918 @@
+[
+  {
+    "from": "/bike_category/adventure/",
+    "to": "/bike-category/adventure/"
+  },
+  {
+    "from": "/bike_category/cruiser/",
+    "to": "/bike-category/cruiser/"
+  },
+  {
+    "from": "/bike_category/learner-commuter/",
+    "to": "/bike-category/learner-commuter/"
+  },
+  {
+    "from": "/bike_category/learner-sportsbike/",
+    "to": "/bike-category/learner-sportsbike/"
+  },
+  {
+    "from": "/bike_category/maxi-scooter/",
+    "to": "/bike-category/maxi-scooter/"
+  },
+  {
+    "from": "/bike_category/modern-classic/",
+    "to": "/bike-category/modern-classic/"
+  },
+  {
+    "from": "/bike_category/naked-performance/",
+    "to": "/bike-category/naked-performance/"
+  },
+  {
+    "from": "/bike_category/naked/",
+    "to": "/bike-category/naked/"
+  },
+  {
+    "from": "/bike_category/scooter/",
+    "to": "/bike-category/scooter/"
+  },
+  {
+    "from": "/bike_category/scrambler/",
+    "to": "/bike-category/scrambler/"
+  },
+  {
+    "from": "/bike_category/sportsbike/",
+    "to": "/bike-category/sportsbike/"
+  },
+  {
+    "from": "/bike_category/touring/",
+    "to": "/bike-category/touring/"
+  },
+  {
+    "from": "/bike_model/883-sportster-iron/",
+    "to": "/bike-model/883-sportster-iron/"
+  },
+  {
+    "from": "/bike_model/adv-350/",
+    "to": "/bike-model/adv-350/"
+  },
+  {
+    "from": "/bike_model/ajs/",
+    "to": "/bike-model/ajs/"
+  },
+  {
+    "from": "/bike_model/akuma-125/",
+    "to": "/bike-model/akuma-125/"
+  },
+  {
+    "from": "/bike_model/apache-125/",
+    "to": "/bike-model/apache-125/"
+  },
+  {
+    "from": "/bike_model/aprilia/",
+    "to": "/bike-model/aprilia/"
+  },
+  {
+    "from": "/bike_model/bandit-650/",
+    "to": "/bike-model/bandit-650/"
+  },
+  {
+    "from": "/bike_model/benelli/",
+    "to": "/bike-model/benelli/"
+  },
+  {
+    "from": "/bike_model/bmw/",
+    "to": "/bike-model/bmw/"
+  },
+  {
+    "from": "/bike_model/bn-125/",
+    "to": "/bike-model/bn-125/"
+  },
+  {
+    "from": "/bike_model/bn125/",
+    "to": "/bike-model/bn-125/"
+  },
+  {
+    "from": "/bike_model/bobber/",
+    "to": "/bike-model/bobber/"
+  },
+  {
+    "from": "/bike_model/bonneville-865/",
+    "to": "/bike-model/bonneville-865/"
+  },
+  {
+    "from": "/bike_model/bsa/",
+    "to": "/bike-model/bsa/"
+  },
+  {
+    "from": "/bike_model/c-400-gt/",
+    "to": "/bike-model/c-400-gt/"
+  },
+  {
+    "from": "/bike_model/caballero-scrambler-125/",
+    "to": "/bike-model/caballero-scrambler-125/"
+  },
+  {
+    "from": "/bike_model/cadwell-125/",
+    "to": "/bike-model/cadwell-125/"
+  },
+  {
+    "from": "/bike_model/cb1000r/",
+    "to": "/bike-model/cb1000r/"
+  },
+  {
+    "from": "/bike_model/cb125f/",
+    "to": "/bike-model/cb125f/"
+  },
+  {
+    "from": "/bike_model/cb125r/",
+    "to": "/bike-model/cb125r/"
+  },
+  {
+    "from": "/bike_model/cb500f/",
+    "to": "/bike-model/cb500f/"
+  },
+  {
+    "from": "/bike_model/cb500x/",
+    "to": "/bike-model/cb500x/"
+  },
+  {
+    "from": "/bike_model/cb600/",
+    "to": "/bike-model/cb600/"
+  },
+  {
+    "from": "/bike_model/cb650r/",
+    "to": "/bike-model/cb650r/"
+  },
+  {
+    "from": "/bike_model/cb750-hornet/",
+    "to": "/bike-model/cb750-hornet/"
+  },
+  {
+    "from": "/bike_model/cbf-125/",
+    "to": "/bike-model/cbf-125/"
+  },
+  {
+    "from": "/bike_model/cbr-125/",
+    "to": "/bike-model/cbr-125/"
+  },
+  {
+    "from": "/bike_model/cbr1000rr/",
+    "to": "/bike-model/cbr1000rr/"
+  },
+  {
+    "from": "/bike_model/cbr1100-blackbird/",
+    "to": "/bike-model/cbr1100-blackbird/"
+  },
+  {
+    "from": "/bike_model/cbr600rr/",
+    "to": "/bike-model/cbr600rr/"
+  },
+  {
+    "from": "/bike_model/ccm/",
+    "to": "/bike-model/ccm/"
+  },
+  {
+    "from": "/bike_model/cmx-500-rebel/",
+    "to": "/bike-model/cmx-500-rebel/"
+  },
+  {
+    "from": "/bike_model/crf-300l/",
+    "to": "/bike-model/crf-300l/"
+  },
+  {
+    "from": "/bike_model/crf1000-africa-twin/",
+    "to": "/bike-model/crf1000-africa-twin/"
+  },
+  {
+    "from": "/bike_model/crf1100-africa-twin/",
+    "to": "/bike-model/crf1100-africa-twin/"
+  },
+  {
+    "from": "/bike_model/django-125/",
+    "to": "/bike-model/django-125/"
+  },
+  {
+    "from": "/bike_model/ducati/",
+    "to": "/bike-model/ducati/"
+  },
+  {
+    "from": "/bike_model/duke-125/",
+    "to": "/bike-model/duke-125/"
+  },
+  {
+    "from": "/bike_model/duke-690/",
+    "to": "/bike-model/duke-690/"
+  },
+  {
+    "from": "/bike_model/dyna-fat-bob/",
+    "to": "/bike-model/dyna-fat-bob/"
+  },
+  {
+    "from": "/bike_model/er-6f/",
+    "to": "/bike-model/er-6f/"
+  },
+  {
+    "from": "/bike_model/er-6n/",
+    "to": "/bike-model/er-6n/"
+  },
+  {
+    "from": "/bike_model/er6-f/",
+    "to": "/bike-model/er-6f/"
+  },
+  {
+    "from": "/bike_model/er6-n/",
+    "to": "/bike-model/er-6n/"
+  },
+  {
+    "from": "/bike_model/explorer/",
+    "to": "/bike-model/explorer/"
+  },
+  {
+    "from": "/bike_model/fantic/",
+    "to": "/bike-model/fantic/"
+  },
+  {
+    "from": "/bike_model/fat-sabbath-125/",
+    "to": "/bike-model/fat-sabbath-125/"
+  },
+  {
+    "from": "/bike_model/fat-sabbeth-125/",
+    "to": "/bike-model/fat-sabbath-125/"
+  },
+  {
+    "from": "/bike_model/forza-750/",
+    "to": "/bike-model/forza-750/"
+  },
+  {
+    "from": "/bike_model/fz1n/",
+    "to": "/bike-model/fz1n/"
+  },
+  {
+    "from": "/bike_model/g-310-r/",
+    "to": "/bike-model/g-310-r/"
+  },
+  {
+    "from": "/bike_model/g310r/",
+    "to": "/bike-model/g-310-r/"
+  },
+  {
+    "from": "/bike_model/gl1800-goldwing/",
+    "to": "/bike-model/gl1800-goldwing/"
+  },
+  {
+    "from": "/bike_model/glr-125/",
+    "to": "/bike-model/glr-125/"
+  },
+  {
+    "from": "/bike_model/gold-star-650/",
+    "to": "/bike-model/gold-star-650/"
+  },
+  {
+    "from": "/bike_model/goldstar-650/",
+    "to": "/bike-model/gold-star-650/"
+  },
+  {
+    "from": "/bike_model/gpx-125/",
+    "to": "/bike-model/gpx-125/"
+  },
+  {
+    "from": "/bike_model/gsx-r125/",
+    "to": "/bike-model/gsx-r125/"
+  },
+  {
+    "from": "/bike_model/gsx-r600/",
+    "to": "/bike-model/gsx-r600/"
+  },
+  {
+    "from": "/bike_model/gsx-s125/",
+    "to": "/bike-model/gsx-s125/"
+  },
+  {
+    "from": "/bike_model/gsxr-125/",
+    "to": "/bike-model/gsx-r125/"
+  },
+  {
+    "from": "/bike_model/gsxr-600/",
+    "to": "/bike-model/gsx-r600/"
+  },
+  {
+    "from": "/bike_model/gsxs-125/",
+    "to": "/bike-model/gsx-s125/"
+  },
+  {
+    "from": "/bike_model/gt-continental-535/",
+    "to": "/bike-model/gt-continental-535/"
+  },
+  {
+    "from": "/bike_model/gt-continetal-535/",
+    "to": "/bike-model/gt-continental-535/"
+  },
+  {
+    "from": "/bike_model/gts-125/",
+    "to": "/bike-model/gts-125/"
+  },
+  {
+    "from": "/bike_model/gts-300/",
+    "to": "/bike-model/gts-300/"
+  },
+  {
+    "from": "/bike_model/guerella-450/",
+    "to": "/bike-model/guerrilla-450/"
+  },
+  {
+    "from": "/bike_model/guerrilla-450/",
+    "to": "/bike-model/guerrilla-450/"
+  },
+  {
+    "from": "/bike_model/gv125-aquila/",
+    "to": "/bike-model/gv125-aquila/"
+  },
+  {
+    "from": "/bike_model/harley-davidson/",
+    "to": "/bike-model/harley-davidson/"
+  },
+  {
+    "from": "/bike_model/himalayan/",
+    "to": "/bike-model/himalayan/"
+  },
+  {
+    "from": "/bike_model/honda/",
+    "to": "/bike-model/honda/"
+  },
+  {
+    "from": "/bike_model/hoodlum-125/",
+    "to": "/bike-model/hoodlum-125/"
+  },
+  {
+    "from": "/bike_model/hunter-350/",
+    "to": "/bike-model/hunter-350/"
+  },
+  {
+    "from": "/bike_model/husqvarna/",
+    "to": "/bike-model/husqvarna/"
+  },
+  {
+    "from": "/bike_model/hyosung/",
+    "to": "/bike-model/hyosung/"
+  },
+  {
+    "from": "/bike_model/interceptor-650/",
+    "to": "/bike-model/interceptor-650/"
+  },
+  {
+    "from": "/bike_model/kawasaki/",
+    "to": "/bike-model/kawasaki/"
+  },
+  {
+    "from": "/bike_model/klx-250/",
+    "to": "/bike-model/klx-250/"
+  },
+  {
+    "from": "/bike_model/ktm/",
+    "to": "/bike-model/ktm/"
+  },
+  {
+    "from": "/bike_model/majesty-250/",
+    "to": "/bike-model/majesty-250/"
+  },
+  {
+    "from": "/bike_model/mastif-125/",
+    "to": "/bike-model/mastiff-125/"
+  },
+  {
+    "from": "/bike_model/mastiff-125/",
+    "to": "/bike-model/mastiff-125/"
+  },
+  {
+    "from": "/bike_model/meteor-350/",
+    "to": "/bike-model/meteor-350/"
+  },
+  {
+    "from": "/bike_model/mongrel-125/",
+    "to": "/bike-model/mongrel-125/"
+  },
+  {
+    "from": "/bike_model/monster-s2r-1000/",
+    "to": "/bike-model/monster-s2r-1000/"
+  },
+  {
+    "from": "/bike_model/moto-guzzi/",
+    "to": "/bike-model/moto-guzzi/"
+  },
+  {
+    "from": "/bike_model/mp3-300/",
+    "to": "/bike-model/mp3-300/"
+  },
+  {
+    "from": "/bike_model/mp3-500/",
+    "to": "/bike-model/mp3-500/"
+  },
+  {
+    "from": "/bike_model/msx-125-grom/",
+    "to": "/bike-model/msx-125-grom/"
+  },
+  {
+    "from": "/bike_model/msx-125/",
+    "to": "/bike-model/msx-125/"
+  },
+  {
+    "from": "/bike_model/mt-07/",
+    "to": "/bike-model/mt-07/"
+  },
+  {
+    "from": "/bike_model/mt-09/",
+    "to": "/bike-model/mt-09/"
+  },
+  {
+    "from": "/bike_model/mt-125-2/",
+    "to": "/bike-model/mt-125/"
+  },
+  {
+    "from": "/bike_model/mt-125/",
+    "to": "/bike-model/mt-125/"
+  },
+  {
+    "from": "/bike_model/mutt/",
+    "to": "/bike-model/mutt/"
+  },
+  {
+    "from": "/bike_model/nc750s/",
+    "to": "/bike-model/nc750s/"
+  },
+  {
+    "from": "/bike_model/nc750x-dct/",
+    "to": "/bike-model/nc750x-dct/"
+  },
+  {
+    "from": "/bike_model/nc750x/",
+    "to": "/bike-model/nc750x/"
+  },
+  {
+    "from": "/bike_model/ninja-650/",
+    "to": "/bike-model/ninja-650/"
+  },
+  {
+    "from": "/bike_model/nmax-125/",
+    "to": "/bike-model/nmax-125/"
+  },
+  {
+    "from": "/bike_model/nss125-forza/",
+    "to": "/bike-model/nss125-forza/"
+  },
+  {
+    "from": "/bike_model/pcx-125/",
+    "to": "/bike-model/pcx-125/"
+  },
+  {
+    "from": "/bike_model/peugeot/",
+    "to": "/bike-model/peugeot/"
+  },
+  {
+    "from": "/bike_model/piaggio/",
+    "to": "/bike-model/piaggio/"
+  },
+  {
+    "from": "/bike_model/pm-01/",
+    "to": "/bike-model/pm-01/"
+  },
+  {
+    "from": "/bike_model/r1200gs/",
+    "to": "/bike-model/r1200gs/"
+  },
+  {
+    "from": "/bike_model/r1200rt/",
+    "to": "/bike-model/r1200rt/"
+  },
+  {
+    "from": "/bike_model/r30/",
+    "to": "/bike-model/r30/"
+  },
+  {
+    "from": "/bike_model/rc-125/",
+    "to": "/bike-model/rc-125/"
+  },
+  {
+    "from": "/bike_model/royal-enfield/",
+    "to": "/bike-model/royal-enfield/"
+  },
+  {
+    "from": "/bike_model/rvf-400/",
+    "to": "/bike-model/rvf-400/"
+  },
+  {
+    "from": "/bike_model/s1000r/",
+    "to": "/bike-model/s1000r/"
+  },
+  {
+    "from": "/bike_model/scrambler-125/",
+    "to": "/bike-model/scrambler-125/"
+  },
+  {
+    "from": "/bike_model/scrambler-800-icon/",
+    "to": "/bike-model/scrambler-800-icon/"
+  },
+  {
+    "from": "/bike_model/scrambler-800/",
+    "to": "/bike-model/scrambler-800/"
+  },
+  {
+    "from": "/bike_model/sh-125/",
+    "to": "/bike-model/sh-125/"
+  },
+  {
+    "from": "/bike_model/sh300/",
+    "to": "/bike-model/sh300/"
+  },
+  {
+    "from": "/bike_model/shotgun-650/",
+    "to": "/bike-model/shotgun-650/"
+  },
+  {
+    "from": "/bike_model/sinnis/",
+    "to": "/bike-model/sinnis/"
+  },
+  {
+    "from": "/bike_model/speed-triple/",
+    "to": "/bike-model/speed-triple/"
+  },
+  {
+    "from": "/bike_model/speedfight-125/",
+    "to": "/bike-model/speedfight-125/"
+  },
+  {
+    "from": "/bike_model/sprint-125/",
+    "to": "/bike-model/sprint-125/"
+  },
+  {
+    "from": "/bike_model/sr-125-gt/",
+    "to": "/bike-model/sr-125-gt/"
+  },
+  {
+    "from": "/bike_model/sr-50/",
+    "to": "/bike-model/sr-50/"
+  },
+  {
+    "from": "/bike_model/street-750/",
+    "to": "/bike-model/street-750/"
+  },
+  {
+    "from": "/bike_model/street-triple/",
+    "to": "/bike-model/street-triple/"
+  },
+  {
+    "from": "/bike_model/street-twin/",
+    "to": "/bike-model/street-twin/"
+  },
+  {
+    "from": "/bike_model/supersport-950/",
+    "to": "/bike-model/supersport-950/"
+  },
+  {
+    "from": "/bike_model/suzuki/",
+    "to": "/bike-model/suzuki/"
+  },
+  {
+    "from": "/bike_model/svartpilen-125/",
+    "to": "/bike-model/svartpilen-125/"
+  },
+  {
+    "from": "/bike_model/sx-125/",
+    "to": "/bike-model/sx-125/"
+  },
+  {
+    "from": "/bike_model/terrain-125/",
+    "to": "/bike-model/terrain-125/"
+  },
+  {
+    "from": "/bike_model/tiger-sport-660/",
+    "to": "/bike-model/tiger-sport-660/"
+  },
+  {
+    "from": "/bike_model/tmax-560/",
+    "to": "/bike-model/tmax-560/"
+  },
+  {
+    "from": "/bike_model/tracer-700/",
+    "to": "/bike-model/tracer-700/"
+  },
+  {
+    "from": "/bike_model/tricity-125/",
+    "to": "/bike-model/tricity-125/"
+  },
+  {
+    "from": "/bike_model/tricity-300/",
+    "to": "/bike-model/tricity-300/"
+  },
+  {
+    "from": "/bike_model/triumph/",
+    "to": "/bike-model/triumph/"
+  },
+  {
+    "from": "/bike_model/tweet-125/",
+    "to": "/bike-model/tweet-125/"
+  },
+  {
+    "from": "/bike_model/uk110-address/",
+    "to": "/bike-model/uk110-address/"
+  },
+  {
+    "from": "/bike_model/v11-le-mans/",
+    "to": "/bike-model/v11-le-mans/"
+  },
+  {
+    "from": "/bike_model/v11-lemans/",
+    "to": "/bike-model/v11-le-mans/"
+  },
+  {
+    "from": "/bike_model/v7-racer/",
+    "to": "/bike-model/v7-racer/"
+  },
+  {
+    "from": "/bike_model/vespa/",
+    "to": "/bike-model/vespa/"
+  },
+  {
+    "from": "/bike_model/vfr-800/",
+    "to": "/bike-model/vfr-800/"
+  },
+  {
+    "from": "/bike_model/vitpilen-401/",
+    "to": "/bike-model/vitpilen-401/"
+  },
+  {
+    "from": "/bike_model/vtx-1800/",
+    "to": "/bike-model/vtx-1800/"
+  },
+  {
+    "from": "/bike_model/vulcan-650/",
+    "to": "/bike-model/vulcan-650/"
+  },
+  {
+    "from": "/bike_model/w800/",
+    "to": "/bike-model/w800/"
+  },
+  {
+    "from": "/bike_model/wk-bikes/",
+    "to": "/bike-model/wk-bikes/"
+  },
+  {
+    "from": "/bike_model/x-adv-750/",
+    "to": "/bike-model/x-adv-750/"
+  },
+  {
+    "from": "/bike_model/xmax-125/",
+    "to": "/bike-model/xmax-125/"
+  },
+  {
+    "from": "/bike_model/xmax-250/",
+    "to": "/bike-model/xmax-250/"
+  },
+  {
+    "from": "/bike_model/xsr-125/",
+    "to": "/bike-model/xsr-125/"
+  },
+  {
+    "from": "/bike_model/xsr-700-kenny-roberts/",
+    "to": "/bike-model/xsr-700-kenny-roberts/"
+  },
+  {
+    "from": "/bike_model/xsr-700/",
+    "to": "/bike-model/xsr-700/"
+  },
+  {
+    "from": "/bike_model/xt-125/",
+    "to": "/bike-model/xt-125/"
+  },
+  {
+    "from": "/bike_model/xv950r/",
+    "to": "/bike-model/xv950r/"
+  },
+  {
+    "from": "/bike_model/yamaha/",
+    "to": "/bike-model/yamaha/"
+  },
+  {
+    "from": "/bike_model/ybr-125-custom/",
+    "to": "/bike-model/ybr-125-custom/"
+  },
+  {
+    "from": "/bike_model/ybr-125/",
+    "to": "/bike-model/ybr-125/"
+  },
+  {
+    "from": "/bike_model/ys-125/",
+    "to": "/bike-model/ys-125/"
+  },
+  {
+    "from": "/bike_model/yzf-r125-2/",
+    "to": "/bike-model/yzf-r125/"
+  },
+  {
+    "from": "/bike_model/yzf-r125/",
+    "to": "/bike-model/yzf-r125/"
+  },
+  {
+    "from": "/bike_model/yzf-r6-2/",
+    "to": "/bike-model/yzf-r6/"
+  },
+  {
+    "from": "/bike_model/yzf-r6/",
+    "to": "/bike-model/yzf-r6/"
+  },
+  {
+    "from": "/bike_model/z-125-monkey/",
+    "to": "/bike-model/z125-monkey/"
+  },
+  {
+    "from": "/bike_model/z1000sx/",
+    "to": "/bike-model/z1000sx/"
+  },
+  {
+    "from": "/bike_model/z125-monkey/",
+    "to": "/bike-model/z125-monkey/"
+  },
+  {
+    "from": "/bike_model/z125/",
+    "to": "/bike-model/z125/"
+  },
+  {
+    "from": "/sell-my-aprilia-motorcycle/",
+    "to": "/sell-your-aprilia-motorcycle/"
+  },
+  {
+    "from": "/sell-my-aprilia-scooter/",
+    "to": "/sell-your-aprilia-scooter/"
+  },
+  {
+    "from": "/sell-my-bmw-motorcycle/",
+    "to": "/sell-your-bmw-motorcycle/"
+  },
+  {
+    "from": "/sell-my-bmw-scooter/",
+    "to": "/sell-your-bmw-scooter/"
+  },
+  {
+    "from": "/sell-my-bsa-motorcycle/",
+    "to": "/sell-your-bsa-motorcycle/"
+  },
+  {
+    "from": "/sell-my-ducati-motorcycle/",
+    "to": "/sell-your-ducati-motorcycle/"
+  },
+  {
+    "from": "/sell-my-harley-davidson-motorcycle/",
+    "to": "/sell-your-harley-davidson-motorcycle/"
+  },
+  {
+    "from": "/sell-my-honda-motorcycle/",
+    "to": "/sell-your-honda-motorcycle/"
+  },
+  {
+    "from": "/sell-my-honda-scooter/",
+    "to": "/sell-your-honda-scooter/"
+  },
+  {
+    "from": "/sell-my-husqvarna-motorcycle/",
+    "to": "/sell-your-husqvarna-motorcycle/"
+  },
+  {
+    "from": "/sell-my-indian-motorcycle/",
+    "to": "/sell-your-indian-motorcycle/"
+  },
+  {
+    "from": "/sell-my-kawasaki-motorcycle/",
+    "to": "/sell-your-kawasaki-motorcycle/"
+  },
+  {
+    "from": "/sell-my-kawasaki-scooter/",
+    "to": "/sell-your-kawasaki-scooter/"
+  },
+  {
+    "from": "/sell-my-ktm-motorcycle/",
+    "to": "/sell-your-ktm-motorcycle/"
+  },
+  {
+    "from": "/sell-my-lambretta-scooter/",
+    "to": "/sell-your-lambretta-scooter/"
+  },
+  {
+    "from": "/sell-my-moto-guzzi-motorcycle/",
+    "to": "/sell-your-moto-guzzi-motorcycle/"
+  },
+  {
+    "from": "/sell-my-motorcycle/",
+    "to": "/sell-your-motorcycle/"
+  },
+  {
+    "from": "/sell-my-mutt-motorcycle/",
+    "to": "/sell-your-mutt-motorcycle/"
+  },
+  {
+    "from": "/sell-my-peugeot-motorcycle/",
+    "to": "/sell-your-peugeot-motorcycle/"
+  },
+  {
+    "from": "/sell-my-peugeot-scooter/",
+    "to": "/sell-your-peugeot-scooter/"
+  },
+  {
+    "from": "/sell-my-piaggio-scooter/",
+    "to": "/sell-your-piaggio-scooter/"
+  },
+  {
+    "from": "/sell-my-royal-enfield-motorcycle/",
+    "to": "/sell-your-royal-enfield-motorcycle/"
+  },
+  {
+    "from": "/sell-my-suzuki-motorcycle/",
+    "to": "/sell-your-suzuki-motorcycle/"
+  },
+  {
+    "from": "/sell-my-suzuki-scooter/",
+    "to": "/sell-your-suzuki-scooter/"
+  },
+  {
+    "from": "/sell-my-triumph-motorcycle/",
+    "to": "/sell-your-triumph-motorcycle/"
+  },
+  {
+    "from": "/sell-my-vespa-scooter/",
+    "to": "/sell-your-vespa-scooter/"
+  },
+  {
+    "from": "/sell-my-yamaha-motorcycle/",
+    "to": "/sell-your-yamaha-motorcycle/"
+  },
+  {
+    "from": "/sell-my-yamaha-scooter/",
+    "to": "/sell-your-yamaha-scooter/"
+  },
+  {
+    "from": "/bikebuyerukwebuyanybikesellyourmotorbike/",
+    "to": "/get-a-valuation/"
+  },
+  {
+    "from": "/bike-make/bmw/",
+    "to": "/bike-model/bmw/"
+  },
+  {
+    "from": "/bike-make/ajs/",
+    "to": "/bike-model/ajs/"
+  },
+  {
+    "from": "/bike_make/harley-davidson/",
+    "to": "/bike-model/harley-davidson/"
+  },
+  {
+    "from": "/bike_make/sinnis/",
+    "to": "/bike-model/sinnis/"
+  },
+  {
+    "from": "/bike_make/aprilia/",
+    "to": "/bike-model/aprilia/"
+  },
+  {
+    "from": "/bike-make/mutt/",
+    "to": "/bike-model/mutt/"
+  },
+  {
+    "from": "/bike-make/fantic/",
+    "to": "/bike-model/fantic/"
+  },
+  {
+    "from": "/bike_make/ccm/",
+    "to": "/bike-model/ccm/"
+  },
+  {
+    "from": "/bike-make/suzuki/",
+    "to": "/bike-model/suzuki/"
+  },
+  {
+    "from": "/bike-make/sinnis/",
+    "to": "/bike-model/sinnis/"
+  },
+  {
+    "from": "/bike_make/moto-guzzi/",
+    "to": "/bike-model/moto-guzzi/"
+  },
+  {
+    "from": "/bike-make/harley-davidson/",
+    "to": "/bike-model/harley-davidson/"
+  },
+  {
+    "from": "/sell-your-scooter/sell-my-suzuki-scooter/",
+    "to": "/sell-your-suzuki-scooter/"
+  },
+  {
+    "from": "/get-the-best-autotrader-valuation-online-today/",
+    "to": "/get-the-best-autotrader-bike-valuation-online-today/"
+  },
+  {
+    "from": "/bike_type/motorcycle/",
+    "to": "/bike-type/motorcycle/"
+  },
+  {
+    "from": "/sell-your-honda/",
+    "to": "/sell-your-honda-motorcycle/"
+  }
+]

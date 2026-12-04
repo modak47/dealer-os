@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const sm=await import('../src/content/site-snapshot.ts'),am=await import('../src/content/bike-buyer-model-aliases.ts'),tm=await import('../src/content/bike-buyer-seo-route-policy.ts'),rm=await import('../src/content/bike-buyer-redirects.ts'),dm=await import('../src/content/site-deployment.ts');
-const {sourcePages,indexableSourcePage}=sm.default??sm,{MODEL_ARCHIVE_ALIASES}=am.default??am,{SOURCE_TAXONOMY_PATHS}=tm.default??tm,{bikeBuyerPermanentRedirect,LEGACY_SITEMAP_PATHS}=rm.default??rm,{siteCanonicalOrigin}=dm.default??dm;
+const {sourcePages,indexableSourcePage}=sm.default??sm,{MODEL_ARCHIVE_ALIASES}=am.default??am,{SOURCE_TAXONOMY_PATHS}=tm.default??tm,{bikeBuyerPermanentRedirect,BIKE_BUYER_EXPLICIT_REDIRECT_PATHS}=rm.default??rm,{siteCanonicalOrigin}=dm.default??dm;
 
 const option=name=>{const index=process.argv.indexOf(name);return index<0?undefined:process.argv[index+1];};
 const origin=new URL(option('--origin')??'http://127.0.0.1:3211').origin;
@@ -32,9 +32,7 @@ for(let cursor=0;cursor<queue.length;cursor++)for(const href of queue[cursor].an
  if(records.size>900)throw Error('Unbounded pagination discovery.');
 }
 
-const existingAliases=JSON.parse(await fs.readFile(new URL('../data/bike-buyer/source-redirects.json',import.meta.url))),editorialAliases=JSON.parse(await fs.readFile(new URL('../data/bike-buyer/editorial-redirects.json',import.meta.url)));
-const redirectPaths=[...existingAliases,...editorialAliases,...MODEL_ARCHIVE_ALIASES].map(alias=>alias.from);
-redirectPaths.push(...LEGACY_SITEMAP_PATHS,...Array.from({length:20},(_,index)=>`/bike/page/${index+1}/`),...Array.from({length:4},(_,index)=>`/blog/page/${index+1}/`));
+const redirectPaths=[...BIKE_BUYER_EXPLICIT_REDIRECT_PATHS];
 const redirects=[];
 for(const path of redirectPaths){const expected=bikeBuyerPermanentRedirect(path),row=await inspect(path);redirects.push({path,status:row.status,location:row.location,expected:expected?.destination??null});if(!expected||row.status!==301||new URL(row.location??'/',origin).pathname+new URL(row.location??'/',origin).search!==expected.destination)failures.push({path,check:'permanent-redirect',status:row.status,expected:expected?.destination,location:row.location});}
 for(const path of ['/?page=999&utm_source=review','/bike/?page=18','/blog/?page=5','/blog/?page=0','/blog/?page=1.5','/this-page-does-not-exist-phase-one/'])await inspect(path);
@@ -69,4 +67,5 @@ const fixture=JSON.parse(execFileSync(process.execPath,['--conditions=react-serv
 if(fixture.urls.length!==312||fixture.purchaseEligible!==199||!fixture.urls.every(url=>url.startsWith(canonical+'/')))failures.push({check:'isolated-future-sitemap-fixture'});
 const report={startedWith:'read-only GET crawl; future indexing evaluated only in an isolated child process',origin,canonicalOrigin:canonical,finishedAt:new Date().toISOString(),sourceRecords:sourcePages.length,canonicalHtmlPages:served.length,modelAliases:MODEL_ARCHIVE_ALIASES.length,baseStatuses:Object.fromEntries(Object.entries(Object.groupBy(base,row=>row.status)).map(([status,rows])=>[status,rows.length])),paginationUrls:pagination.length,redirects,requestCount:records.size,missingOrInvalidMetadata:failures.filter(failure=>['title','description','canonical','metadataTitles'].includes(failure.check)),duplicateTitles,duplicateDescriptions,brokenLinks,orphanPages,maximumContentClickDepth:Math.max(...served.map(row=>visited.get(row.path)??0)),maximumPaginationClickDepth:Math.max(...visited.values()),wrongHeadings,schemaTypeCounts:Object.fromEntries(Object.entries(Object.groupBy(served.flatMap(row=>row.graph.map(node=>node['@type'])),type=>type)).map(([type,rows])=>[type,rows.length])),taxonomySourceRecords:SOURCE_TAXONOMY_PATHS.length,futureIndexEligible:sourcePages.filter(page=>indexableSourcePage(page.path)).length,futureSitemapFixture:{network:false,writes:false,urls:fixture.urls.length,purchases:fixture.purchaseEligible},reviewSitemapUrls:[...xml.matchAll(/<loc>/g)].length,robots,failures,passed:failures.length===0};
 if(option('--output'))await fs.writeFile(option('--output'),JSON.stringify(report,null,2)+'\n');
+if(option('--pages-output'))await fs.writeFile(option('--pages-output'),JSON.stringify(base.map(({path,status,location,title,description,canonical,robots,headerRobots,ogTitle,twitterTitle,headings})=>({path,status,location,title,description,canonical,robots,headerRobots,ogTitle,twitterTitle,headings})),null,2)+'\n');
 console.log(JSON.stringify(report));if(!report.passed)process.exitCode=1;

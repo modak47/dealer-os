@@ -1,4 +1,4 @@
-/** Reviewed identical normalized model labels, with original purchase memberships preserved by union.
+/** Explicitly reviewed equivalent model scopes, with original purchase memberships preserved by union.
  * Kept independent of the full source snapshot so public redirect handling stays small. */
 export const MODEL_ARCHIVE_ALIASES=Object.freeze([
   {from:'/bike-model/bn125/',to:'/bike-model/bn-125/'},
@@ -15,6 +15,11 @@ export const MODEL_ARCHIVE_ALIASES=Object.freeze([
   {from:'/bike-model/yzf-r125-2/',to:'/bike-model/yzf-r125/'},
   // Both saved scopes mean Yamaha YZF-R6; Swanley/Woking are shared, Orpington is retained in the union.
   {from:'/bike-model/yzf-r6-2/',to:'/bike-model/yzf-r6/'},
+  // Owner-approved spelling corrections; each pair shares the same verified original purchase.
+  {from:'/bike-model/fat-sabbeth-125/',to:'/bike-model/fat-sabbath-125/'},
+  {from:'/bike-model/mastif-125/',to:'/bike-model/mastiff-125/'},
+  {from:'/bike-model/gt-continetal-535/',to:'/bike-model/gt-continental-535/'},
+  {from:'/bike-model/guerella-450/',to:'/bike-model/guerrilla-450/'},
 ] as const);
 
 export const DEFERRED_MODEL_ARCHIVE_ALIASES:readonly {from:string;to:string;reason:string}[]=Object.freeze([]);

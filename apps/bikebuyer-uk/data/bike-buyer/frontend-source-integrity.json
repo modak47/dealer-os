@@ -1493,9 +1493,9 @@
       "normalization": "lf",
       "sha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb",
       "approvedException": {
-        "sha256": "aa292111ef5f35b491288b95aa0ba86c7b3f2f4c29262ff0943077160401875b",
-        "kind": "owner-requested-carousel-order-and-controls",
-        "reason": "Explicit owner request 4 December 2026: mix the existing 199 purchase cards by confirmed make, moving the three process bikes and original Triumph behind the remaining records so the opening group is different; retain native figure semantics for review slides instead of an invalid group-role override. All original cards, photographs, facts, links and source JSON remain unchanged.",
+        "sha256": "8aacab261f23ec71ec0acb0275c2d24f3d64734b0238c7ed1b9cd2c912993537",
+        "kind": "owner-approved-phase-two-implementation",
+        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Pass the recorded full town/county to existing purchase cards; original card ordering, source images, carousel and customer journey remain intact.",
         "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
       },
       "previousApprovedExceptions": [
@@ -1515,6 +1515,12 @@
           "sha256": "6f22ec60b242e2f2a56935f0e89a3f21e54443ac49d8b4d27a18f3abb30ef7f5",
           "kind": "owner-selected-licensed-photographs",
           "reason": "Explicit owner request 3 December 2026: Show the six owner-selected, licensed real stock bike photographs in the homepage editorial slots and five wide photographs in an accessible rotating hero, retaining the previous purchase carousel and accessibility changes.",
+          "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
+        },
+        {
+          "sha256": "aa292111ef5f35b491288b95aa0ba86c7b3f2f4c29262ff0943077160401875b",
+          "kind": "owner-requested-carousel-order-and-controls",
+          "reason": "Explicit owner request 4 December 2026: mix the existing 199 purchase cards by confirmed make, moving the three process bikes and original Triumph behind the remaining records so the opening group is different; retain native figure semantics for review slides instead of an invalid group-role override. All original cards, photographs, facts, links and source JSON remain unchanged.",
           "originalSha256": "3d4304ae53cf41fa7bd9770b2f6c5e05dee0a118e6cf9cb0b0b70bcc4a270abb"
         }
       ]
@@ -1570,9 +1576,10 @@
       "normalization": "lf",
       "sha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801",
       "approvedException": {
-        "kind": "owner-approved-phase-one-seo",
-        "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
-        "sha256": "063c54846654dae18fa79eb117f1958a516715f8b3b35794b105006c28c4a6de"
+        "sha256": "4ae2d30a862daf94ccdcb58886eb977efe6290b4246a3a6fea93b6af6c69a1a0",
+        "kind": "owner-approved-phase-two-implementation",
+        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Natural purchase names and collection locations, deduplicated display destinations, compact verified gallery navigation, and explanatory text below the unchanged valuation form. Original source paths and photograph associations retained.",
+        "originalSha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
       },
       "priorApprovedExceptions": [
         {
@@ -1592,6 +1599,13 @@
           "kind": "owner-selected-licensed-photographs",
           "reason": "Explicit owner request 3 December 2026: Display truthful stock photograph captions for the newly approved editorial image overlays and guide thumbnails, retaining purchase-card markup and previous audited content/link repairs.",
           "originalSha256": "35868aaa3b3a4d7fc96514355070f61983fa0ea80d79b51792bbecd05509c801"
+        }
+      ],
+      "previousApprovedExceptions": [
+        {
+          "kind": "owner-approved-phase-one-seo",
+          "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
+          "sha256": "063c54846654dae18fa79eb117f1958a516715f8b3b35794b105006c28c4a6de"
         }
       ]
     },
@@ -1631,7 +1645,13 @@
     {
       "path": "src/components/bike-buyer/staged-page.module.css",
       "normalization": "lf",
-      "sha256": "64f495484fd273389207ba408d4b6d1677e75c15e3d1102d322bd9851b3275f6"
+      "sha256": "64f495484fd273389207ba408d4b6d1677e75c15e3d1102d322bd9851b3275f6",
+      "approvedException": {
+        "sha256": "aa511753398ccb0042badfe22aa9ae3600abb2682ef09fe8e64ce9e69f06726e",
+        "kind": "owner-approved-phase-two-implementation",
+        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Style the new collection-location line with existing spacing and subdued colour; Phase 1 fonts and design tokens remain unchanged.",
+        "originalSha256": "64f495484fd273389207ba408d4b6d1677e75c15e3d1102d322bd9851b3275f6"
+      }
     },
     {
       "path": "src/components/valuation/PhotoUploader.tsx",
@@ -1703,11 +1723,19 @@
       "normalization": "lf",
       "sha256": "0b54a42c42b307e92f1055e2d8e61177bd2d2d1f6757dc6dc502ec16f15924fd",
       "approvedException": {
-        "sha256": "f21e92891cf8b369d03bdbfdd167af9c12d2e21421d1e2dffcfd097d579b14b4",
-        "reason": "Explicit owner request on 3 December 2026 to address all audit findings; make verified company information discoverable from the shared footer.",
-        "date": "2026-12-03",
-        "originalSourcePreserved": "Original sha256 above and original source archive 701d1b4 remain unchanged."
-      }
+        "sha256": "833d27c9065f86989edb117f448255c52bb457ca45d4262f4c8f58490cc31d01",
+        "kind": "owner-approved-phase-two-implementation",
+        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Replace database-style footer archive wording with Motorcycles we have bought, retaining its existing URL and navigation binding.",
+        "originalSha256": "0b54a42c42b307e92f1055e2d8e61177bd2d2d1f6757dc6dc502ec16f15924fd"
+      },
+      "previousApprovedExceptions": [
+        {
+          "sha256": "f21e92891cf8b369d03bdbfdd167af9c12d2e21421d1e2dffcfd097d579b14b4",
+          "reason": "Explicit owner request on 3 December 2026 to address all audit findings; make verified company information discoverable from the shared footer.",
+          "date": "2026-12-03",
+          "originalSourcePreserved": "Original sha256 above and original source archive 701d1b4 remain unchanged."
+        }
+      ]
     },
     {
       "path": "src/content/bike-buyer-preservation.ts",
@@ -1724,19 +1752,28 @@
       "normalization": "lf",
       "sha256": "04526696e81cae77fb9a7a9de3a28ba3f90b7f3eda30cf990e3d6ddc4ef512b8",
       "approvedException": {
-        "kind": "owner-approved-phase-one-seo",
-        "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
-        "sha256": "aa8d749083594faa60a0068c077763ed308a1a1152fd55f0e7db98eb99e66a33"
-      }
+        "sha256": "c325b8ee4a658db54f5d6d9cee466cfc571e4a0972159c3e20652a0c9a44e789",
+        "kind": "owner-approved-phase-two-implementation",
+        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Add only verified exact historical aliases and four model spelling pairs while retaining every Phase 1 redirect and API, signed-request and image boundaries; unresolved scooter alias remains pending.",
+        "originalSha256": "04526696e81cae77fb9a7a9de3a28ba3f90b7f3eda30cf990e3d6ddc4ef512b8"
+      },
+      "previousApprovedExceptions": [
+        {
+          "kind": "owner-approved-phase-one-seo",
+          "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
+          "sha256": "aa8d749083594faa60a0068c077763ed308a1a1152fd55f0e7db98eb99e66a33"
+        }
+      ]
     },
     {
       "path": "src/content/bike-buyer-staging.ts",
       "normalization": "lf",
       "sha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e",
       "approvedException": {
-        "kind": "owner-approved-phase-one-seo",
-        "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
-        "sha256": "3c52311eee8147dd81f675395b576fe6c6dbd165e9c28aad4c003719e63ac001"
+        "sha256": "7915b600bf7f9ddb4d75ac2c3121185dcf955fa3fbcdbfd368ec593038be1e60",
+        "kind": "owner-approved-phase-two-implementation",
+        "reason": "Explicit owner request 4 December 2026, Phase 2 Implementation Approval: Apply the approved guarded Phase 2 factual content overlay after Phase 1 and before existing editorial media; original snapshots are immutable.",
+        "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
       },
       "previousApprovedExceptions": [
         {
@@ -1749,6 +1786,11 @@
           "kind": "owner-selected-licensed-photographs",
           "reason": "Explicit owner request 3 December 2026: Apply the approved licensed stock photograph presentation overlays after existing reviewed content/legal overlays, preserving all frozen original source JSON and purchase records.",
           "originalSha256": "709cc2aedb882772813a521fd8d31c81de32d175bb6a8b47a95efa435811c33e"
+        },
+        {
+          "kind": "owner-approved-phase-one-seo",
+          "reason": "Explicit owner request, 4 December 2026: Phase 1 technical SEO, corrected effective metadata and headings, preserved legacy taxonomy policy and model memberships, responsive image sizing and metric-adjusted font fallback. Original source hash and earlier approved revisions remain recorded.",
+          "sha256": "3c52311eee8147dd81f675395b576fe6c6dbd165e9c28aad4c003719e63ac001"
         }
       ],
       "approvedExceptionHistory": [

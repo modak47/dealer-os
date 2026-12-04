@@ -59,7 +59,7 @@ function Module({module,page,c}:{module:PreviewModule;page:PreviewSnapshot;c:Hom
     const allowed=new Set(strings(f.recordIds));const records=selectArchiveRecords(archiveRecords.filter(r=>allowed.has(r.id)),{brandId:c.brandId,count:3});
     const cards=c.brandId==='bike-buyer-uk'?mixHomepagePurchaseCards(homepagePurchaseCards(c.contentPages??stagedPages,media,records)).flatMap((record):PurchaseSlide[]=>{
       const href=hrefFor(record.pageId,c);if(!href)return [];
-      const {id,title,image,locationLabel,makeLabel,locationPageLabel}=record;const card={id,title,image,locationLabel,makeLabel,locationPageLabel};
+      const {id,title,image,locationLabel,collectionLabel,makeLabel,locationPageLabel}=record;const card={id,title,image,locationLabel,collectionLabel,makeLabel,locationPageLabel};
       return [{...card,href,makeHref:record.makePageId?hrefFor(record.makePageId,c)??null:null,locationHref:record.locationPageId?hrefFor(record.locationPageId,c)??null:null}];
     }):[];
     return cards.length?<section className={`${s.section} ${s.purchases}`}><div className={s.sectionHeading}><div><h2>{heading}</h2><p>{body}</p></div><PageLink c={c} id={text(f.pageId)} className={s.underlined}>{text(f.linkLabel)} <Arrow/></PageLink></div><PurchaseCarousel cards={cards} purchaseLabel={text(f.purchaseLinkLabel)} manufacturerLabel={text(f.manufacturerLinkLabel)} locationLabel={text(f.locationLinkLabel)}/><div className={s.inlineCta}><div><h3>{text(f.ctaHeading)}</h3><p>{text(f.ctaBody)}</p></div><a href="#valuation" className={`${s.button} bbuk-primary`}>{text(f.ctaLinkLabel)} <Arrow/></a></div></section>:null;

@@ -93,9 +93,17 @@ test('the real adapter has75 distinct images,37 unique guide photos and the orig
   const cards=guides.slice(start,start+12);assert.equal(new Set(cards.map(page=>image(page).src)).size,cards.length);
   assert.ok(cards.every(page=>image(page).sourcePageId),'every blog card has an actual purchase source');
  }
+ const correctedScooters=new Set([
+  '/bike/bmw-c400gt-motorcycle-purchased-in-farnham-surrey/',
+  '/bike/peugeot-tweet-125-motorcycle-purchased-in-totton-hampshire/',
+ ]);
  for(const page of raw.filter(page=>page.type==='purchase')){
-  const effective=byPath.get(page.path);assert.ok(effective,page.path);assert.deepEqual(image(effective),image(page),page.path);
-  for(const field of ['path','type','h1','title'])assert.equal(effective[field],page[field],page.path+' '+field);
+  const effective=byPath.get(page.path);assert.ok(effective,page.path);
+  const scooterCopy=value=>correctedScooters.has(page.path)?value.replace(/motorcycle/gi,word=>word==='Motorcycle'?'Scooter':'scooter'):value;
+  const originalImage=image(page);
+  assert.deepEqual(image(effective),{...originalImage,alt:scooterCopy(originalImage.alt)},page.path+' original photo and corrected classification');
+  for(const field of ['path','type'])assert.equal(effective[field],page[field],page.path+' '+field);
+  for(const field of ['h1','title'])assert.equal(effective[field],scooterCopy(page[field]),page.path+' '+field);
  }
  const effectiveHome=byPath.get('/');
  assert.deepEqual(effectiveHome.modules.find(section=>section.type==='bb-process'),home.modules.find(section=>section.type==='bb-process'));

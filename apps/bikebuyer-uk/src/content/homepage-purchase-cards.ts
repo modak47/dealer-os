@@ -4,11 +4,12 @@ import {sourceRelations} from './bike-buyer-source-archive.ts';
 import {canonicalInternalPath} from './brand-links.ts';
 import {preservedArticleBlocks} from './bike-buyer-preservation.ts';
 import {articleLinkMatches} from './bike-buyer-article-links.ts';
+import {purchaseDisplay} from './bike-buyer-purchase-display.ts';
 
 export type HomepagePurchaseImage={src:string;width:number;height:number;alt:string};
 export type HomepagePurchaseMedia={id:string;path:string;width:number;height:number};
 export type HomepagePurchaseCard={
- id:string;pageId:string;title:string;image:HomepagePurchaseImage;locationLabel:string;
+ id:string;pageId:string;title:string;image:HomepagePurchaseImage;locationLabel:string;collectionLabel?:string;
  makePageId:string|null;makeLabel:string|null;
  locationPageId:string|null;locationPageLabel:string|null;
 };
@@ -49,7 +50,7 @@ export function homepagePurchaseCards(pages:readonly PreviewSnapshot[],media:rea
   const locations=linked.flatMap(target=>{const label=placeLabel(target);return label&&places.some(place=>key(place)===key(label))?[{page:target,label}]:[];}).sort((a,b)=>((key(a.label)===key(town)?0:2)+Number(a.page.sourceArchive===true))-((key(b.label)===key(town)?0:2)+Number(b.page.sourceArchive===true)));
   const make= makes[0],location=locations[0];
   const sourceMake=make?.label??linked.flatMap(target=>{const label=target.path.startsWith('/bike-model/')?target.h1.match(/^(.+) models we have purchased$/)?.[1]:undefined;return label&&key(title).startsWith(key(label)+' ')?[label]:[];}).sort((a,b)=>b.length-a.length)[0]??null;
-  let card:HomepagePurchaseCard={id:page.path,pageId:page.path,title,image,locationLabel:town,makePageId:make?.page.path??null,makeLabel:sourceMake,locationPageId:location?.page.path??null,locationPageLabel:location?.label??null};
+  let card:HomepagePurchaseCard={id:page.path,pageId:page.path,title,image,locationLabel:town,collectionLabel:purchaseDisplay(page).location??town,makePageId:make?.page.path??null,makeLabel:sourceMake,locationPageId:location?.page.path??null,locationPageLabel:location?.label??null};
   const previous=featured.find(record=>record.pageId===page.path);
   if(previous&&key(previous.title)===key(title)&&key(previous.locationLabel)===key(town)){
    const asset=media.find(item=>item.id===previous.image),featuredImage=asset?imageFor({src:asset.path,width:asset.width,height:asset.height},`${previous.title} photographed for the ${previous.locationLabel} purchase page`):null;

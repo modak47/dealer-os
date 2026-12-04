@@ -22,12 +22,14 @@ test('304 saved taxonomy routes retain noindex-follow while commercial landings 
  for(const path of SOURCE_TAXONOMY_PATHS)assert.equal(taxonomySeoPolicy(path).follow,true,path);
 });
 
-test('only the13 reviewed spelling pairs redirect, with matching model labels and preserved memberships',()=>{
- assert.equal(MODEL_ARCHIVE_ALIASES.length,13);assert.equal(new Set(MODEL_ARCHIVE_ALIASES.map(alias=>alias.from)).size,13);
+test('only the17 reviewed spelling pairs redirect, with verified equivalent scopes and preserved memberships',()=>{
+ assert.equal(MODEL_ARCHIVE_ALIASES.length,17);assert.equal(new Set(MODEL_ARCHIVE_ALIASES.map(alias=>alias.from)).size,17);
+ const correctedSpellings=new Set(['/bike-model/fat-sabbeth-125/','/bike-model/mastif-125/','/bike-model/gt-continetal-535/','/bike-model/guerella-450/']);
  for(const {from,to}of MODEL_ARCHIVE_ALIASES){
   const source=byPath.get(from),target=byPath.get(to);assert.ok(source?.sourceArchive&&target?.sourceArchive);
   assert.match(from,/^\/bike-model\//);assert.match(to,/^\/bike-model\//);
-  assert.equal(normalized(source.h1),normalized(target.h1),from);
+  if(!correctedSpellings.has(from))assert.equal(normalized(source.h1),normalized(target.h1),from);
+  else{assert.equal(members(source).length,1);assert.deepEqual(members(source),members(target));assert.ok(normalized(byPath.get(members(source)[0]).h1).includes(normalized(target.h1.replace(/ models we have purchased$/i,''))),from+' corrected name is supported by the retained purchase');}
   if(from!=='/bike-model/yzf-r6-2/')assert.deepEqual(members(source),members(target),from+' independent original membership evidence');
   assert.ok(members(source).length>0);assert.equal(canonicalModelArchivePath(from),to);assert.equal(canonicalModelArchivePath(to),to);
   assert.equal(bikeBuyerSourceRedirect(from),to);assert.equal(bikeBuyerSourceRedirect(from.slice(0,-1)),to);

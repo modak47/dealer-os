@@ -95,9 +95,8 @@ export function PurchaseCarousel({cards, purchaseLabel, manufacturerLabel, locat
       {visible.map(({card, position}) => <article className={`${s.purchase} ${styles.card}`} key={card.id} aria-roledescription="slide" aria-label={`${position} of ${cards.length}: ${card.title}`}>
         <a href={card.href}><Image src={card.image.src} width={card.image.width} height={card.image.height} alt={`${card.title} photographed for the ${card.locationLabel} purchase page`} sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 1440px) 30vw, 420px"/></a>
         <div className={`${s.purchaseBody} ${styles.body}`}>
-          <p className={s.eyebrow}>PURCHASE ARCHIVE</p>
           <h3><a href={card.href}>{card.title}</a></h3>
-          <p>Purchased in {card.locationLabel}</p>
+          <p>Collected in {card.collectionLabel??card.locationLabel}</p>
           <a href={card.href} className={s.underlined}>{purchaseLabel} <Arrow/></a>
           <div className={`${s.purchaseLinks} ${styles.related}`}>
             {card.makeHref && card.makeLabel && <a href={card.makeHref}>{manufacturerLabel.replace('{make}', card.makeLabel)} <Arrow/></a>}

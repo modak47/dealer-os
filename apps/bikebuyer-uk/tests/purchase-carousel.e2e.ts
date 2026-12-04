@@ -14,7 +14,7 @@ const sourceMakeLabels=[...new Set(snapshots.flatMap(item=>{
 const purchaseFacts=new Map(snapshots.filter(item=>item.type==='purchase').map(item=>{
   const fact=item.h1.match(/^(.+?) (?:motorcycle|scooter) purchased in (.+)$/i)!;
   const make=sourceMakeLabels.find(label=>fact[1].toLowerCase().startsWith(label.toLowerCase()+' '))??null;
-  return [item.path,{title:fact[1],town:fact[2].split(',')[0].trim(),make}];
+  return [item.path,{title:fact[1],town:fact[2].split(',')[0].trim(),collection:fact[2].split(',').map(part=>part.trim()).filter(Boolean).join(', '),make}];
 }));
 const originalProcessPaths=new Set([
   '/bike/bmw-r1200gs-motorcycle-purchased-in-brighton-sussex/',
@@ -54,7 +54,8 @@ async function visibleFacts(page:Page){
     expect(title).toBe(source!.title);
     await expect(article.locator(':scope>a')).toHaveAttribute('href',path);
     await expect(article.getByRole('link',{name:'View purchase',exact:false})).toHaveAttribute('href',path);
-    await expect(article.getByText(`Purchased in ${source!.town}`,{exact:true})).toBeVisible();
+    await expect(article.getByText(`Collected in ${source!.collection}`,{exact:true})).toBeVisible();
+    await expect(article.getByText('PURCHASE ARCHIVE',{exact:true})).toHaveCount(0);
     await expect(article.locator('img')).toHaveAttribute('alt',`${title} photographed for the ${source!.town} purchase page`);
     const make=source!.make;
     for(const link of await article.locator('a').all()){
