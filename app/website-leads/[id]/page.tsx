@@ -10,6 +10,7 @@ import { directionsUrl, formatDriveMinutes, formatMiles, googleMapsUrl, leadLoca
 import { combineLeadImages, customerName, formatAskingPrice, formatGbp, formatLeadDate, formatMileage, safeNumber, statusBadgeClass, statusLabel } from "@/lib/website-leads";
 import { WEBSITE_LEAD_STATUSES, type WebsiteLead } from "@/types/website-lead";
 import type { LeadReferral } from "@/types/referral";
+import customerStyles from "./customer-panel.module.css";
 
 const valuationFields = ["valuation_status", "retail_estimate", "suggested_offer", "estimated_margin", "similar_bikes", "auto_trader_search", "valuation_notes", "Motorway output", "internal_notes", "status", "assigned_to"] as const;
 const viewedLeadIdsKey = "dealer-os.website-leads.viewed-ids";
@@ -219,7 +220,7 @@ export default function WebsiteLeadDetailPage() {
       <section className="website-detail-card lead-tab-card">
         <nav className="website-detail-tabs" aria-label="Lead detail sections">{detailTabs.map(([tab, label]) => <button className={activeDetailTab === tab ? "active" : ""} onClick={() => setActiveDetailTab(tab)} type="button" key={tab}>{label}</button>)}</nav>
         {activeDetailTab === "bike" && <InfoCard title="Bike Details" rows={[["Registration", lead.reg], ["Make", lead.make], ["Model", lead.model], ["Year", lead.year], ["Engine", lead.engine], ["Colour", lead.colour], ["Mileage", formatMileage(lead.mileage)], ["Owners", lead.owners], ["Spare keys", lead.spare_keys], ["Condition", lead.bike_condition], ["Damage", lead.damage], ["History", lead.history], ["Service history", lead.service], ["MOT", lead.mot], ["Extras", lead.extras], ["Seller asking price", formatAskingPrice(lead.price)]]} embedded />}
-        {activeDetailTab === "customer" && <section className="lead-tab-panel"><h2>Customer Details</h2><dl><Row label="First name" value={lead.fname} /><Row label="Last name" value={lead.lname} /><Row label="Full name" value={customerName(lead)} /><Row label="Email" value={lead.email} /><Row label="Phone" value={lead.phone} /><Row label="Postcode" value={lead.postcode} /><Row label="Source website" value={lead.website} /><Row label="Date received" value={formatLeadDate(lead.received_at || lead.date || lead.created_at)} /></dl><div className="website-actions">{lead.phone && <a href={`tel:${lead.phone}`}>Call Customer</a>}{lead.email && <a href={`mailto:${lead.email}`}>Email Customer</a>}<button onClick={() => copyText(lead.phone)}>Copy Phone Number</button><button onClick={() => copyText(lead.email)}>Copy Email</button><button onClick={() => copyText(lead.postcode)}>Copy Postcode</button></div></section>}
+        {activeDetailTab === "customer" && <CustomerPanel lead={lead} />}
         {activeDetailTab === "valuation" && <section className="lead-tab-panel valuation-card"><h2>Valuation</h2><div className="valuation-grid"><label><span>Valuation status</span><input value={form.valuation_status} onChange={event => updateField("valuation_status", event.target.value)} /></label><label><span>Retail estimate</span><input inputMode="decimal" value={form.retail_estimate} onChange={event => updateField("retail_estimate", event.target.value)} /></label><label><span>Suggested offer</span><input inputMode="decimal" value={form.suggested_offer} onChange={event => updateField("suggested_offer", event.target.value)} /></label><label><span>Estimated margin</span><input inputMode="decimal" value={form.estimated_margin} onChange={event => updateField("estimated_margin", event.target.value)} /></label><label><span>Lead status</span><select value={form.status} onChange={event => updateField("status", event.target.value)}>{WEBSITE_LEAD_STATUSES.map(status => <option value={status} key={status}>{statusLabel(status)}</option>)}</select></label><label><span>Assigned to</span><input value={form.assigned_to} onChange={event => updateField("assigned_to", event.target.value)} /></label><label className="full"><span>Similar bikes</span><textarea value={form.similar_bikes} onChange={event => updateField("similar_bikes", event.target.value)} /></label><label className="full"><span>AutoTrader search URL</span><input value={form.auto_trader_search} onChange={event => updateField("auto_trader_search", event.target.value)} /></label><label className="full"><span>Valuation notes</span><textarea value={form.valuation_notes} onChange={event => updateField("valuation_notes", event.target.value)} /></label><label className="full"><span>Motorway output</span><textarea value={form["Motorway output"]} onChange={event => updateField("Motorway output", event.target.value)} /></label><label className="full"><span>Internal notes</span><textarea value={form.internal_notes} onChange={event => updateField("internal_notes", event.target.value)} /></label></div><div className="website-actions valuation-actions">{isUrl(form.auto_trader_search) && <a href={form.auto_trader_search} target="_blank">Open AutoTrader Search</a>}<button disabled={saving} onClick={() => saveChanges()}>{saving ? "Saving..." : "Save Changes"}</button></div></section>}
         {activeDetailTab === "vehicle" && <VehicleCheckPanel lead={lead} vehicleCheck={vehicleCheck} />}
         {activeDetailTab === "status" && <section className="lead-tab-panel status-actions"><h2>Status Actions</h2><div className="website-actions">{[["reviewing", "Mark Reviewing"], ["contacted", "Mark Contacted"], ["offer_made", "Mark Offer Made"], ["accepted", "Mark Accepted"], ["declined", "Mark Declined"], ["purchased", "Mark Purchased"], ["closed", "Close Lead"]].map(([status, label]) => <button disabled={saving} onClick={() => statusAction(status)} key={status}>{label}</button>)}<button disabled={saving || lead.status === "internal_buying"} onClick={() => void keepForYesMoto()}>{lead.status === "internal_buying" ? "Kept for YesMoto" : "Keep for YesMoto"}</button></div><dl><Row label="Contacted" value={formatLeadDate(lead.contacted_at)} /><Row label="Offer made" value={formatLeadDate(lead.offer_made_at)} /><Row label="Purchased" value={formatLeadDate(lead.purchased_at)} /><Row label="Retail Check" value={lead.retail_check_id} /><Row label="Valuation started" value={formatLeadDate(lead.valuation_started_at)} /><Row label="Valuation completed" value={formatLeadDate(lead.valuation_completed_at)} /><Row label="Valuation error" value={lead.valuation_error} /><Row label="Market Retail" value={formatGbp(lead.retail_estimate)} /><Row label="Suggested Offer" value={formatGbp(lead.suggested_offer)} /><Row label="Estimated Margin" value={formatGbp(lead.estimated_margin)} /></dl></section>}
@@ -254,6 +255,30 @@ function InfoCard({ title, rows, embedded = false }: { title: string; rows: [str
 
 function Row({ label, value }: { label: string; value: React.ReactNode }) {
   return <div><dt>{label}</dt><dd>{value === null || value === undefined || value === "" ? "Not recorded" : value}</dd></div>;
+}
+
+function CustomerPanel({ lead }: { lead: WebsiteLead }) {
+  return <section className="lead-tab-panel">
+    <h2>Customer Details</h2>
+    <dl><Row label="First name" value={lead.fname} /><Row label="Last name" value={lead.lname} /><Row label="Full name" value={customerName(lead)} /><Row label="Email" value={lead.email} /><Row label="Phone" value={lead.phone} /><Row label="Postcode" value={lead.postcode} /><Row label="Source website" value={lead.website} /><Row label="Date received" value={formatLeadDate(lead.received_at || lead.date || lead.created_at)} /></dl>
+    <div className="website-actions">{lead.phone && <a href={`tel:${lead.phone}`}>Call Customer</a>}{lead.email && <a href={`mailto:${lead.email}`}>Email Customer</a>}<button onClick={() => copyText(lead.phone)}>Copy Phone Number</button><button onClick={() => copyText(lead.email)}>Copy Email</button><button onClick={() => copyText(lead.postcode)}>Copy Postcode</button></div>
+    <section className={customerStyles.submission} aria-labelledby="customer-supplied-information">
+      <h3 id="customer-supplied-information">Customer-supplied information</h3>
+      <dl>
+        <Row label="Registered keeper" value={lead.owner} />
+        <Row label="Seller asking price" value={formatAskingPrice(lead.price)} />
+        <Row label="Spare keys" value={lead.spare_keys} />
+        <Row label="Finance details" value={lead.finance_information} />
+        <Row label="Customer message" value={lead.customer_message} />
+        <Row label="Terms accepted" value={consentLabel(lead.consent_terms)} />
+        <Row label="Marketing consent" value={consentLabel(lead.consent_marketing)} />
+      </dl>
+    </section>
+  </section>;
+}
+
+function consentLabel(value: boolean | null | undefined) {
+  return value === true ? "Yes" : value === false ? "No" : "Unknown";
 }
 
 function VehicleCheckPanel({ lead, vehicleCheck }: { lead: WebsiteLead; vehicleCheck: ReturnType<typeof websiteLeadVehicleCheck> }) {
