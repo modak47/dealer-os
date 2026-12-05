@@ -2,7 +2,8 @@
 import { LeadDetailActions } from "../detail-actions";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { ZoomablePhoto } from "@/components/zoomable-photo";
 import { useParams, useSearchParams } from "next/navigation";
 import { normaliseVehicleCheck } from "@/lib/autotrader-vehicle-check";
 import { directionsUrl, formatDriveMinutes, formatMiles, googleMapsUrl, leadLocationStatus, leadLocationTitle, staticMapUrl } from "@/lib/location-ui";
@@ -40,6 +41,7 @@ export default function WebsiteLeadDetailPage() {
   const [selectedImage, setSelectedImage] = useState(0);
   const [showMap, setShowMap] = useState(false);
   const [lightboxOpen, setLightboxOpen] = useState(false);
+  const lightbox = useRef<HTMLDivElement>(null);
   const [referrals, setReferrals] = useState<LeadReferral[]>([]);
   const [activeDetailTab, setActiveDetailTab] = useState<DetailTab>("bike");
 
@@ -74,13 +76,23 @@ export default function WebsiteLeadDetailPage() {
 
   useEffect(() => {
     if (!lightboxOpen) return;
+    const opener = document.activeElement as HTMLElement | null;
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    lightbox.current?.querySelector<HTMLButtonElement>(".close")?.focus();
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") setLightboxOpen(false);
+      if (event.key === "Tab") {
+        const buttons = Array.from(lightbox.current?.querySelectorAll<HTMLButtonElement>("button:not(:disabled)") ?? []);
+        const first = buttons[0], last = buttons[buttons.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+      }
       if (event.key === "ArrowLeft") setSelectedImage(index => (index - 1 + images.length) % images.length);
       if (event.key === "ArrowRight") setSelectedImage(index => (index + 1) % images.length);
     }
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    return () => { window.removeEventListener("keydown", onKeyDown); document.body.style.overflow = overflow; (opener?.isConnected ? opener : document.querySelector<HTMLElement>(".website-main-image button"))?.focus(); };
   }, [images.length, lightboxOpen]);
 
   function updateField(field: keyof FormState, value: string) {
@@ -200,7 +212,7 @@ export default function WebsiteLeadDetailPage() {
     {error && <div className="website-state error compact">{error}</div>}{success && <div className="website-state success compact">{success}</div>}
     <section className="website-detail-grid">
       <div className="website-gallery">
-        <button className="website-main-image" onClick={() => mainImage && setLightboxOpen(true)}>{mainImage ? <img src={mainImage} alt="Selected lead motorcycle" onError={event => { event.currentTarget.style.display = "none"; }} /> : <span>No images available</span>}</button>
+        {mainImage ? <ZoomablePhoto key={mainImage} src={mainImage} alt="Selected lead motorcycle" className="website-main-image" onOpen={() => setLightboxOpen(true)} /> : <div className="website-main-image"><span>No images available</span></div>}
         <div className="website-image-count">{images.length ? `${selectedImage + 1} of ${images.length}` : "0 photos"}</div>
         <div className="website-thumbs">{images.map((image, index) => <button className={index === selectedImage ? "active" : ""} onClick={() => setSelectedImage(index)} key={image}><img src={image} alt={`Thumbnail ${index + 1}`} onError={event => { event.currentTarget.style.opacity = ".25"; }} /></button>)}</div>
       </div>
@@ -216,7 +228,7 @@ export default function WebsiteLeadDetailPage() {
       <section className="website-detail-card location-card"><h2>Location</h2><div className="website-map-preview">{showMap && mapUrl ? <iframe title="Customer location map" src={mapUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" /> : mapUrl ? <div className="website-map-prompt"><p>Open the map to see this lead’s location.</p><div className="website-actions"><button type="button" onClick={() => setShowMap(true)}>Show location map</button></div></div> : <span>{leadLocationStatus(lead)}</span>}</div><dl><Row label="Customer town" value={lead.location_town} /><Row label="Location" value={leadLocationTitle(lead)} /><Row label="Postcode" value={lead.normalised_postcode || lead.postcode} /><Row label="Approximate distance" value={lead.latitude != null ? `${formatMiles(lead.distance_from_yesmoto_miles)} from YesMoto` : "Not available"} /><Row label="Driving distance" value={formatMiles(lead.driving_distance_miles)} /><Row label="Estimated drive" value={formatDriveMinutes(lead.estimated_drive_minutes)} /><Row label="Lookup status" value={leadLocationStatus(lead)} /><Row label="Last lookup" value={formatLeadDate(lead.location_checked_at)} /></dl><div className="website-actions"><a href={googleMapsUrl(lead)} target="_blank" rel="noreferrer">View Location</a><a href={directionsUrl("YesMoto", lead)} target="_blank" rel="noreferrer">Get Directions</a><button disabled={locating} onClick={() => void refreshLocation()}>{locating ? "Resolving..." : "Refresh Location"}</button></div></section>
     </section>
     <LeadDetailActions lead={lead} onUpdated={setLead} />
-    {lightboxOpen && <div className="website-lightbox"><button className="close" onClick={() => setLightboxOpen(false)}>Close</button><button className="previous" onClick={() => setSelectedImage((selectedImage - 1 + images.length) % images.length)}>Previous</button>{mainImage && <img src={mainImage} alt="Full screen lead motorcycle" />}<button className="next" onClick={() => setSelectedImage((selectedImage + 1) % images.length)}>Next</button><span>{selectedImage + 1} of {images.length}</span></div>}
+    {lightboxOpen && <div ref={lightbox} className="website-lightbox" role="dialog" aria-modal="true" aria-label="Lead photo gallery"><button className="close" onClick={() => setLightboxOpen(false)}>Close</button><button className="previous" onClick={() => setSelectedImage((selectedImage - 1 + images.length) % images.length)}>Previous</button>{mainImage && <ZoomablePhoto key={mainImage} src={mainImage} alt="Full screen lead motorcycle" className="website-zoomed-photo" />}<button className="next" onClick={() => setSelectedImage((selectedImage + 1) % images.length)}>Next</button><span>{selectedImage + 1} of {images.length}</span></div>}
   </main>;
 }
 
