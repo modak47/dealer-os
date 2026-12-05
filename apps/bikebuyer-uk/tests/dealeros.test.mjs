@@ -13,7 +13,7 @@ test('mapping preserves zero mileage, normalizes UK details, omits blanks and ne
  assert.equal(p.mileage,0);assert.equal(p.owners,0);assert.equal(p.reg,'AB12 CDE');assert.equal(p.price,'3500.25');assert.equal(p.consent_marketing,false);assert.ok(!('damage' in p));assert.deepEqual(p.images,[]);const blank=validateAnswers({...answers,owners:'  ',price:'  '});assert.ok(!('owners' in blank));assert.ok(!('price' in blank));
 });
 test('required answers, actual consent, UK postcode, unknown admin fields and price units are validated',()=>{
- for(const change of [{mileage:''},{consent_terms:'true'},{consent_terms:false},{year:'1800'},{postcode:'12345'},{source:'other'},{price:'£3,500'},{mileage:-1},{consent_marketing:'true'}])assert.throws(()=>validateAnswers({...answers,...change}),LeadValidationError);
+ for(const change of [{mileage:''},{consent_terms:'true'},{consent_terms:false},{year:'1800'},{postcode:'12345'},{source:'other'},{price:'3,50'},{price:'3500.123'},{mileage:-1},{consent_marketing:'true'}])assert.throws(()=>validateAnswers({...answers,...change}),LeadValidationError);
 });
 test('strict acknowledgement distinguishes delivered, duplicate, dry-run and malformed success',async()=>{
  for(const [status,duplicate] of [[201,false],[200,true]]){

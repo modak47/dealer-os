@@ -1682,9 +1682,14 @@
       "normalization": "lf",
       "sha256": "e96a42051d1b4b25614c52f4ae81483aef9e3b9ed3dbf9b2e1a413c0f3c87a90",
       "approvedException": {
-        "sha256": "02418dc3e2b2e151c225c176b04a6a849f9887a8f10b1e96a1cf6573fb17ae97",
-        "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
-        "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+        "sha256": "d9a8ed1a4b88a4b2d6267be351ff7a8533b2532280d56e711c2b9cc355822c60",
+        "reason": "Explicit owner request on 5 December 2026: preserve the four-step journey while adding optional asking price/unsure choice, one general notes box and conditional finance details; recover saved receipts and require a fresh opt-in for editable marketing drafts. Original source SHA256 remains pinned.",
+        "authorization": "User approved these conversion-focused fixes, preserving historical enquiries/photos, frozen retries and completed SEO; no live-domain or indexing activation.",
+        "previousApproval": {
+          "sha256": "02418dc3e2b2e151c225c176b04a6a849f9887a8f10b1e96a1cf6573fb17ae97",
+          "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
+          "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+        }
       }
     },
     {
@@ -1695,16 +1700,26 @@
     {
       "path": "src/components/valuation/useValuationDraft.ts",
       "normalization": "lf",
-      "sha256": "06023f0abd2dec6f4171e44cfd06360507a04b424eea991a6df96ecbb419a237"
+      "sha256": "06023f0abd2dec6f4171e44cfd06360507a04b424eea991a6df96ecbb419a237",
+      "approvedException": {
+        "sha256": "8b0fa82ac0ea71df32ad1ea3523efd15ec360040874deb2eaddc6b871b655e86",
+        "reason": "Explicit owner request on 5 December 2026: preserve the four-step journey while adding optional asking price/unsure choice, one general notes box and conditional finance details; recover saved receipts and require a fresh opt-in for editable marketing drafts. Original source SHA256 remains pinned.",
+        "authorization": "User approved these conversion-focused fixes, preserving historical enquiries/photos, frozen retries and completed SEO; no live-domain or indexing activation."
+      }
     },
     {
       "path": "src/components/valuation/valuation.module.css",
       "normalization": "lf",
       "sha256": "6817398bd863241650d1fa1d5c02a7a0fa5f729bd1554e8653cc788069ef0981",
       "approvedException": {
-        "sha256": "1df8ea9bd549dbef2ebdcb4dbd0096e64645bead0266b81a4719853c5c3bf0dd",
-        "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
-        "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+        "sha256": "1af3dcfd37f03d16f77affdeb293119a9d170a70c49358719861993c70f73f36",
+        "reason": "Explicit owner request on 5 December 2026: preserve the four-step journey while adding optional asking price/unsure choice, one general notes box and conditional finance details; recover saved receipts and require a fresh opt-in for editable marketing drafts. Original source SHA256 remains pinned.",
+        "authorization": "User approved these conversion-focused fixes, preserving historical enquiries/photos, frozen retries and completed SEO; no live-domain or indexing activation.",
+        "previousApproval": {
+          "sha256": "1df8ea9bd549dbef2ebdcb4dbd0096e64645bead0266b81a4719853c5c3bf0dd",
+          "reason": "Explicit owner request on 3 December 2026: dependent native make/model dropdowns from the supplied TSV in both entry points, scoped legacy/VRM review, full model label and customer-facing technical failure contacts while preserving frozen retries, answers and photographs. Original source SHA256 remains pinned.",
+          "authorization": "User requested matching make/model dropdowns and inline WhatsApp/call/email help for technical failures; external alerts remain off."
+        }
       }
     },
     {
@@ -1877,7 +1892,12 @@
     {
       "path": "src/content/valuation-submission.ts",
       "normalization": "lf",
-      "sha256": "0465b412a68934882d2468e04b610fb762c4f592ad27817970529f1c3f5b2a91"
+      "sha256": "0465b412a68934882d2468e04b610fb762c4f592ad27817970529f1c3f5b2a91",
+      "approvedException": {
+        "sha256": "13c01a00f3e8f51eec809315b1c3300af4dea0453a1bda8eb8f422c0c0dc528e",
+        "reason": "Explicit owner request on 5 December 2026: map the existing key-count answer into dedicated spare_keys and normalize newly entered asking prices only when freezing a NEW enquiry. Existing frozen requests and source hashes remain unchanged.",
+        "authorization": "Approved customer-friendly valuation form omissions and dedicated field mapping; preserve all historical enquiries, immutable retries and photos."
+      }
     },
     {
       "path": "src/content/verified-database-url.ts",

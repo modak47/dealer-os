@@ -2,8 +2,8 @@
 import {useCallback,useEffect,useRef,useState} from 'react';
 import {draftRetryDelay,DRAFT_AUTO_SAVE_ATTEMPTS} from '@/content/valuation-save-retry';
 import {hasValuationToResume,valuationStartKey} from '@/content/valuation-entry';
-import type {PhotoReference} from '@/integrations/dealeros/photos';
-export type DraftPayload={answers:Record<string,string|boolean>;photos:PhotoReference[];photoToken:string;step:number;saved:unknown;pendingPhotoCount?:number};
+import {hasFrozenEnquiry,hasUnexpiredValuationReceipt,recoverValuationDraft,type DraftPayload} from '@/content/valuation-recovery';
+export type {DraftPayload} from '@/content/valuation-recovery';
 type Local={id:string;token:string;version:number;expires:number;payload:DraftPayload;dirty:boolean};
 export const draftKey='bbuk-valuation-autosave-v2';
 const days=7*86400000;
@@ -26,16 +26,17 @@ export function useValuationDraft(payload:DraftPayload,restore:(value:DraftPaylo
  useEffect(()=>{
   active.current=true;let cancelled=false;
   void(async()=>{
+   let legacy;try{legacy=JSON.parse(sessionStorage.getItem('bbuk-valuation-draft-v1')??'null');}catch{/* Optional recovery only. */}
    let item:Local|null=null;try{const raw=localStorage.getItem(draftKey);if(raw){const parsed=JSON.parse(raw);if(parsed.expires>Date.now()&&parsed.id&&parsed.token&&parsed.payload)item=parsed;else localStorage.removeItem(draftKey);}}catch{setStorageAvailable(false);}
-   if(!item){let legacy;try{legacy=JSON.parse(sessionStorage.getItem('bbuk-valuation-draft-v1')??'null');}catch{/* Optional migration only. */}
-    const value=legacy?.expires>Date.now()?{answers:legacy.answers??{},photos:legacy.photos??[],photoToken:legacy.photoToken??'',step:legacy.id?3:0,saved:legacy.id?legacy:null}:latest.current;
+   if(!item){
+    const value=legacy?.expires>Date.now()?{answers:legacy.answers??{},photos:legacy.photos??[],photoToken:legacy.photoToken??'',step:hasUnexpiredValuationReceipt(legacy)?3:0,saved:hasUnexpiredValuationReceipt(legacy)?legacy:null}:latest.current;
     item={id:crypto.randomUUID(),token:Array.from(crypto.getRandomValues(new Uint8Array(32)),v=>v.toString(16).padStart(2,'0')).join(''),version:0,expires:Date.now()+days,payload:value,dirty:false};
    }else{
-    setCanContinue(hasValuationToResume(item,null));
-    if(!item.dirty&&item.version>0&&navigator.onLine)try{const r=await fetch(`/api/bike-buyer/drafts/${item.id}`,{headers:{'x-draft-token':item.token},cache:'no-store',signal:AbortSignal.timeout(8000)});if(r.ok){const v=await r.json();item={...item,version:v.version,payload:v.payload,expires:Date.parse(v.expires_at)};}else if(r.status===404){item={...item,id:crypto.randomUUID(),version:0,dirty:true};}}catch{/* Offline copy remains usable. */}
+    if(!item.dirty&&item.version>0&&navigator.onLine&&!hasFrozenEnquiry(item.payload.saved)&&!hasUnexpiredValuationReceipt(legacy))try{const r=await fetch(`/api/bike-buyer/drafts/${item.id}`,{headers:{'x-draft-token':item.token},cache:'no-store',signal:AbortSignal.timeout(8000)});if(r.ok){const v=await r.json();item={...item,version:v.version,payload:v.payload,expires:Date.parse(v.expires_at)};}else if(r.status===404){item={...item,id:crypto.randomUUID(),version:0,dirty:true};}}catch{/* Offline copy remains usable. */}
    }
    try{const start=JSON.parse(sessionStorage.getItem(valuationStartKey)??'null');if(start?.expires>Date.now()&&!hasValuationToResume(item,null)){item={...item,payload:{...item.payload,answers:start.answers??{}},dirty:true};}sessionStorage.removeItem(valuationStartKey);}catch{/* Existing recovery remains authoritative. */}
-   if(cancelled)return;record.current=item;store(item);last.current=JSON.stringify(item.payload);callback.current(item.payload);setStatus(!navigator.onLine?'Offline — saved on this browser; waiting to sync.':item.dirty?'Saved on this browser — waiting to sync.':item.version?'Saved securely':'Automatic saving is ready');setReady(true);
+   const recovered=recoverValuationDraft(item.payload,legacy);if(recovered!==item.payload)item={...item,payload:recovered,dirty:true};
+   if(cancelled)return;record.current=item;store(item);last.current=JSON.stringify(item.payload);callback.current(item.payload);setCanContinue(hasValuationToResume(item,null));setStatus(!navigator.onLine?'Offline — saved on this browser; waiting to sync.':item.dirty?'Saved on this browser — waiting to sync.':item.version?'Saved securely':'Automatic saving is ready');setReady(true);
   })();
   const online=()=>{failures.current=0;nextAttempt.current=0;setStatus(blocked.current?'Failed to save — draft changed in another tab or expired. Local answers are safe; start again to create a separate draft.':record.current?.dirty?'Saving…':record.current?.version?'Saved securely':'Automatic saving is ready');retry.current();},offline=()=>setStatus('Offline — saved on this browser; waiting to sync.');window.addEventListener('online',online);window.addEventListener('offline',offline);
   return()=>{cancelled=true;active.current=false;if(retryTimer.current)clearTimeout(retryTimer.current);window.removeEventListener('online',online);window.removeEventListener('offline',offline);};

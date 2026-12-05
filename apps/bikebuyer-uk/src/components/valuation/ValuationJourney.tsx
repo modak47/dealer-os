@@ -12,15 +12,17 @@ import type {PhotoReference} from '@/integrations/dealeros/photos';
 import {RegistrationPlate} from '../bike-buyer/RegistrationPlate';
 import {applyVehiclePrefill} from '@/content/valuation-prefill';
 import {createFrozenEnquiry} from '@/content/valuation-submission';
+import {unsureAskingPrice} from '@/content/asking-price';
 import type {VehiclePrefill} from '@/integrations/dealeros/vrm-core';
 const storageKey='bbuk-valuation-draft-v1';
 type Answers=Record<string,string|boolean>;
 type Saved={reference?:string;noticeVersion?:string;photos?:PhotoReference[];photoToken?:string;answers:Answers;id?:string;submittedAt?:string;token?:string;state?:string;expires:number};
 const stages=['Your motorcycle','Condition & history','Photos','Your details'];
-const fieldsByStep=[['vehicle_type','mileage_unit','key_count','master_key','keyless','v5c','ownership_since','reg','make','model','year','mileage','engine','colour','owners','spare_keys','owner'],['running','mechanical_faults','cosmetic_damage','warning_lights','accident_history','modifications','original_parts','finance_status','bike_condition','damage','history','service','service_date','service_mileage','mot','mot_advisories','extras','finance_information','price'],[],['contact_preference','availability','fname','lname','email','phone','postcode','customer_message','consent_terms','consent_marketing']];
+const fieldsByStep=[['vehicle_type','mileage_unit','key_count','master_key','keyless','v5c','ownership_since','reg','make','model','year','mileage','engine','colour','owners','spare_keys','owner'],['running','mechanical_faults','cosmetic_damage','warning_lights','accident_history','modifications','original_parts','finance_status','bike_condition','damage','history','service','service_date','service_mileage','mot','mot_advisories','extras','finance_information','price','customer_message'],[],['contact_preference','availability','fname','lname','email','phone','postcode','consent_terms','consent_marketing']];
 export function ValuationJourney({privacyUrl,termsUrl,contactUrl,faqUrl,heading:pageHeading='Tell us about your motorcycle',intro='All brands, ages and conditions. A personal offer, free mainland collection and payment before loading.'}:{privacyUrl:string|null;termsUrl:string|null;contactUrl:string|null;faqUrl?:string|null;heading?:string;intro?:string}){
  const [answers,setAnswers]=useState<Answers>({}),[step,setStep]=useState(0),[errors,setErrors]=useState<Record<string,string>>({}),[notice,setNotice]=useState(''),[busy,setBusy]=useState(false),[saved,setSaved]=useState<Saved|null>(null),[storageAvailable,setStorageAvailable]=useState(true);
  const [technicalTrouble,setTechnicalTrouble]=useState(false),[statusTrouble,setStatusTrouble]=useState(false);
+ const [marketingChosen,setMarketingChosen]=useState(false);
  const [photoBusy,setPhotoBusy]=useState(false),[pendingPhotoCount,setPendingPhotoCount]=useState(0);
  const lookupButton=useRef<HTMLButtonElement>(null);
  const [photos,setPhotos]=useState<PhotoReference[]>([]),[photoToken,setPhotoToken]=useState('');
@@ -32,14 +34,14 @@ export function ValuationJourney({privacyUrl,termsUrl,contactUrl,faqUrl,heading:
  const heading=useRef<HTMLHeadingElement>(null),sending=useRef(false);
  const draftPayload=useMemo(()=>({answers,photos,photoToken,step,saved,pendingPhotoCount}),[answers,photos,photoToken,step,saved,pendingPhotoCount]);
  const latestDraft=useRef<DraftPayload>(draftPayload);useEffect(()=>{latestDraft.current=draftPayload;},[draftPayload]);
- const draft=useValuationDraft(draftPayload,value=>{latestDraft.current={...value,pendingPhotoCount:value.pendingPhotoCount??0};setPendingPhotoCount(value.pendingPhotoCount??0);setAnswers(value.answers);setPhotos(value.photos);setPhotoToken(value.photoToken);setStep(value.step);setSaved(value.saved as Saved|null);});
+ const draft=useValuationDraft(draftPayload,value=>{latestDraft.current={...value,pendingPhotoCount:value.pendingPhotoCount??0};setPendingPhotoCount(value.pendingPhotoCount??0);setAnswers(value.answers);setMarketingChosen(false);setPhotos(value.photos);setPhotoToken(value.photoToken);setStep(value.step);setSaved(value.saved as Saved|null);});
  function changePhotoDraft(patch:Partial<Pick<typeof draftPayload,'photos'|'photoToken'|'pendingPhotoCount'>>){if(patch.pendingPhotoCount!==undefined)patch={...patch,pendingPhotoCount:Math.max(0,Math.min(10,patch.pendingPhotoCount))};const next={...latestDraft.current,...patch};latestDraft.current=next;draft.saveLocal(next);if(patch.photos)setPhotos(patch.photos);if(patch.photoToken!==undefined)setPhotoToken(patch.photoToken);if(patch.pendingPhotoCount!==undefined)setPendingPhotoCount(patch.pendingPhotoCount);}
  const ready=draft.ready;
  useEffect(()=>{if(!ready||lookupAvailable===null||saved)return;try{const request=JSON.parse(sessionStorage.getItem(valuationLookupKey)??'null');if(!request)return;if(request.expires<=Date.now()){sessionStorage.removeItem(valuationLookupKey);return;}if(request.reg!==String(answers.reg??'').replace(/\s/g,'').toUpperCase())return;sessionStorage.removeItem(valuationLookupKey);if(lookupAvailable)lookupButton.current?.click();}catch{/* Manual entry is always available. */}},[ready,lookupAvailable,answers.reg,saved]);
  // Legacy submitted receipts remain for compatibility; unfinished recovery now uses local + backend drafts.
  function persist(value:Saved|{answers:Answers}){draft.saveLocal({...draftPayload,answers:value.answers,saved:'id' in value&&value.id?value:null});try{sessionStorage.setItem(storageKey,JSON.stringify(value));}catch{setStorageAvailable(false);}}
  function move(next:number){setStep(next);setErrors({});setNotice('');setTechnicalTrouble(false);requestAnimationFrame(()=>heading.current?.focus());}
- function update(key:string,value:string|boolean){if(saved)return;if(key==='reg'){cancelLookup();setLookupMessage('');}setAnswers(a=>({...a,[key]:value}));setErrors(e=>{const rest={...e};delete rest[key];return rest;});}
+ function update(key:string,value:string|boolean){if(saved)return;if(key==='reg'){cancelLookup();setLookupMessage('');}if(key==='consent_marketing')setMarketingChosen(value===true);setAnswers(a=>key==='finance_status'&&value!=='Yes'?{...a,[key]:value,finance_information:''}:{...a,[key]:value});setErrors(e=>{const rest={...e};delete rest[key];return rest;});}
  function chooseMakeModel(value:{make:string;model:string}){if(saved)return;setAnswers(a=>({...a,...value}));setErrors(e=>{const rest={...e};delete rest.make;delete rest.model;return rest;});}
  function cancelLookup(){lookupGeneration.current++;lookupRequest.current?.abort();looking.current=false;setLookupBusy(false);setCandidate(null);}
  function enterManually(){cancelLookup();setLookupMessage('Enter or correct your bike details below. Your existing answers have been kept.');requestAnimationFrame(()=>document.getElementById('valuation-make')?.focus());}
@@ -75,7 +77,7 @@ export function ValuationJourney({privacyUrl,termsUrl,contactUrl,faqUrl,heading:
   if(!check())return;
   if(!privacyUrl||!termsUrl){setNotice('The terms and privacy notice must be available before this form can accept enquiries.');return;}
   sending.current=true;setBusy(true);setNotice('');setTechnicalTrouble(false);setStatusTrouble(false);
-  const value:Saved=saved??{...createFrozenEnquiry(answers),photos,photoToken},token=value.token!;
+  const value:Saved=saved??{...createFrozenEnquiry({...answers,consent_marketing:marketingChosen&&answers.consent_marketing===true}),photos,photoToken},token=value.token!;
   let responseError:string|undefined;
   try{
    // Preserve exact answers/reference BEFORE a request; ambiguous failures must reuse these.
@@ -91,7 +93,9 @@ export function ValuationJourney({privacyUrl,termsUrl,contactUrl,faqUrl,heading:
   }catch{if(!responseError)setTechnicalTrouble(true);setNotice(responseError??'We could not confirm receipt. Keep this tab open and retry using the same enquiry reference. Your answers are retained.');}
   finally{setBusy(false);sending.current=false;}
  }
- function clear(){if(busy||photoBusy)return;if(!window.confirm('Clear these saved answers and start a new enquiry? This does not cancel an enquiry already sent or whose receipt is uncertain.'))return;catalogue.review(false);setStatusTrouble(false);setTechnicalTrouble(false);cancelLookup();setLookupMessage('');try{sessionStorage.removeItem(storageKey);}catch{/* In-memory state is still cleared. */}setSaved(null);setAnswers({});setPhotos([]);setPhotoToken('');move(0);draft.clear();}
+ function clear(){if(busy||photoBusy)return;if(!window.confirm('Clear these saved answers and start a new enquiry? This does not cancel an enquiry already sent or whose receipt is uncertain.'))return;catalogue.review(false);setStatusTrouble(false);setTechnicalTrouble(false);cancelLookup();setLookupMessage('');try{sessionStorage.removeItem(storageKey);}catch{/* In-memory state is still cleared. */}setSaved(null);setAnswers({});setMarketingChosen(false);setPhotos([]);setPhotoToken('');move(0);draft.clear();}
+ const financeField=field('finance_information','Finance details',{area:true,max:2000,hint:'An approximate settlement amount or any details you would like to explain. This is optional.'});
+ const extrasField=field('extras','Previously saved fitted extras',{area:true,max:1000});
  const received=saved?.state==='pending'||saved?.state==='delivered'||saved?.state==='failed';
  return <section className={s.journey} aria-busy={busy}>
   <p className={s.eyebrow}>PERSONAL MOTORBIKE VALUATION</p><h1>{pageHeading}</h1><p>{intro}</p>
@@ -108,11 +112,19 @@ export function ValuationJourney({privacyUrl,termsUrl,contactUrl,faqUrl,heading:
      {field('owner','Are you the registered keeper?',{choices:['Yes','No — selling on their behalf']})}
     </>}
     {step===1&&<>
+     <div className={`${s.wide} ${s.askingPrice}`}>
+      <label htmlFor="valuation-price">What are you looking to get for your bike? <span className={s.optionalLabel}>(optional)</span></label>
+      <p id="hint-price">Give us an idea of what you&apos;re hoping to receive.</p>
+      <div className={s.currencyInput}><span aria-hidden="true">£</span><input id="valuation-price" aria-label="What are you looking to get for your bike? (optional, in pounds)" type="text" inputMode="decimal" maxLength={20} placeholder="e.g. 3,500" value={answers.price===unsureAskingPrice?'':String(answers.price??'')} disabled={answers.price===unsureAskingPrice} onChange={event=>update('price',event.target.value)} aria-invalid={!!errors.price} aria-describedby={errors.price?'hint-price error-price':'hint-price'}/></div>
+      <label className={s.checkbox}><input type="checkbox" checked={answers.price===unsureAskingPrice} onChange={event=>update('price',event.target.checked?unsureAskingPrice:'')}/><span>I&apos;m not sure — I&apos;d like a valuation</span></label>
+      {errors.price&&<p className={s.error} id="error-price">{errors.price}</p>}
+     </div>
      {field('bike_condition','Overall condition',{choices:['Excellent','Good','Fair','Poor']})}
      {field('service','Service history',{choices:['Full dealer history','Full independent history','Partial history','No history',"Don't know"]})}
      {field('running','Does the bike run?',{choices:['Runs and rides','Starts but does not ride','Does not start',"Don't know"]})}
      {field('accident_history','Has the bike been recorded as a write-off?',{choices:['Yes','No','Not sure']})}
      {field('finance_status','Is there outstanding finance?',{choices:['Yes','No','Not sure']})}
+     {(answers.finance_status==='Yes'||!!answers.finance_information||!!errors.finance_information)&&financeField}
      {field('mechanical_faults','Any mechanical faults?',{choices:['Yes','No','Not sure']})}
      {field('cosmetic_damage','Any cosmetic damage?',{choices:['Yes','No','Not sure']})}
      {field('damage','Tell us about any faults or damage',{area:true,max:1000})}
@@ -120,12 +132,12 @@ export function ValuationJourney({privacyUrl,termsUrl,contactUrl,faqUrl,heading:
      {field('service_mileage','Odometer at last service',{max:80})}
      {field('mot','MOT expiry or status',{max:120})}
      {field('mot_advisories','Previous MOT advisories',{area:true,max:1000})}
-     {errors.price&&field('price','Saved asking price',{max:12})}
-     {field('extras','Fitted extras',{area:true,max:1000})}
+     {(!!answers.extras||!!errors.extras)&&extrasField}
+     <div className={s.wide}><label htmlFor="valuation-customer_message">Anything else we should know? <span className={s.optionalLabel}>(optional)</span></label><textarea id="valuation-customer_message" rows={3} maxLength={2000} placeholder="Any extras, modifications, outstanding finance or other information about your bike..." value={String(answers.customer_message??'')} onChange={event=>update('customer_message',event.target.value)} aria-invalid={!!errors.customer_message} aria-describedby={errors.customer_message?'error-customer_message':undefined}/>{errors.customer_message&&<p className={s.error} id="error-customer_message">{errors.customer_message}</p>}</div>
     </>}
     {step===2&&<div className={s.wide}><PhotoUploader photos={photos} token={photoToken} onToken={value=>changePhotoDraft({photoToken:value})} onChange={value=>changePhotoDraft({photos:value})} onPendingCount={value=>changePhotoDraft({pendingPhotoCount:value})} pendingCount={pendingPhotoCount} onBusy={setPhotoBusy} disabled={busy||!!saved}/></div>}
     {step===3&&<>{field('fname','First name',{required:true,max:100,auto:'given-name'})}{field('lname','Last name',{required:true,max:100,auto:'family-name'})}{field('email','Email address',{required:true,type:'email',max:160,auto:'email'})}{field('phone','Phone number',{required:true,type:'tel',max:20,auto:'tel'})}{field('postcode','Collection postcode',{required:true,max:12,auto:'postal-code'})}</>}
-    {step===3&&<div className={s.wide}><p>Please check your answers. We will review your motorcycle personally; submitting does not commit you to selling.</p>{photos.length>0&&<p>{photos.length} motorcycle photograph{photos.length===1?'':'s'} attached.</p>}<dl className={s.summary}>{Object.entries(answers).filter(([k,v])=>v!==''&&!k.startsWith('consent')).map(([key,value])=><div key={key}><dt>{({...additionalFields,fname:'First name',lname:'Last name',reg:'Registration',price:'Seller asking price (GBP)',phone:'Phone number',bike_condition:'Condition',finance_information:'Finance'} as Record<string,string>)[key]??key.replaceAll('_',' ')}</dt><dd>{String(value)}</dd></div>)}</dl><label className={s.checkbox}><input id="valuation-consent_terms" type="checkbox" checked={answers.consent_terms===true} onChange={e=>update('consent_terms',e.target.checked)} aria-invalid={!!errors.consent_terms} aria-describedby={errors.consent_terms?'error-consent_terms':undefined}/><span>I accept the {termsUrl?<a href={termsUrl} target="_blank" rel="noopener">terms and conditions (opens a new tab)</a>:'terms and conditions'} and have read the {privacyUrl?<a href={privacyUrl} target="_blank" rel="noopener">privacy notice (opens a new tab)</a>:'privacy notice'}. I agree to be contacted about this enquiry. *</span></label>{errors.consent_terms&&<p id="error-consent_terms" className={s.error}>{errors.consent_terms}</p>}<label className={s.checkbox}><input type="checkbox" checked={answers.consent_marketing===true} onChange={e=>update('consent_marketing',e.target.checked)}/><span>I would also like marketing updates from Bike Buyer UK. (Optional)</span></label></div>}
+    {step===3&&<div className={s.wide}><p>Please check your answers. We will review your motorcycle personally; submitting does not commit you to selling.</p>{photos.length>0&&<p>{photos.length} motorcycle photograph{photos.length===1?'':'s'} attached.</p>}<dl className={s.summary}>{Object.entries(answers).filter(([k,v])=>v!==''&&!k.startsWith('consent')).map(([key,value])=><div key={key}><dt>{({...additionalFields,fname:'First name',lname:'Last name',reg:'Registration',price:'Seller asking price (GBP)',phone:'Phone number',bike_condition:'Condition',finance_information:'Finance'} as Record<string,string>)[key]??key.replaceAll('_',' ')}</dt><dd>{key==='price'&&value===unsureAskingPrice?'I would like a valuation':String(value)}</dd></div>)}</dl><label className={s.checkbox}><input id="valuation-consent_terms" type="checkbox" checked={answers.consent_terms===true} onChange={e=>update('consent_terms',e.target.checked)} aria-invalid={!!errors.consent_terms} aria-describedby={errors.consent_terms?'error-consent_terms':undefined}/><span>I accept the {termsUrl?<a href={termsUrl} target="_blank" rel="noopener">terms and conditions (opens a new tab)</a>:'terms and conditions'} and have read the {privacyUrl?<a href={privacyUrl} target="_blank" rel="noopener">privacy notice (opens a new tab)</a>:'privacy notice'}. I agree to be contacted about this enquiry. *</span></label>{errors.consent_terms&&<p id="error-consent_terms" className={s.error}>{errors.consent_terms}</p>}<label className={s.checkbox}><input type="checkbox" checked={answers.consent_marketing===true} onChange={e=>update('consent_marketing',e.target.checked)}/><span>I would also like marketing updates from Bike Buyer UK. (Optional)</span></label></div>}
    </div></fieldset>
    {Object.keys(errors).length>0&&<p role="alert" className={s.error}>Please check the highlighted answers.</p>}
    <div className={s.actions}>{step>0&&<button type="button" className={`${s.secondary} bbuk-secondary`} onClick={()=>move(step-1)} disabled={busy||!!saved}>← Back</button>}<button className="bbuk-primary" type="submit" disabled={busy||lookupBusy||photoBusy||pendingPhotoCount>0&&step>=2}>{busy?'Saving…':step<3?'Continue →':saved?'Retry the same enquiry →':'Request my personal valuation →'}</button></div>

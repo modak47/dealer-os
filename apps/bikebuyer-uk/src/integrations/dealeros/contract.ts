@@ -1,3 +1,4 @@
+import {normaliseAskingPrice,unsureAskingPrice} from '../../content/asking-price.ts';
 /** DealerOS v1: deliberately shared validation; no credentials or transport in this module. */
 export type Lead = Record<string, string | number | boolean | string[]> & {
   external_submission_id:string; submitted_at:string; fname:string; lname:string; email:string;
@@ -29,10 +30,8 @@ export function validateAnswers(input:unknown,now=new Date()):Record<string,stri
     if(!/^[0-9]+$/.test(String(value))||typeof value==='boolean'||Number(value)<min||Number(value)>max)errors[key]=`Enter a whole number from ${min} to ${max}.`;
     else out[key]=Number(value);
   }
-  if(values.price!==undefined&&!(typeof values.price==='string'&&values.price.trim()==='')){
-    if(!/^\d+(\.\d{1,2})?$/.test(String(values.price))||Number(values.price)>10000000)errors.price='Enter pounds and pence without a £ sign or commas.';
-    else out.price=String(values.price);
-  }
+  try{const price=normaliseAskingPrice(values.price);if(price!==undefined)out.price=price;}
+  catch{errors.price='Enter a price in pounds, such as 3,500, or leave this blank.';}
   if(out.service_date){const date=String(out.service_date);if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date))||new Date(date).toISOString().slice(0,10)!==date||date>now.toISOString().slice(0,10))errors.service_date='Enter a valid service date that is not in the future, or leave it blank.';}
   if(out.mileage_unit&&!['Miles','Kilometres'].includes(String(out.mileage_unit)))errors.mileage_unit='Choose miles or kilometres.';
   if(out.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(out.email)))errors.email='Enter a valid email address.';
@@ -53,6 +52,7 @@ export function createLead(answers:unknown,id:string,submittedAt:string,consentS
   const validated=validateAnswers(answers,now),provider={...validated};
   const details=Object.entries(additionalFields).filter(([k])=>validated[k]!==undefined).map(([k,label])=>`${label}: ${validated[k]}`);
   for(const k of Object.keys(additionalFields))delete provider[k];
+  if(provider.price===unsureAskingPrice){delete provider.price;details.push("Asking price: I'm not sure — I'd like a valuation");}
   if(validated.mileage_unit==='Kilometres'){details.push(`Original odometer: ${validated.mileage} km (converted to miles for DealerOS)`);provider.mileage=Math.round(Number(validated.mileage)/1.609344);}
   if(details.length){provider.customer_message=[provider.customer_message,...details].filter(Boolean).join('\n');if(String(provider.customer_message).length>4000)throw new LeadValidationError({customer_message:'Combined optional details are too long. Please shorten the notes before sending.'});}
   const payload={...provider,external_submission_id:id,submitted_at:submittedAt,consent_source:consentSource,form_name:'Bike Buyer UK personal valuation',images:[]} as unknown as Lead;
