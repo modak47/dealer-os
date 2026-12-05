@@ -19,22 +19,22 @@ export function FloatingContact(){
   const mobile=window.matchMedia('(max-width: 700px)');
   const update=()=>{
    const active=document.activeElement;
-   const editing=!!active?.matches('input,textarea,select,[contenteditable="true"]');
+   const editing=!!active?.matches('input,textarea,select,[contenteditable="true"]')&&[...active.getClientRects()].some(r=>r.width>0&&r.height>0&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth);
    const keyboard=window.visualViewport?window.innerHeight-window.visualViewport.height>120:false;
    const menu=document.querySelector('header details[open]');
    const dialog=document.querySelector('dialog[open],[aria-modal="true"]');
    const action=document.querySelector('.bbuk-mobile-cta');
    setAboveValuation(mobile.matches&&!!action&&action.getBoundingClientRect().height>0);
-   // Clear complete forms/articles and other text or actions that reach the
-   // rail on narrow screens. Hiding is measured against the predicted rail,
-   // so its own visibility cannot trigger a hide/show feedback loop.
-   const nav=ref.current,button=nav?.querySelector('a');let coversContent=false;
-   if(nav&&button){
+   // Reading and scrolling must not hide the shortcuts. Only clear a control
+   // the customer is actually using; passive cards and clipped carousel items
+   // are not obstructions. Predict the rail even while hidden to avoid a loop.
+   const nav=ref.current,button=nav?.querySelector('a');let coversFocusedControl=false;
+   if(nav&&button&&active&&!nav.contains(active)&&active.matches(':focus-visible')&&active.matches('a[href],button,summary,input,select,textarea,[contenteditable="true"]')){
     const style=getComputedStyle(nav),size=parseFloat(getComputedStyle(button).width);
     const left=innerWidth-parseFloat(style.right)-size,bottom=innerHeight-parseFloat(style.bottom),top=bottom-size*2-parseFloat(style.gap);
-    coversContent=[...document.querySelectorAll('form,section[aria-busy],main article,main p,main h1,main h2,main h3,main h4,main a[href],main button,main summary,main input,main select,main textarea,footer a[href],footer p,footer h2,footer address')].some(element=>{const r=element.getBoundingClientRect();return r.width>0&&r.height>0&&r.left<left+size&&r.right>left&&r.top<bottom&&r.bottom>top;});
+    coversFocusedControl=[...active.getClientRects()].some(r=>r.width>0&&r.height>0&&r.left<left+size&&r.right>left&&r.top<bottom&&r.bottom>top);
    }
-   setHidden(!!dialog||coversContent||(mobile.matches&&(editing||keyboard||!!menu)));
+   setHidden(!!dialog||coversFocusedControl||(mobile.matches&&(editing||keyboard||!!menu)));
   };
   const observer=new MutationObserver(records=>{if(records.some(record=>!ref.current?.contains(record.target)))update();});
   observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open','aria-modal']});
